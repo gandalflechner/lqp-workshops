@@ -31,3 +31,61 @@
 @media(max-width:1180px){.brand small{font-size:13px}.main-nav button{font-size:14px}.brand{min-width:0}.cover-panel{padding:32px 26px}.document .cover-top h1{font-size:38px}.cover-logo{width:120px}.cover-years{font-size:27px}}
 @media(max-width:850px){.brand strong{font-size:18px}.brand img{width:44px;height:44px}.main-nav button{padding:0 8px}.cover-top{gap:16px}.document .cover-top h1{font-size:34px}.cover-logo{width:100px}.cover-subtitle{gap:.5em 1.5em;margin-top:28px}.programme-title-row{gap:14px}.workshop-number{width:64px;height:68px}.workshop-number strong{font-size:35px}.programme-logo{width:52px;height:52px}.programme-title h1{font-size:30px}.programme-title .workshop-location{font-size:16px}.chronology{font-size:15px}.chronology th:first-child{width:42px}}
 @media(max-width:610px){.archive-nav .workshop-list{max-height:112px}.workshop-link{min-width:148px;width:148px;text-align:left}.workshop-link .number{display:inline-block;width:auto;border:0;background:transparent;font-size:14px;line-height:1.3;font-weight:700;color:var(--accent);margin-bottom:4px}.workshop-link.active .number{background:none;color:var(--accent)}.workshop-link .number:before{content:'LQP '}.workshop-link .city{font-size:14px}.workshop-link .date{font-size:13px}.cover-kicker{font-size:15px}.cover-panel{padding:28px 20px}.cover-top{align-items:center;gap:12px}.document .cover-top h1{font-size:32px}.cover-years{font-size:23px}.cover-logo{width:90px}.cover-subtitle{font-size:16px;display:block;margin-top:28px}.cover-subtitle span{display:block}.cover-subtitle span+span{margin-top:10px}.cover-bands{height:12px;gap:10px}.cover-count{font-size:17px;margin-top:22px}.cover-date{margin-top:24px}.chronology th:nth-child(2){width:48%}.chronology th,.chronology td{padding-right:10px}.programme-title-row{gap:12px}.programme-title h1{font-size:27px}.programme-logo{width:46px;height:46px}.workshop-number{width:58px;height:64px}.workshop-number strong{font-size:33px}.programme-title .workshop-location{font-size:15px}.day-heading h2{font-size:18px}.talk-speaker{font-size:16px}.schedule-time{font-size:14px}.source-chips a,.day-venue{font-size:14px}}
+/* Self-contained venue atlas: no external map tiles. */
+.venue-map{margin:22px 0 28px;border:1px solid var(--rule);border-radius:5px;overflow:hidden;font-family:var(--ui-font)}
+.venue-map-toolbar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 18px;background:var(--paper)}
+.venue-map-regions{display:flex;gap:3px;padding:3px;background:var(--accent-soft);border-radius:5px}
+.venue-map-regions button{font:500 13px var(--ui-font);padding:8px 13px;border-radius:3px;color:var(--accent)}
+.venue-map-regions button[aria-pressed=true]{background:var(--accent);color:white}
+.venue-map-select{display:flex;align-items:center;gap:10px;font-size:13px;color:var(--muted)}
+.venue-map-select select{max-width:185px;border:1px solid var(--rule);border-radius:4px;padding:7px 26px 7px 10px;background:var(--paper);font:14px var(--ui-font);color:var(--ink)}
+.venue-map-canvas{background:#edf3f6;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);overflow-x:auto;overscroll-behavior-x:contain}
+.venue-map-canvas svg{display:block;width:100%;min-width:680px;height:auto;max-height:620px}
+.venue-map-loading{padding:60px 20px;text-align:center;color:var(--muted);font-size:14px}
+.venue-map-land{fill:#fafcfb;stroke:#b6c8ce;stroke-width:.8;stroke-linejoin:round;vector-effect:non-scaling-stroke;fill-rule:evenodd}
+.venue-map-land.host-country{fill:#e2eeea;stroke:#9cb7b3;stroke-width:1.2}
+.venue-map-leader{fill:none;stroke:var(--accent);stroke-width:1;opacity:.65}.venue-map-anchor{fill:var(--accent)}
+.venue-map-country-label{font:10px var(--ui-font);letter-spacing:1.5px;fill:#738a95;text-anchor:middle;pointer-events:none}
+.venue-map-marker{cursor:pointer;outline:none}
+.venue-map-hit{fill:transparent;stroke:transparent;stroke-width:2}
+.venue-map-dot{fill:var(--accent);fill-opacity:.8;stroke:white;stroke-width:1.7}
+.venue-map-city-label{font:500 12px var(--ui-font);fill:var(--ink);paint-order:stroke;stroke:#f6faf8;stroke-width:3px;stroke-linejoin:round;pointer-events:none}
+.venue-map-marker.quiet-label .venue-map-city-label{visibility:hidden}
+.venue-map-marker.is-virtual .venue-map-dot{fill:#fff;fill-opacity:1;stroke:var(--blue);stroke-width:2;stroke-dasharray:3 2}
+.venue-map-marker.is-selected .venue-map-hit{stroke:var(--gold)}
+.venue-map-marker.is-selected .venue-map-dot{fill:var(--gold);fill-opacity:1}
+.venue-map-marker:hover .venue-map-dot,.venue-map-marker:focus .venue-map-dot{fill:var(--blue);fill-opacity:1}
+.venue-map-marker:focus .venue-map-hit{stroke:var(--ink);stroke-width:2.5}
+.venue-map-marker:hover .venue-map-city-label,.venue-map-marker:focus .venue-map-city-label{visibility:visible;font-weight:700}
+.venue-map-legend{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;padding:12px 18px;font-size:12px;color:var(--muted)}
+.venue-map-legend span{display:flex;align-items:center;gap:8px}
+.venue-map-legend i{display:inline-block;width:10px;height:10px;border-radius:50%;background:var(--accent);flex:none}
+.venue-map-legend i.virtual{background:transparent;border:1.5px dashed var(--blue)}
+.venue-map-detail{display:grid;grid-template-columns:180px 1fr;gap:24px;padding:20px 22px;background:var(--accent-soft);border-top:1px solid var(--rule);min-height:145px}
+.venue-map-detail .eyebrow{font-size:10px;letter-spacing:.12em}
+.venue-map-detail h3{margin:7px 0 5px;font:600 23px/1.2 var(--ui-font);color:var(--ink)}
+.venue-map-detail p{font-size:13px;color:var(--muted);margin:0}
+.venue-map-link-label{display:block;font-size:12px;color:var(--muted);margin-bottom:10px}
+.venue-map-workshops>div{display:flex;flex-wrap:wrap;gap:6px}
+.venue-map-workshops a{display:inline-flex;align-items:center;gap:7px;padding:5px 8px;border:1px solid var(--rule);border-radius:3px;background:var(--paper);font-size:12px;text-decoration:none;color:var(--accent)}
+.venue-map-workshops a span{color:var(--muted);font-size:11px}
+.venue-map-workshops a:hover{border-color:var(--accent);text-decoration:underline}
+.venue-map-credit{margin:0;padding:12px 18px;font-size:11px;line-height:1.6;color:var(--muted)}
+.venue-map button:focus-visible,.venue-map select:focus-visible,.venue-map a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media(max-width:700px){.venue-map-toolbar{align-items:flex-start;flex-wrap:wrap;padding:12px}.venue-map-select{flex:1;justify-content:flex-end}.venue-map-detail{grid-template-columns:1fr;gap:16px;padding:18px}.venue-map-legend{padding:12px;font-size:11px}.venue-map-credit{padding:12px}.venue-map-country-label{font-size:11px}}
+@media(max-width:420px){.venue-map-select{justify-content:flex-start;flex-basis:100%}.venue-map-select select{max-width:none;flex:1}}
+@media print{.venue-map-toolbar{display:none}.venue-map{break-inside:avoid}.venue-map-canvas svg{max-height:360px}.venue-map-detail{min-height:0}}
+.upcoming-workshops{margin:30px 0;padding:24px 26px;background:var(--accent-soft);border-top:3px solid var(--accent);font-family:var(--ui-font)}
+.upcoming-heading .eyebrow{font-size:11px;letter-spacing:.1em}
+.upcoming-heading h2{margin:6px 0 20px;font-size:26px}
+.upcoming-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.upcoming-workshop{display:flex;align-items:flex-start;gap:15px}
+.upcoming-number{display:inline-block;padding:6px 9px;background:var(--accent);color:white;font-size:13px;font-weight:700;white-space:nowrap}
+.upcoming-workshop:nth-child(2) .upcoming-number{background:var(--blue)}
+.upcoming-workshop h3{margin:0 0 4px;font-size:23px;line-height:1.2;color:var(--ink)}
+.upcoming-workshop p{margin:0;font-size:16px;color:var(--muted)}
+.upcoming-note{margin:20px 0 0;font-size:13px;color:var(--muted)}
+@media(max-width:700px){.upcoming-workshops{padding:21px 18px}.upcoming-grid{grid-template-columns:1fr;gap:22px}}
+
+.venue-map-mobile-hint{display:none;margin:0;padding:10px 12px 0;font:12px var(--ui-font);color:var(--muted)}
+@media(max-width:900px){.venue-map-mobile-hint{display:block}}

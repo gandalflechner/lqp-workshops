@@ -16,6 +16,8 @@ snapshots, fonts and logo are included in the repository.
 - `site/index.html`: page structure
 - `site/styles.css`: layout, colours and typography
 - `site/app.js`: navigation, search and programme display
+- `site/venue-map.js`: interactive city map, coordinates and workshop links
+- `site/data/venue-geography.json`: bundled Natural Earth country outlines (public domain)
 - `site/site-config.js`: default theme and optional feature switches
 - `site/data/`: archive records, render data, statistics and download links
 - `site/assets/`: fonts, logo and mathematical notation
@@ -48,3 +50,20 @@ Historical source links intentionally point to their original websites or web
 archives. Inclusion of third-party programmes and snapshots does not transfer
 their copyright; consult the original source for reuse terms. Bundled fonts
 retain their accompanying licences.
+
+## Venue map
+
+The Statistics view includes a self-contained SVG map with Europe and Germany views.
+Map markers use approximate city-centre coordinates, not individual university buildings.
+Cardiff is marked as a virtual host. Counts and programme links come from the archive
+records, including workshops with missing programmes. Add coordinates in `site/venue-map.js`
+when adding a new host city. The map needs no external tiles, API key or tracking requests.
+
+Country outlines are a reduced European subset of Natural Earth’s 1:50m Admin 0
+countries data, retrieved from `nvkelso/natural-earth-vector` on 12 December 2026.
+[Source](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_50m_admin_0_countries.geojson) ·
+[Public-domain terms](https://www.naturalearthdata.com/about/terms-of-use/).
+
+Upcoming workshop announcements are maintained in `UPCOMING_WORKSHOPS` in
+`site/site-config.js`. They appear on the front page and do not change the
+historical counts or programme navigation.
