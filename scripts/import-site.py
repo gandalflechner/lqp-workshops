@@ -18,6 +18,13 @@ def download(entry):
         raise ValueError(f'Unsafe path: {relative}')
     target = SITE / relative
     target.parent.mkdir(parents=True, exist_ok=True)
+    supplied = ROOT / 'scripts/import-overrides' / relative
+    if supplied.exists():
+        data = supplied.read_bytes()
+        if hashlib.sha256(data).hexdigest() != entry['sha256']:
+            raise ValueError(f'Checksum mismatch in supplied source: {relative}')
+        target.write_bytes(data)
+        return
     if target.exists() and hashlib.sha256(target.read_bytes()).hexdigest() == entry['sha256']:
         return
     url = MANIFEST['source'] + urllib.parse.quote(entry['path'])
