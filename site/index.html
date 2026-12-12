@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="A searchable archive of the 53 Local Quantum Physics workshops, with programmes, talks, abstracts and source records.">
 <title>LQP Workshop Archive</title>
-<link rel="icon" href="assets/lqp-series-logo.png"><link rel="stylesheet" href="styles.css?v=design-2">
+<link rel="icon" href="assets/lqp-series-logo.png"><link rel="stylesheet" href="styles.css?v=mobile-2">
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to archive</a>
@@ -16,11 +16,14 @@
 </header>
 <div class="app-shell design-hidden" id="app-shell">
   <aside class="archive-nav" aria-label="Workshop navigation">
+    <button id="mobile-browse" class="mobile-browse" aria-expanded="false" aria-controls="workshop-browser">Browse workshops <span aria-hidden="true">＋</span></button>
+    <div id="workshop-browser" class="workshop-browser">
     <div class="sidebar-top"><h2>Workshops <span id="nav-count">53</span></h2><button class="text-button" id="nav-sort">Newest first</button></div>
     <label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><input id="workshop-search" type="search" placeholder="City, year or number" aria-label="Filter workshops"></label>
     <div class="nav-filters"><label><span class="sr-only">Filter by venue</span><select id="city-filter"><option value="">All venues</option></select></label><button id="clear-nav" class="text-button" hidden>Clear</button></div>
     <div id="workshop-list" class="workshop-list"><p class="muted">Loading workshops…</p></div>
     <div class="sidebar-foot">51 recovered programmes<br><span>Two gaps remain: LQP 27 and 33.</span></div>
+    </div>
   </aside>
   <main id="content" class="main-content" tabindex="-1"><div class="loading-state">Loading the workshop archive…</div></main>
   <aside id="design-panel" hidden class="design-panel" aria-label="Design settings">
@@ -42,6 +45,6 @@
   </aside>
 </div>
 <div id="notice" role="status" aria-live="polite" class="notice" hidden></div>
-<script type="module" src="app.js?v=design-2"></script>
+<script type="module" src="app.js?v=mobile-2"></script>
 </body>
 </html>

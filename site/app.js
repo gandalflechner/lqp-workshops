@@ -265,6 +265,17 @@ function setDesignOpen(open) {
   if (SITE_FEATURES.designOptions) try {localStorage.setItem('lqp-design-studio-panel',String(open));} catch {}
 }
 function bindStaticControls() {
+  $('#mobile-browse').addEventListener('click',() => {
+    const open = $('#mobile-browse').getAttribute('aria-expanded') !== 'true';
+    $('#mobile-browse').setAttribute('aria-expanded',String(open));
+    $('#mobile-browse span').textContent = open ? '−':'＋';
+  });
+  $('#workshop-list').addEventListener('click',event => {
+    if (event.target.closest('.workshop-link') && matchMedia('(max-width:610px)').matches) {
+      $('#mobile-browse').setAttribute('aria-expanded','false');$('#mobile-browse span').textContent = '＋';
+      $('#mobile-browse').focus();
+    }
+  });
   $$('.main-nav [data-view]').forEach(button => button.addEventListener('click',() => setView(button.dataset.view)));
   $('.brand').addEventListener('click',event => {event.preventDefault();setView('overview');});
   $('#workshop-search').addEventListener('input',event => {navQuery = event.target.value;renderWorkshopNav();});

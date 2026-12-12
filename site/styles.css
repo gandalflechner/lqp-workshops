@@ -155,3 +155,15 @@ select option{background:var(--paper);color:var(--ink)}
 .series-introduction h2{font-size:24px;margin-bottom:12px}
 .series-introduction .cover-count{margin:0;font:400 1em/var(--doc-leading) var(--body-font);max-width:80ch}
 @media(max-width:700px){.workshop-highlights{grid-template-columns:1fr;gap:16px}.overview .cover-logo{width:64px!important;height:64px}.overview .cover-subtitle{font-size:15px}.overview .cover-top h1{font-size:32px!important}}
+
+/* Keep the archive controls from displacing the title on phones. */
+.mobile-browse{display:none}
+.workshop-browser{display:flex;flex-direction:column;flex:1;min-height:0}
+@media(max-width:610px){
+ .archive-nav{padding:0 18px}
+ .mobile-browse{display:flex;width:100%;align-items:center;justify-content:space-between;padding:10px 0;color:var(--accent);font-size:14px;text-align:left}
+ .mobile-browse span{font-size:18px;line-height:1}
+ .mobile-browse[aria-expanded=false]+.workshop-browser{display:none}
+ .workshop-browser{padding:6px 0 12px}
+}
+@media(min-width:611px){.overview .cover-bands{height:8px;gap:10px}}
