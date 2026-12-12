@@ -8,6 +8,8 @@ const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
 const unique = list => [...new Set(list.filter(Boolean))];
 const externalIcon = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9 2h5v5M14 2 7 9M6 3H3v10h10v-3"/></svg>';
 const PALETTES = {
+  ubuntu: {name:'Ubuntu',description:'Aubergine · orange · warm grey',cover:'#2c001e',light:['#b83a12','#772953','#e95420','#fffdfb','#30262d','#71656b','#f2efed'],dark:['#ffab80','#dfaad0','#e95420','#291e27','#f4edf1','#c9bac3','#1c141b']},
+  oxygen: {name:'KDE Oxygen',description:'Blue · silver · cool grey',cover:'#173e64',light:['#0057ae','#4c7197','#91a7bc','#ffffff','#26313d','#5e6b78','#edf1f5'],dark:['#80bfff','#b3c9df','#91a7bc','#202a35','#edf2f7','#b8c5d1','#151d26']},
   lagoon: {name:'Lagoon',description:'Teal · navy · gold',cover:'#142e40',light:['#007c78','#456d91','#b78c4b','#ffffff','#142e40','#5c6e77','#f3f6f7'],dark:['#72d5c9','#a4c6ed','#dfba7b','#152329','#e7eff2','#aebfc6','#0e191f']},
   'lagoon-orange': {name:'Lagoon Orange',description:'Teal · navy · orange',cover:'#142e40',light:['#007c78','#456d91','#ed7926','#ffffff','#142e40','#5c6e77','#f3f6f7'],dark:['#72d5c9','#a4c6ed','#ffab66','#152329','#e7eff2','#aebfc6','#0e191f']},
   oxford: {name:'Oxford',description:'Blue · ivory · copper',cover:'#1e304e',light:['#315d99','#8b4935','#b18448','#fffdf8','#202e43','#626b79','#f3f1eb'],dark:['#a4c5ff','#e5ad97','#e5c28a','#1b2230','#edf0f7','#b8c0ce','#121824']},
