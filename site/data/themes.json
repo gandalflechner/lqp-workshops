@@ -1,0 +1,65 @@
+{
+  "selected": "plex",
+  "page": {
+    "size": "A4",
+    "margin_top_mm": 20,
+    "margin_right_mm": 21,
+    "margin_bottom_mm": 21,
+    "margin_left_mm": 21
+  },
+  "layout": {
+    "body_size_pt": 10.7,
+    "line_height": 1.42,
+    "title_size_pt": 32,
+    "time_column_mm": 22,
+    "row_gap_mm": 2.2,
+    "abstract_size_pt": 10.5
+  },
+  "themes": {
+    "plex": {
+      "name": "IBM Plex Sans",
+      "description": "A precise humanist sans serif, used throughout; open counters and a technical character.",
+      "body_font": "Plex",
+      "heading_font": "Plex",
+      "ui_font": "Plex",
+      "accent": "#007C78",
+      "ink": "#142E40",
+      "muted": "#5C6E77",
+      "paper": "#FFFFFF",
+      "cover": "#142E40",
+      "rule": "#C8D9DD",
+      "blue": "#456D91",
+      "gold": "#B78C4B"
+    },
+    "inter": {
+      "name": "Inter",
+      "description": "A crisp contemporary sans serif, with a large x-height and compact, even texture.",
+      "body_font": "Inter",
+      "heading_font": "Inter",
+      "ui_font": "Inter",
+      "accent": "#007C78",
+      "ink": "#142E40",
+      "muted": "#5C6E77",
+      "paper": "#FFFFFF",
+      "cover": "#142E40",
+      "rule": "#C8D9DD",
+      "blue": "#456D91",
+      "gold": "#B78C4B"
+    },
+    "brill": {
+      "name": "Brill + IBM Plex Sans",
+      "description": "Brill for headings, talks and abstracts; IBM Plex Sans for dates, times and navigation.",
+      "body_font": "Brill",
+      "heading_font": "Brill",
+      "ui_font": "Plex",
+      "accent": "#007C78",
+      "ink": "#142E40",
+      "muted": "#5C6E77",
+      "paper": "#FFFFFF",
+      "cover": "#142E40",
+      "rule": "#C8D9DD",
+      "blue": "#456D91",
+      "gold": "#B78C4B"
+    }
+  }
+}

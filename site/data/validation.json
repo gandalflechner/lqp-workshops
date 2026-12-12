@@ -1,0 +1,17 @@
+{
+  "archive_sha256": "87fea426c03363b5060246160cf54ab760ed3792b323f6e044e44973b9ffa8ac",
+  "ledger_sha256": "7a3be2ea57bd8546f8c4e89cd600632bef9f87688d2db09a8f8cd4f23f9bac00",
+  "archive_copy_identical": true,
+  "workshop_numbers_complete": true,
+  "unique_entry_ids": true,
+  "talk_slots": 619,
+  "credits": 620,
+  "matched_slots": 619,
+  "joint_talk_slots": 1,
+  "unmatched_credits": [],
+  "missing_math_fragments": [],
+  "missing_programmes": [
+    27,
+    33
+  ]
+}

@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="A searchable archive of the 53 Local Quantum Physics workshops, with programmes, talks, abstracts and source records.">
+<title>LQP Workshop Archive</title>
+<link rel="icon" href="assets/lqp-series-logo.png"><link rel="stylesheet" href="styles.css?v=talk-count-1">
+</head>
+<body>
+<a class="skip-link" href="#content">Skip to archive</a>
+<header class="app-header">
+  <a class="brand" href="#overview" aria-label="LQP workshop archive home"><img src="assets/lqp-series-logo.png" alt="LQP" width="56" height="56"><span><strong>LQP Workshops</strong><small>Local Quantum Physics · 1997–2026</small></span></a>
+  <nav class="main-nav" aria-label="Archive views"><button data-view="overview" class="active">Overview</button><button data-view="programme">Programmes</button><button data-view="talks">Talks</button><button data-view="statistics">Statistics</button><button data-view="sources">Sources</button></nav>
+  <button id="design-toggle" hidden class="design-toggle" aria-expanded="false" aria-controls="design-panel"><span aria-hidden="true">Aa</span> <span>Design</span></button>
+</header>
+<div class="app-shell design-hidden" id="app-shell">
+  <aside class="archive-nav" aria-label="Workshop navigation">
+    <div class="sidebar-top"><h2>Workshops <span id="nav-count">53</span></h2><button class="text-button" id="nav-sort">Newest first</button></div>
+    <label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><input id="workshop-search" type="search" placeholder="City, year or number" aria-label="Filter workshops"></label>
+    <div class="nav-filters"><label><span class="sr-only">Filter by venue</span><select id="city-filter"><option value="">All venues</option></select></label><button id="clear-nav" class="text-button" hidden>Clear</button></div>
+    <div id="workshop-list" class="workshop-list"><p class="muted">Loading workshops…</p></div>
+    <div class="sidebar-foot">51 recovered programmes<br><span>Two gaps remain: LQP 27 and 33.</span></div>
+  </aside>
+  <main id="content" class="main-content" tabindex="-1"><div class="loading-state">Loading the workshop archive…</div></main>
+  <aside id="design-panel" hidden class="design-panel" aria-label="Design settings">
+    <div class="panel-heading"><div><span class="eyebrow">READING &amp; DESIGN</span><h2>Make it yours</h2></div><button id="design-close" class="icon-button" aria-label="Close design settings">×</button></div>
+    <p class="panel-intro">Try a typeface and colour on the archive itself.</p>
+    <fieldset class="font-choices"><legend>Typeface</legend>
+      <label class="font-choice"><input type="radio" name="font" value="plex" checked><span><strong class="plex-sample">IBM Plex Sans</strong><small>Clear, open, technical</small></span><i aria-hidden="true"></i></label>
+      <label class="font-choice"><input type="radio" name="font" value="inter"><span><strong class="inter-sample">Inter</strong><small>Compact, contemporary</small></span><i aria-hidden="true"></i></label>
+      <label class="font-choice"><input type="radio" name="font" value="brill"><span><strong class="brill-sample">Brill + Plex</strong><small>Brill (local) · serif text</small></span><i aria-hidden="true"></i></label>
+    </fieldset>
+    <p id="brill-note" class="control-note" hidden>Uses Brill when installed on your device; otherwise Georgia. Dates and navigation use Plex.</p>
+    <div class="control-group"><div class="control-label"><label for="accent-color">Accent</label><span id="accent-value">#007C78</span></div><div class="swatches" aria-label="Accent colours"><button data-accent="#007C78" style="--swatch:#007C78" aria-label="Lagoon teal"></button><button data-accent="#456D91" style="--swatch:#456D91" aria-label="Ink blue"></button><button data-accent="#B78C4B" style="--swatch:#B78C4B" aria-label="Gold"></button><button data-accent="#72466E" style="--swatch:#72466E" aria-label="Plum"></button><label class="custom-color" title="Choose an accent colour"><input id="accent-color" type="color" value="#007c78" aria-label="Custom accent colour"><span>Custom</span></label></div></div>
+    <div class="control-group"><div class="control-label"><label for="font-size">Text size</label><output id="font-size-output" for="font-size">17 px</output></div><input id="font-size" type="range" min="16" max="22" step="0.5" value="17"></div>
+    <div class="control-group"><div class="control-label"><label for="line-height">Line spacing</label><output id="line-height-output" for="line-height">1.50</output></div><input id="line-height" type="range" min="1.35" max="1.85" step="0.05" value="1.5"></div>
+    <div class="control-group"><div class="control-label"><label for="paper-color">Paper</label><span id="paper-value">White</span></div><div class="swatches paper-swatches"><button data-paper="#FFFFFF" style="--swatch:#FFFFFF" aria-label="White paper"></button><button data-paper="#F7F9FA" style="--swatch:#F7F9FA" aria-label="Cool paper"></button><button data-paper="#FFFCF5" style="--swatch:#FFFCF5" aria-label="Warm paper"></button><label class="custom-color" title="Choose a paper colour"><input id="paper-color" type="color" value="#ffffff" aria-label="Custom paper colour"><span>Custom</span></label></div></div>
+    <div class="type-specimen"><span class="eyebrow">LIVE SPECIMEN</span><p class="specimen-title">Local quantum physics</p><p>States, observables and the structure of quantum field theory.</p><span class="specimen-math">𝒜(O) ⊂ B(ℋ)</span></div>
+    <div class="panel-actions"><button id="export-theme" class="button primary">Export theme</button><button id="reset-theme" class="text-button">Reset</button></div><p class="control-note">Your choices are saved in this browser.</p>
+  </aside>
+</div>
+<div id="notice" role="status" aria-live="polite" class="notice" hidden></div>
+<script type="module" src="app.js?v=talk-count-1"></script>
+</body>
+</html>

@@ -1,0 +1,405 @@
+{
+  "workshops": 53,
+  "talk_slots": 619,
+  "speaker_credits": 620,
+  "speakers": 324,
+  "abstracts": 228,
+  "schedule_entries": 913,
+  "first_date": "1997-12-05",
+  "last_date": "2026-11-07",
+  "programme_counts": {
+    "available": 51,
+    "recovered": 50,
+    "reconstructed": 1,
+    "missing": 2
+  },
+  "missing_workshops": [
+    27,
+    33
+  ],
+  "reconstructed_workshops": [
+    26
+  ],
+  "years": [
+    {
+      "year": 1997,
+      "count": 1,
+      "workshops": [
+        1
+      ]
+    },
+    {
+      "year": 1998,
+      "count": 2,
+      "workshops": [
+        2,
+        3
+      ]
+    },
+    {
+      "year": 1999,
+      "count": 2,
+      "workshops": [
+        4,
+        5
+      ]
+    },
+    {
+      "year": 2000,
+      "count": 2,
+      "workshops": [
+        6,
+        7
+      ]
+    },
+    {
+      "year": 2001,
+      "count": 2,
+      "workshops": [
+        8,
+        9
+      ]
+    },
+    {
+      "year": 2002,
+      "count": 2,
+      "workshops": [
+        10,
+        11
+      ]
+    },
+    {
+      "year": 2003,
+      "count": 1,
+      "workshops": [
+        12
+      ]
+    },
+    {
+      "year": 2004,
+      "count": 2,
+      "workshops": [
+        13,
+        14
+      ]
+    },
+    {
+      "year": 2005,
+      "count": 3,
+      "workshops": [
+        15,
+        16,
+        17
+      ]
+    },
+    {
+      "year": 2006,
+      "count": 1,
+      "workshops": [
+        18
+      ]
+    },
+    {
+      "year": 2007,
+      "count": 2,
+      "workshops": [
+        19,
+        20
+      ]
+    },
+    {
+      "year": 2008,
+      "count": 2,
+      "workshops": [
+        21,
+        22
+      ]
+    },
+    {
+      "year": 2009,
+      "count": 2,
+      "workshops": [
+        23,
+        24
+      ]
+    },
+    {
+      "year": 2010,
+      "count": 3,
+      "workshops": [
+        25,
+        26,
+        27
+      ]
+    },
+    {
+      "year": 2011,
+      "count": 2,
+      "workshops": [
+        28,
+        29
+      ]
+    },
+    {
+      "year": 2012,
+      "count": 2,
+      "workshops": [
+        30,
+        31
+      ]
+    },
+    {
+      "year": 2013,
+      "count": 2,
+      "workshops": [
+        32,
+        33
+      ]
+    },
+    {
+      "year": 2014,
+      "count": 2,
+      "workshops": [
+        34,
+        35
+      ]
+    },
+    {
+      "year": 2015,
+      "count": 1,
+      "workshops": [
+        36
+      ]
+    },
+    {
+      "year": 2016,
+      "count": 2,
+      "workshops": [
+        37,
+        38
+      ]
+    },
+    {
+      "year": 2017,
+      "count": 2,
+      "workshops": [
+        39,
+        40
+      ]
+    },
+    {
+      "year": 2018,
+      "count": 2,
+      "workshops": [
+        41,
+        42
+      ]
+    },
+    {
+      "year": 2019,
+      "count": 2,
+      "workshops": [
+        43,
+        44
+      ]
+    },
+    {
+      "year": 2020,
+      "count": 1,
+      "workshops": [
+        45
+      ]
+    },
+    {
+      "year": 2021,
+      "count": 0,
+      "workshops": []
+    },
+    {
+      "year": 2022,
+      "count": 1,
+      "workshops": [
+        46
+      ]
+    },
+    {
+      "year": 2023,
+      "count": 1,
+      "workshops": [
+        47
+      ]
+    },
+    {
+      "year": 2024,
+      "count": 2,
+      "workshops": [
+        48,
+        49
+      ]
+    },
+    {
+      "year": 2025,
+      "count": 2,
+      "workshops": [
+        50,
+        51
+      ]
+    },
+    {
+      "year": 2026,
+      "count": 2,
+      "workshops": [
+        52,
+        53
+      ]
+    }
+  ],
+  "cities": [
+    {
+      "city": "Göttingen",
+      "count": 19,
+      "workshops": [
+        1,
+        2,
+        4,
+        7,
+        9,
+        11,
+        13,
+        15,
+        17,
+        19,
+        21,
+        23,
+        25,
+        28,
+        33,
+        37,
+        41,
+        44,
+        50
+      ]
+    },
+    {
+      "city": "Leipzig",
+      "count": 11,
+      "workshops": [
+        6,
+        12,
+        20,
+        24,
+        27,
+        29,
+        31,
+        36,
+        40,
+        48,
+        51
+      ]
+    },
+    {
+      "city": "Hamburg",
+      "count": 4,
+      "workshops": [
+        8,
+        14,
+        18,
+        22
+      ]
+    },
+    {
+      "city": "Erlangen",
+      "count": 3,
+      "workshops": [
+        34,
+        46,
+        49
+      ]
+    },
+    {
+      "city": "Berlin",
+      "count": 2,
+      "workshops": [
+        5,
+        10
+      ]
+    },
+    {
+      "city": "Münster",
+      "count": 2,
+      "workshops": [
+        26,
+        39
+      ]
+    },
+    {
+      "city": "Paderborn",
+      "count": 2,
+      "workshops": [
+        30,
+        52
+      ]
+    },
+    {
+      "city": "Potsdam",
+      "count": 2,
+      "workshops": [
+        3,
+        16
+      ]
+    },
+    {
+      "city": "Wuppertal",
+      "count": 2,
+      "workshops": [
+        32,
+        42
+      ]
+    },
+    {
+      "city": "Cardiff (virtual)",
+      "count": 1,
+      "workshops": [
+        45
+      ]
+    },
+    {
+      "city": "Florence",
+      "count": 1,
+      "workshops": [
+        43
+      ]
+    },
+    {
+      "city": "Garching",
+      "count": 1,
+      "workshops": [
+        38
+      ]
+    },
+    {
+      "city": "Goslar",
+      "count": 1,
+      "workshops": [
+        35
+      ]
+    },
+    {
+      "city": "Hannover",
+      "count": 1,
+      "workshops": [
+        53
+      ]
+    },
+    {
+      "city": "Poznań",
+      "count": 1,
+      "workshops": [
+        47
+      ]
+    }
+  ],
+  "credits_note": "All documented programme talks are counted together. A joint talk contributes one credit to each speaker.",
+  "coverage_note": "Speaker frequencies describe the recovered programmes; workshop programmes 27 and 33 remain missing.",
+  "math_fragments": 70
+}
