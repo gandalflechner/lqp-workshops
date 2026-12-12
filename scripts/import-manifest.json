@@ -1,0 +1,1206 @@
+{
+  "source": "https://lqp-workshop-design-studio.gandalflechner.chatgpt.site/",
+  "destination": "https://gandalflechner.github.io/lqp-workshops/",
+  "files": [
+    {
+      "path": "app.js",
+      "sha256": "27a213ade21603beb280e838b15a321252ca2f15d4c7a15e99301c5a858fb37b",
+      "size": 38132
+    },
+    {
+      "path": "assets/fonts/IBMPlexSans_400Regular.woff2",
+      "sha256": "0190ac085b6b1280c00d1eb3e2cb397041aa529e09fd61225530d0efaa66db95",
+      "size": 73392
+    },
+    {
+      "path": "assets/fonts/IBMPlexSans_400Regular_Italic.woff2",
+      "sha256": "ad2c30d39755c996c6114d89eaf09f0267141528ff6791f58089b92931756d3c",
+      "size": 79908
+    },
+    {
+      "path": "assets/fonts/IBMPlexSans_700Bold.woff2",
+      "sha256": "933b71aecd1ac176f3b28ed4e0333c45dec72eefb28425c8d31dbaf45b314e59",
+      "size": 72748
+    },
+    {
+      "path": "assets/fonts/IBMPlexSans_700Bold_Italic.woff2",
+      "sha256": "65c5daed6c4afb00275be3f174f01ff6d23e9e699d9ac955bbc23eb8bba36227",
+      "size": 79264
+    },
+    {
+      "path": "assets/fonts/Inter_400Regular.woff2",
+      "sha256": "5c45316388950c17bf7fb6530d1c9f421681463dc771d0810eb1d2d29c5a15db",
+      "size": 114276
+    },
+    {
+      "path": "assets/fonts/Inter_400Regular_Italic.woff2",
+      "sha256": "27729d5c99fc4e747e4f0d94bed4371551bb96880e65edf05a3d3719e14f7b5e",
+      "size": 119880
+    },
+    {
+      "path": "assets/fonts/Inter_700Bold.woff2",
+      "sha256": "82b973761d94d0354636a2aa9d2ebd1174523ca376b691959d520c3a799b2f22",
+      "size": 117676
+    },
+    {
+      "path": "assets/fonts/Inter_700Bold_Italic.woff2",
+      "sha256": "767637a795f9d58b6a901b869098f95f4b35d9e9e18fac43a8141954358bd652",
+      "size": 124428
+    },
+    {
+      "path": "assets/fonts/ibm-plex-sans-OFL.txt",
+      "sha256": "7e6b2818edbd8f6a01ae80641cc8f16a51080d08fb4e532be3a0b6f74adb07da",
+      "size": 4456
+    },
+    {
+      "path": "assets/fonts/inter-OFL.txt",
+      "sha256": "5b9321a4298cfeb6b34354164a1c3afc3db114569984c502b9b35d988fd58c57",
+      "size": 4377
+    },
+    {
+      "path": "assets/lqp-series-logo.png",
+      "sha256": "6ece753b082aae4cb3b98c910be280a7f27ba5480c52b450a522ce3330b33806",
+      "size": 256202
+    },
+    {
+      "path": "assets/math/00c1dbfd03d683a1.svg",
+      "sha256": "a2133cee304cc6c5d0c8aa6a70ed1914a0fbf725a279d0543145eaaa21417894",
+      "size": 1950
+    },
+    {
+      "path": "assets/math/0293076345bfa911.svg",
+      "sha256": "761ac9bb02a28090471713adca257fc757f6fd1ab14413700d16637072510acf",
+      "size": 3001
+    },
+    {
+      "path": "assets/math/02aa629c8b16cd17.svg",
+      "sha256": "4d93e1f4798eafa4154488dfcd1445e7ca86009a6be22534670492eab898da62",
+      "size": 1050
+    },
+    {
+      "path": "assets/math/04fc2d11f6762092.svg",
+      "sha256": "934b90d579117d77b3212607288837e1f3e6d5e42e8a3bccc18925905f6d65f1",
+      "size": 1842
+    },
+    {
+      "path": "assets/math/0778ac054fd29ed6.svg",
+      "sha256": "db0cc8ef5cefd3d073ab1bbb141c6c5d564ac8988c288594c5e8ef971b6c4144",
+      "size": 1409
+    },
+    {
+      "path": "assets/math/08a914cde0503969.svg",
+      "sha256": "7502527c010624a805906c12d7a6e94363988e41b1c40771a4cc4fc82900e083",
+      "size": 630
+    },
+    {
+      "path": "assets/math/0aec0c5071014728.svg",
+      "sha256": "841f988da4d3a77560a6399176e6e81c8b3fb899ec52a3877b45b463912a001d",
+      "size": 13239
+    },
+    {
+      "path": "assets/math/13f4802554ddb9bb.svg",
+      "sha256": "21f2bd0f25fe41cb7fdacafb956d09370722233a073503618687f02357e416bf",
+      "size": 2029
+    },
+    {
+      "path": "assets/math/1f88b122be44caf5.svg",
+      "sha256": "f5669444b7398cabe286b41d8838020ab808d643c6d87fd00f9b03932cbc392f",
+      "size": 4453
+    },
+    {
+      "path": "assets/math/22ea1c649c82946a.svg",
+      "sha256": "9dc96195196376263c1f2c835e145a206db503cf387733c40e10762b76469812",
+      "size": 918
+    },
+    {
+      "path": "assets/math/24390d7917a054fc.svg",
+      "sha256": "04909a09a1be85b83ec227fd9aaa2a01a1ff8fec448eaee8cd35637773231e5c",
+      "size": 1490
+    },
+    {
+      "path": "assets/math/247d904cdf35f82c.svg",
+      "sha256": "eaa573e2640c426b4a0b467c1e99290f9d74f3848c55951795806f518e7a77c8",
+      "size": 4415
+    },
+    {
+      "path": "assets/math/27f00e18286c2e55.svg",
+      "sha256": "1cce795f3c92e8fdb2e0064d3a20acf31d169dc75f2505bf4a6220447b3c4eea",
+      "size": 3851
+    },
+    {
+      "path": "assets/math/3f5651c4c9a7b65d.svg",
+      "sha256": "b6eacdbf2d6531e407bfadc5d81bd3d5dc472bffa23cbc1908437553b0cfa072",
+      "size": 1194
+    },
+    {
+      "path": "assets/math/4172e8ba483b0d38.svg",
+      "sha256": "0bf606aaa57ded51de6dd55098e568962557b090fc8624d06aaf4ef536b4d0ae",
+      "size": 1862
+    },
+    {
+      "path": "assets/math/482d3944b49e94cb.svg",
+      "sha256": "7e09c8b897a9cf6afc2ef210fdff78964951e61058ee492314ab018227ec6b61",
+      "size": 2076
+    },
+    {
+      "path": "assets/math/4959627bdb882062.svg",
+      "sha256": "68ddc1538ef2d90c757e3ec1a18e5868aa8953e2f0335917174c758ee1268634",
+      "size": 841
+    },
+    {
+      "path": "assets/math/497fe82d7b929f55.svg",
+      "sha256": "cb1863ff07a4e54cc708ea59074be6d5f54d5f858488ca1e7bb3204889abffe2",
+      "size": 2845
+    },
+    {
+      "path": "assets/math/4a0a19218e082a34.svg",
+      "sha256": "bc562d54615dad55d095db2afed7626f62ff7ebf0ab6c5d45471b77ac30b6398",
+      "size": 995
+    },
+    {
+      "path": "assets/math/4bb8af73d30a37b6.svg",
+      "sha256": "cdd54460d9507a0c9c52c335abd8a3c28fa14f7ec2ef356ec394ce52dca89ed0",
+      "size": 20298
+    },
+    {
+      "path": "assets/math/4d44ce7aade258e1.svg",
+      "sha256": "398717b4d4b4b43711be6638d97b62b440d4d19cf0cc243de1e57f1516afaa9f",
+      "size": 1475
+    },
+    {
+      "path": "assets/math/4e94b8d952af5f7e.svg",
+      "sha256": "5ffa39175789b4ea5f6526bedd3803db8b9115f731521041a3720815f8160bf7",
+      "size": 3941
+    },
+    {
+      "path": "assets/math/4f69a9db0495706c.svg",
+      "sha256": "611a6c9a2e600b0dd0eaea25fd7820d06f32b21b8e3cb97bca882b977ef08c55",
+      "size": 1435
+    },
+    {
+      "path": "assets/math/50c9e8d5fc98727b.svg",
+      "sha256": "5914524b1d3db63c66998b75ca1d00a5dc4e294d2a8f10fe384d2b2ebf2af38e",
+      "size": 832
+    },
+    {
+      "path": "assets/math/55e95d4b05fa12bf.svg",
+      "sha256": "7a6b1592ecd7ecc9792055cd14106d71d033e163194eaba49e12dabb206a99c7",
+      "size": 1462
+    },
+    {
+      "path": "assets/math/579d3434d153767c.svg",
+      "sha256": "54553956078fb963074716b0d60057c7ac9306f12a1f79b432fdb11f859a1fbc",
+      "size": 3340
+    },
+    {
+      "path": "assets/math/58668e7669fd564d.svg",
+      "sha256": "70f3dc39744c98269cbe57ad0ff14875c1f82614dfcaa8f7199a7a3c9ae9afcf",
+      "size": 749
+    },
+    {
+      "path": "assets/math/6391591c7292c437.svg",
+      "sha256": "014b934c6172bceacd1ef3bfa314915145a9b48ee99c3061dcd9470478a0bf3c",
+      "size": 1582
+    },
+    {
+      "path": "assets/math/64c19f0af92b1a1a.svg",
+      "sha256": "363321c5c4e60b46f5ec8ecc62060f28d40ab81a20830c1199d160142fdf0b03",
+      "size": 3784
+    },
+    {
+      "path": "assets/math/68eaa05c283963cc.svg",
+      "sha256": "0ea4812ead497e12198e0cade1570a8c77d89a50f46d75f67be004ccaa5331de",
+      "size": 3620
+    },
+    {
+      "path": "assets/math/6940d077648ef8b5.svg",
+      "sha256": "cc6f617f72330747e79e09fb63f52d785b0764fabd1926c58403b1580f252733",
+      "size": 1574
+    },
+    {
+      "path": "assets/math/6b3454a10dcf6eda.svg",
+      "sha256": "21397414549d35b8b129368ccffe4c22beee3fbf010a85c83e818d063ae4832f",
+      "size": 1525
+    },
+    {
+      "path": "assets/math/6bf5cb21bc2e054c.svg",
+      "sha256": "4346e29ffbc9e0321a69477b2ee4e27a1d57e4348da087a6d5cdab93835a8d9b",
+      "size": 3035
+    },
+    {
+      "path": "assets/math/6d1013b421f369e3.svg",
+      "sha256": "1f923e2cbcf8788022ae260213645294d0d67599d4922569919c48187ecff142",
+      "size": 2725
+    },
+    {
+      "path": "assets/math/6dcd4ce23d88e2ee.svg",
+      "sha256": "3207697e43e4f88223ad85c16964c3103a50c0c999a4ca14417695158d45526b",
+      "size": 848
+    },
+    {
+      "path": "assets/math/71bc1af7f3f3d752.svg",
+      "sha256": "efb1e332448ec376ef3ae570f07c12b1945d89e2133e25ba3e2e27ed170508d3",
+      "size": 1428
+    },
+    {
+      "path": "assets/math/742b22de517f673b.svg",
+      "sha256": "7e4de1e3813eaa4a43104ae7b2a12d8a11712e4f02fe84949cc6a3420dc27101",
+      "size": 1721
+    },
+    {
+      "path": "assets/math/761d44e1d70f3fd1.svg",
+      "sha256": "9ebb53244fef5c762e51f55d2252e7d7f8884ebb9f98dd2e3773031afcdf58b1",
+      "size": 13033
+    },
+    {
+      "path": "assets/math/7f00b1855ed21538.svg",
+      "sha256": "0afaca3368aa34c407d0c2e6e6c6db3e4f346b19961272a8eb560371edc796ef",
+      "size": 2047
+    },
+    {
+      "path": "assets/math/8366a3b387d537c7.svg",
+      "sha256": "61d957e549e9615d4231fb5aadefeef6b906ee309eff573bf6bdddd15c3ee36c",
+      "size": 1187
+    },
+    {
+      "path": "assets/math/84488830573ad0a6.svg",
+      "sha256": "a2133cee304cc6c5d0c8aa6a70ed1914a0fbf725a279d0543145eaaa21417894",
+      "size": 1950
+    },
+    {
+      "path": "assets/math/84a2cec579847336.svg",
+      "sha256": "232abc6e10da957349ea96478a34027ecbe03836415355e4cbaa7c998fc05d93",
+      "size": 1389
+    },
+    {
+      "path": "assets/math/84e6c1c96bacbc16.svg",
+      "sha256": "b095696f5e10104f72e489fc5b7278bface8b114cd883e87dd6c13de954fee2a",
+      "size": 1995
+    },
+    {
+      "path": "assets/math/896e9dc3dc829d46.svg",
+      "sha256": "0d5bc763cdbab3a189502c945015fb017d5ae7709b67a7cd21c181ab0a98af70",
+      "size": 2921
+    },
+    {
+      "path": "assets/math/8efd86fb78a56a51.svg",
+      "sha256": "707bb132def3690d81bf1f0c8cf416c1382322ab19d66264cdab1decc4669307",
+      "size": 826
+    },
+    {
+      "path": "assets/math/96da524497b3f745.svg",
+      "sha256": "c64718678691100383265efface3f752b0c67b74f2fb2da7e1a26d61b8ec4144",
+      "size": 18644
+    },
+    {
+      "path": "assets/math/97e3b0db1989ca7d.svg",
+      "sha256": "df4ffd82f2ad2de917a2a999d48737a04d2eabb9e9d6494506f843c24983e1c4",
+      "size": 1825
+    },
+    {
+      "path": "assets/math/a03b1ae8c095f5e4.svg",
+      "sha256": "4e85d2028c3e6ab612d52f017f951989fb68d7f9d33b5fcfae431339b20f3266",
+      "size": 4487
+    },
+    {
+      "path": "assets/math/ae398e23b2efe5ba.svg",
+      "sha256": "5cd2bf217383e39b5188c8b641a3e66c7a366c4d2ce6dcac6fc8b32224ec2df5",
+      "size": 2610
+    },
+    {
+      "path": "assets/math/ae451f70cdf96409.svg",
+      "sha256": "7874342d3c50443eb7e1b38692ce2dc0a720bbabecd0a8a375e967e4b3020a75",
+      "size": 2390
+    },
+    {
+      "path": "assets/math/aee69a60e1d1c251.svg",
+      "sha256": "c9920a99922077397fa37d90cb54867fb704ea68efeee5b1606f5f8fa45e4c2c",
+      "size": 2384
+    },
+    {
+      "path": "assets/math/b0118c871f39d26c.svg",
+      "sha256": "7e5ce734fcde8ec45e0ed38072eac9f5cf88b95bcf644b864e76268ba592146c",
+      "size": 3166
+    },
+    {
+      "path": "assets/math/b51a60734da64be0.svg",
+      "sha256": "256531b7f0ddb14dd11a59a3019a3361f1607d3fe16fa6d530a461344de8f39e",
+      "size": 923
+    },
+    {
+      "path": "assets/math/b690d7fffb87789d.svg",
+      "sha256": "c4e0627ef7c69fa5d565f0a62680bc7adcbf7892d9f3b4a805fee2b803cdd7e1",
+      "size": 2751
+    },
+    {
+      "path": "assets/math/bac8deef206eb6c5.svg",
+      "sha256": "74bc17d91732b1c86112961ca91b6641d2f2f41994e3d7c30e25454a1744396e",
+      "size": 1266
+    },
+    {
+      "path": "assets/math/bbaab7f62ec6db01.svg",
+      "sha256": "1eebcd258aea03080ad3852ce2cccbfed77766964321093736cb0875b661fd4b",
+      "size": 3451
+    },
+    {
+      "path": "assets/math/c08431185b30a6d7.svg",
+      "sha256": "899fdbe82856115de75973dfd8327fae10882171381b59e9b00d3db2ed33aad6",
+      "size": 1293
+    },
+    {
+      "path": "assets/math/c20913dd3f57b073.svg",
+      "sha256": "842879f462cff8d5635860df7e02a756da00dfaf0d072bf236886bcecb3ab97f",
+      "size": 2733
+    },
+    {
+      "path": "assets/math/c2c53d6694821425.svg",
+      "sha256": "c15eeb9e7a3ff525fbdcd2f175622bd034f0b34899224f9ce2e08a5300d625de",
+      "size": 926
+    },
+    {
+      "path": "assets/math/c588d5aba2d3bf24.svg",
+      "sha256": "3146ca5f562a8df168ee6a8219efcebb94096727b2988c6fbd7d170aefcaff38",
+      "size": 1825
+    },
+    {
+      "path": "assets/math/c63ae6dd4fc9f9dd.svg",
+      "sha256": "34058a2a5d1de088feed7d9825ba218394c9a8bb880b046be7b47307cdd37ce1",
+      "size": 1275
+    },
+    {
+      "path": "assets/math/d1854cae891ec7b2.svg",
+      "sha256": "fb2a8560bbc7122a4dd4f1a0bb9862d4368a63f4b03968884a3a60e7423a852c",
+      "size": 898
+    },
+    {
+      "path": "assets/math/d81451afa3b1d9b6.svg",
+      "sha256": "d726e53c6e4db9febf12703b8a3858eb6ef1d54bb4c6a2e4169054a2223b1c5f",
+      "size": 1880
+    },
+    {
+      "path": "assets/math/e0184adedf913b07.svg",
+      "sha256": "2f88d982a5fd3728e7074ecd6fb13cd57cda0b8ed532fe6a374a33cc9a7bd0ae",
+      "size": 1113
+    },
+    {
+      "path": "assets/math/e148779216942bd3.svg",
+      "sha256": "857c1452625681fabcd6f82768298690a22ff794667223e43f3d546ac489c979",
+      "size": 2427
+    },
+    {
+      "path": "assets/math/e5e987d3158107fc.svg",
+      "sha256": "1801f9c76682a4223cafd2dfd1a0d88e8fab9d58d03b7a6d113b4e698f35018c",
+      "size": 5040
+    },
+    {
+      "path": "assets/math/e65b6ebf7cbd7ef1.svg",
+      "sha256": "0c52ac7e99d50739d28c6ed267b9d29e595a6eadbc330d658908ed26ecbd5ee7",
+      "size": 1441
+    },
+    {
+      "path": "assets/math/e69f20e9f683920d.svg",
+      "sha256": "8b97c6f147719ab8db0510f3da2997d3926dfc9f3b78f5ee0ae95310fa1fe7eb",
+      "size": 1059
+    },
+    {
+      "path": "assets/math/e8771fd6bf2b4247.svg",
+      "sha256": "4a40a1c11111d7d4af17e0a20ca5e2689f0d014a925fae4d61ffcfd905a5c043",
+      "size": 1547
+    },
+    {
+      "path": "assets/math/f72e1801335ae7e0.svg",
+      "sha256": "12a921cbcb50d52d7066fd8f24439c8fd4936bec30dca25a047751438579a57c",
+      "size": 2480
+    },
+    {
+      "path": "data/archive-data.json",
+      "sha256": "87fea426c03363b5060246160cf54ab760ed3792b323f6e044e44973b9ffa8ac",
+      "size": 676720
+    },
+    {
+      "path": "data/downloads.json",
+      "sha256": "f7f4b818a8bae81b02216ce2e27c4406aa4ae5e0c9620f819af57e3889bf581d",
+      "size": 7981
+    },
+    {
+      "path": "data/math-manifest.json",
+      "sha256": "651b4d9be6f5c66ff11a9d26057312a7b424c56e6d46725feb2e42b2ca2860ab",
+      "size": 7838
+    },
+    {
+      "path": "data/render-data.json",
+      "sha256": "89dafa2155b35d437fdca83237bbf86f757aea87716f47a841b35f9ab60a0e17",
+      "size": 331595
+    },
+    {
+      "path": "data/speaker-ranking.json",
+      "sha256": "7733fab92cdf326e58dbfa285b04f1e767f092b5deda8b63861f8c96e274c558",
+      "size": 252133
+    },
+    {
+      "path": "data/stats.json",
+      "sha256": "54f4f73124120bc2fc505fab4b9ef2ae406ca9395ee8efbcd4494557771b62ba",
+      "size": 5603
+    },
+    {
+      "path": "data/themes.json",
+      "sha256": "52cf249532acb50a8052492fe3cc4a0b97eaf823b36fb41a2951baf07316035a",
+      "size": 1705
+    },
+    {
+      "path": "data/validation.json",
+      "sha256": "9750ef700902c34aad9ff03c7f26fff92a475a9ce9eeda3ed0821acc3a587d15",
+      "size": 470
+    },
+    {
+      "path": "downloads/HOWTO-LQP-TeX.md",
+      "sha256": "026ef4f737b7dc72b4333aaba99d5bbe7c2dd8ae46b81f3ff9f83040cae4836d",
+      "size": 2901
+    },
+    {
+      "path": "downloads/LQP-TeX-design-options.pdf",
+      "sha256": "58c426ec56e22de7aff30eec26b140e0ed21f9d31de302d16b1823fa8da20a6e",
+      "size": 551245
+    },
+    {
+      "path": "downloads/LQP-XeLaTeX-source.zip",
+      "sha256": "d27e48acd1005ec591b41310a9f7007a3d7019493372c59027c158b4f8bfa83c",
+      "size": 4513198
+    },
+    {
+      "path": "downloads/LQP-complete-TeX.pdf",
+      "sha256": "43cbca0097e5557b7ebdcd49e265babf6c9c148d48091279e0ee0a4328aac264",
+      "size": 771956
+    },
+    {
+      "path": "downloads/LQP-editable-source.zip",
+      "sha256": "2b87dca31c9dd9cba3dfc9fabb2248f30e580b77d1489c3c226ac5acf52a7682",
+      "size": 18852409
+    },
+    {
+      "path": "downloads/LQP-font-comparison.pdf",
+      "sha256": "4789bde58ea5837bedf6033db46a5a72bab5b8cf5ed556a3cbaba977a44d1361",
+      "size": 307219
+    },
+    {
+      "path": "downloads/LQP-original-documents-and-snapshots.pdf",
+      "sha256": "8a8f9364c252e76a928a32cbed6e438257e1214bbec4e6622f9763453f05c2e3",
+      "size": 12067178
+    },
+    {
+      "path": "downloads/LQP-programmes-TeX.pdf",
+      "sha256": "b90d1b2cd7d35ec90301bd896ebe75ef96d0d4bfd29d39452984f10ed9cf10f0",
+      "size": 529034
+    },
+    {
+      "path": "downloads/LQP-reconstructed-brill.pdf",
+      "sha256": "9e3bb977bce89c10de08e187fd48588fb8873e35837e7c0f808939730ff13c57",
+      "size": 877110
+    },
+    {
+      "path": "downloads/LQP-reconstructed-inter.pdf",
+      "sha256": "9fceaa3dc3fef1bf8af6d011533a6056db91f975106c2136c831d5d2dc7c9f02",
+      "size": 883724
+    },
+    {
+      "path": "downloads/LQP-reconstructed-plex.pdf",
+      "sha256": "48ccbf1bc57277da05f4cf829635e6816c44fc4afdea58d5291039a529819c78",
+      "size": 848618
+    },
+    {
+      "path": "downloads/LQP-speaker-ranking-TeX.pdf",
+      "sha256": "8525794ee77a481fa599abf09b2b75de4ae34fa11e37126d5f359faaffd52fe2",
+      "size": 214875
+    },
+    {
+      "path": "downloads/LQP-speaker-ranking-revised.pdf",
+      "sha256": "78b8e39f35834ef94a5f5cd895ad7f0a1050f87fa3ad6898309cfdda05319577",
+      "size": 286794
+    },
+    {
+      "path": "downloads/LQP-workshops-chronology.pdf",
+      "sha256": "99e1d0f8f09c5b0fddcfe1bf6445baf06fc7149595c3c8bbf87468d1513eff51",
+      "size": 306222
+    },
+    {
+      "path": "downloads/originals/LQP-01-original.pdf",
+      "sha256": "6e24851a9d2be66cd149e64eab4f21a44ed23e7cd643b508404428070045f258",
+      "size": 51483
+    },
+    {
+      "path": "downloads/originals/LQP-02-original.pdf",
+      "sha256": "b30531d67dd6636d23959e07e7ec1b07b1628919d42aa6d14a1be00f4cf73c90",
+      "size": 46819
+    },
+    {
+      "path": "downloads/originals/LQP-03-original.pdf",
+      "sha256": "96b2d01dcdd7d05b327bd86e2a724d21ad1b5ccd8b18f60abd807a322a77e74c",
+      "size": 28927
+    },
+    {
+      "path": "downloads/originals/LQP-04-original.pdf",
+      "sha256": "a18ed59c02839ce20449cccbfbfffe165e05102b42e8fb65761f6b8f6a2b478d",
+      "size": 42029
+    },
+    {
+      "path": "downloads/originals/LQP-05-original.pdf",
+      "sha256": "4111fc0ea1601746aa8ddce38db38fe2527a7b8e1f02cbb5fc6d988079a21c3e",
+      "size": 43618
+    },
+    {
+      "path": "downloads/originals/LQP-06-original.pdf",
+      "sha256": "258fd1ffa7e002b5a24435db4891c3f2a047814151e00bf78538087efe828acc",
+      "size": 24219
+    },
+    {
+      "path": "downloads/originals/LQP-07-original.pdf",
+      "sha256": "89ffa678de4efbe1f6bac0fbeec31d84d487288fbd7be1dabfb9aabdbd26c305",
+      "size": 62340
+    },
+    {
+      "path": "downloads/originals/LQP-08-original.pdf",
+      "sha256": "7fd343c4dba5194cbc3d0817e010f60926b7a86d6e3351b33de977e5b552f316",
+      "size": 33355
+    },
+    {
+      "path": "downloads/originals/LQP-09-original.pdf",
+      "sha256": "d329418d2b45ac0f1fa959263a4566a97b29bfab7b3edd222aff7eb9df5f3086",
+      "size": 59641
+    },
+    {
+      "path": "downloads/originals/LQP-10-original.pdf",
+      "sha256": "c67195151e7d04fd986bc90e5702a49734677c7b7afafef3b22e5f20cd8ec62d",
+      "size": 56489
+    },
+    {
+      "path": "downloads/originals/LQP-11-original.pdf",
+      "sha256": "d2f4c8b8857548a71131d0c8c36dc6822ba993d41f0e52edac6f4e990eaae37a",
+      "size": 56218
+    },
+    {
+      "path": "downloads/originals/LQP-12-original.pdf",
+      "sha256": "5286ee615b2a53586698b4b5aa3495b13ee7e64a7ad2c3b020e6a6c0458acab5",
+      "size": 25680
+    },
+    {
+      "path": "downloads/originals/LQP-13-original.pdf",
+      "sha256": "68bdb900d459f4cf54b4f0a8e901cf1c1d95e0dbd54b8296557588c5edf80a32",
+      "size": 91399
+    },
+    {
+      "path": "downloads/originals/LQP-14-original.pdf",
+      "sha256": "4bea269403b4910f5d339ed51e0eb834356b943898d63f3b1a34338a9265d549",
+      "size": 30756
+    },
+    {
+      "path": "downloads/originals/LQP-15-original.pdf",
+      "sha256": "c667a99589a504855abaf7878369f540795576b75b4b3d01bfe443936d6b8707",
+      "size": 89906
+    },
+    {
+      "path": "downloads/originals/LQP-16-original.pdf",
+      "sha256": "d43f09a113072a319713df5e93590743922b287f0547b45c94b282da48e9f361",
+      "size": 33010
+    },
+    {
+      "path": "downloads/originals/LQP-17-original.pdf",
+      "sha256": "01c5b7ffb13f6131a8e21fe2aae885a2a15875aa7cc39bdf6e25e23e6c6baea3",
+      "size": 90283
+    },
+    {
+      "path": "downloads/originals/LQP-18-original.pdf",
+      "sha256": "23c11f2c256a3384b1fae327ea970d0a15be8db9fb1e097168d546d317ea03ff",
+      "size": 26389
+    },
+    {
+      "path": "downloads/originals/LQP-19-original.pdf",
+      "sha256": "abfcc5e6376478db27a999a7ece983c7f6e4410e2c641ced5c0eab5da90be516",
+      "size": 90728
+    },
+    {
+      "path": "downloads/originals/LQP-20-original.pdf",
+      "sha256": "b2b076021100f38762daee7de34c3274e070c09881e046ea5ce91eaa14ec582c",
+      "size": 45490
+    },
+    {
+      "path": "downloads/originals/LQP-21-original.pdf",
+      "sha256": "79186c6922ffde906659571c95a19cbd44b62e9eb62d3d5e83415e4d68317712",
+      "size": 91353
+    },
+    {
+      "path": "downloads/originals/LQP-22-original.pdf",
+      "sha256": "89019fcbce93a0a06b26155e6fa14684138516b3cfaf44d709f87c076ef69b4b",
+      "size": 45618
+    },
+    {
+      "path": "downloads/originals/LQP-23-original.pdf",
+      "sha256": "94b48184365ddb6f9051f3cd23e621981460714f7e6488e19eaa2763f377304a",
+      "size": 91931
+    },
+    {
+      "path": "downloads/originals/LQP-24-original.pdf",
+      "sha256": "8ecf061ac3488a29ee27c431006d0f5c805923d0303024b01dc5d215913937bf",
+      "size": 47011
+    },
+    {
+      "path": "downloads/originals/LQP-25-original.pdf",
+      "sha256": "0901014c89051e04fd372ddcad9877ab4fb349e9f3b66444e5416c2be18795ac",
+      "size": 94436
+    },
+    {
+      "path": "downloads/originals/LQP-26-original.pdf",
+      "sha256": "1d56e273941a81d29047c5e0d0d7fd307908ce332df23d763dea6a378b30666d",
+      "size": 46003
+    },
+    {
+      "path": "downloads/originals/LQP-28-original.pdf",
+      "sha256": "718cb47182a748496fee44387f38c1d594d7c1afce4f015d32e62253a68344a7",
+      "size": 91781
+    },
+    {
+      "path": "downloads/originals/LQP-29-original.pdf",
+      "sha256": "ace195faefada5d8ddbb085a9a57bd81f8911beb24ad8eecfbd9c1a09ece3986",
+      "size": 45645
+    },
+    {
+      "path": "downloads/originals/LQP-30-original.pdf",
+      "sha256": "1646b5854f7f287904bb8022ac1dbdfeae1c51a35f97915665f0b95b79d8ad4a",
+      "size": 45736
+    },
+    {
+      "path": "downloads/originals/LQP-31-original.pdf",
+      "sha256": "65e64a362458ae1a8fedb652ba657fcbeda6d56b3f4d3fb4765d10092b1ca68f",
+      "size": 45467
+    },
+    {
+      "path": "downloads/originals/LQP-32-original.pdf",
+      "sha256": "7ec61b66004a5f7c12376a8ba579b58a51dc525fe7150c0f3cb02473df3718fe",
+      "size": 76441
+    },
+    {
+      "path": "downloads/originals/LQP-34-original.pdf",
+      "sha256": "280bafb21484d191155660fa6f9ba3dbb6842b26d218ecee207a941c0ac0df22",
+      "size": 40453
+    },
+    {
+      "path": "downloads/originals/LQP-35-original.pdf",
+      "sha256": "5afb2fd483820f9df1f340e50ff6ae46b06c6f80ffa3f2b8b4caa558021dfee6",
+      "size": 45924
+    },
+    {
+      "path": "downloads/originals/LQP-36-original.pdf",
+      "sha256": "f629b46720178694dbc024dccd61b6edd6c3d6ed1da12546ab4a37045dd4e02f",
+      "size": 45874
+    },
+    {
+      "path": "downloads/originals/LQP-37-original.pdf",
+      "sha256": "99d9623183d153acb94b77d5c25eb4035a80edb71e953e5846eaa9e368b0b60e",
+      "size": 39170
+    },
+    {
+      "path": "downloads/originals/LQP-38-original.pdf",
+      "sha256": "84f94b562181701e0ce73c6392c2509f7c771c535a9344717f3ad37a5594264d",
+      "size": 41618
+    },
+    {
+      "path": "downloads/originals/LQP-39-original.pdf",
+      "sha256": "f011cee2e9ae89094c774039f372066ea4be941eaf402658a6ee1fad8ec219b5",
+      "size": 43839
+    },
+    {
+      "path": "downloads/originals/LQP-40-original.pdf",
+      "sha256": "878e0e7cf0c793e4d2f265ddbe977ee0be043ad693b79397b6faefcb814e8058",
+      "size": 18830
+    },
+    {
+      "path": "downloads/originals/LQP-41-original.pdf",
+      "sha256": "0ff2aa5d210db8a5b7ffe5b722332de86f570de7f3b5c9542b9985160c09a101",
+      "size": 15738
+    },
+    {
+      "path": "downloads/originals/LQP-42-original.pdf",
+      "sha256": "cfcd15f602b567ff0a57f0c6e9797f3cc3b283199e2ab36b824b9283feae44c8",
+      "size": 16817
+    },
+    {
+      "path": "downloads/originals/LQP-43-original.pdf",
+      "sha256": "025fbe343dd362227f715267f393281a6a0535c82ddcb67cefc6f021642ce322",
+      "size": 601196
+    },
+    {
+      "path": "downloads/originals/LQP-44-original.pdf",
+      "sha256": "295d0b1b748587f673a65000a252987f091cd704e805770f43c856e53c87ffc9",
+      "size": 22654
+    },
+    {
+      "path": "downloads/originals/LQP-45-original.pdf",
+      "sha256": "c32ed8af88de6fda6e8c7d31f87c0d18019c051a96d6adeb8cae2dd82ea3ff08",
+      "size": 213434
+    },
+    {
+      "path": "downloads/originals/LQP-46-original.pdf",
+      "sha256": "4740919d40e0c2f65855c1deeaa00736523703a13d8bb72c4e5a784d34848e27",
+      "size": 17329
+    },
+    {
+      "path": "downloads/originals/LQP-47-original.pdf",
+      "sha256": "2f68508bd81e85563e6301b327b4f75e558a0f8f8918302c5be828017a439b6b",
+      "size": 21214
+    },
+    {
+      "path": "downloads/originals/LQP-48-original.pdf",
+      "sha256": "8192f26d24e6e15d6394c8af0eadfc4bc043ea2831b328dfa207a601d39da265",
+      "size": 21934
+    },
+    {
+      "path": "downloads/originals/LQP-49-original.pdf",
+      "sha256": "bc3db6f9d372dd291889f7310235dcf8660d0bdd0a42c5012f0d5f153c0bb985",
+      "size": 178425
+    },
+    {
+      "path": "downloads/originals/LQP-50-original.pdf",
+      "sha256": "6fd61e186fcf7d49fbef6fa926161ab2d1dd2b87095527d23c4beb2688ca974b",
+      "size": 94948
+    },
+    {
+      "path": "downloads/originals/LQP-51-original.pdf",
+      "sha256": "e36132cad90f275d90cbce86db73f5bc4c87c043fc3988cc60cb83f259da8d49",
+      "size": 19307
+    },
+    {
+      "path": "downloads/originals/LQP-52-original.pdf",
+      "sha256": "2c778c3a80e275b8f25f309be36d996df17a26da594af66094a8c8bd24a5684f",
+      "size": 20248
+    },
+    {
+      "path": "downloads/originals/LQP-53-original.pdf",
+      "sha256": "3ffc1af0a0e6560ea7df38a031abe17ec1c5584a0098d7762dd69c5133a0aaa7",
+      "size": 19967
+    },
+    {
+      "path": "downloads/programmes/LQP-01-reconstructed.pdf",
+      "sha256": "a475f59d28130b30b311b1e17b14b2730f4b1233a3a3ac677f0830ffca84f18d",
+      "size": 207676
+    },
+    {
+      "path": "downloads/programmes/LQP-02-reconstructed.pdf",
+      "sha256": "65c5b1111001119f82a642f302a56f8d718a3e41da5b11f788a2ba1558cf56cf",
+      "size": 207595
+    },
+    {
+      "path": "downloads/programmes/LQP-03-reconstructed.pdf",
+      "sha256": "bea89773d88779e41fc8e4076494d65d5df9bd90fc5be6ef3419fe1d6f7c0a5a",
+      "size": 191378
+    },
+    {
+      "path": "downloads/programmes/LQP-04-reconstructed.pdf",
+      "sha256": "6c1aa104b7ebfdb2581e0ba46adc38f7160c98d564bd82601ba9872bfc72b003",
+      "size": 191265
+    },
+    {
+      "path": "downloads/programmes/LQP-05-reconstructed.pdf",
+      "sha256": "986577a9de6be7881d5c3abc68b1c9dee1bc9c94e501c5e59c7dcded036d89e2",
+      "size": 191145
+    },
+    {
+      "path": "downloads/programmes/LQP-06-reconstructed.pdf",
+      "sha256": "2b15881d342c845484c412d179b9603d9b9be40e464ace6328764e7663eaa09f",
+      "size": 191627
+    },
+    {
+      "path": "downloads/programmes/LQP-07-reconstructed.pdf",
+      "sha256": "6360a8ef7a7b6516d93b6c43ea454a02617abebb6e55408ef02053473cbd01a3",
+      "size": 191516
+    },
+    {
+      "path": "downloads/programmes/LQP-08-reconstructed.pdf",
+      "sha256": "8011fca59a12d409d9171beb65ce2f104b9390241a1c6a1e6015673c93e0ed2e",
+      "size": 192092
+    },
+    {
+      "path": "downloads/programmes/LQP-09-reconstructed.pdf",
+      "sha256": "1f694b5f28d0ec22aa99a75dd05a75e527ea93480b465e130047c6ef5fa7cc25",
+      "size": 207495
+    },
+    {
+      "path": "downloads/programmes/LQP-10-reconstructed.pdf",
+      "sha256": "93224f4020ecf1c8a125c578cf127697c4fbf2806cf2fe4743ed48c600e40c1c",
+      "size": 191391
+    },
+    {
+      "path": "downloads/programmes/LQP-11-reconstructed.pdf",
+      "sha256": "7362c079e7f49d08a84ba773c8b7f34306b923d7f6a2eab07b0df39351cfd0da",
+      "size": 191298
+    },
+    {
+      "path": "downloads/programmes/LQP-12-reconstructed.pdf",
+      "sha256": "bbd7e7479728550928ae31e0a60a478cc01c6b7f33b9b754d8bd0db7f8c5877e",
+      "size": 191450
+    },
+    {
+      "path": "downloads/programmes/LQP-13-reconstructed.pdf",
+      "sha256": "7aae6534d96c402b802a52e2e39f686cbd98d82652cdfcb52ce35f6157480f8b",
+      "size": 191266
+    },
+    {
+      "path": "downloads/programmes/LQP-14-reconstructed.pdf",
+      "sha256": "cfb6f6eabb41757708bf7b42a633ebfd7123c8f8567af15eb959b43f08937215",
+      "size": 191263
+    },
+    {
+      "path": "downloads/programmes/LQP-15-reconstructed.pdf",
+      "sha256": "05f83c65714989d6848d63219956aabc585cd446725ce2f396f31b8b05b81440",
+      "size": 191419
+    },
+    {
+      "path": "downloads/programmes/LQP-16-reconstructed.pdf",
+      "sha256": "6cbf960f89597e9ceeb825eb835651d7a417906414444ef83b8ed2b1b5a08385",
+      "size": 191447
+    },
+    {
+      "path": "downloads/programmes/LQP-17-reconstructed.pdf",
+      "sha256": "daa2fd3c73f5035660555418f8dac832e4e6c8b00c11b8724e2df95b285b7417",
+      "size": 191329
+    },
+    {
+      "path": "downloads/programmes/LQP-18-reconstructed.pdf",
+      "sha256": "6212d07435fdc03714eaa9f9754b56d771e2c4d3961f347612d1123423c0a470",
+      "size": 197587
+    },
+    {
+      "path": "downloads/programmes/LQP-19-reconstructed.pdf",
+      "sha256": "5c84e8764ca779e24d6c89eb3e01cd7514facf962d14a01140d8b6179010729d",
+      "size": 190936
+    },
+    {
+      "path": "downloads/programmes/LQP-20-reconstructed.pdf",
+      "sha256": "c966e3238fd72792ae8ea83f9ab53e50d8ebdefe66b5f13dc50afa61c59eb824",
+      "size": 191825
+    },
+    {
+      "path": "downloads/programmes/LQP-21-reconstructed.pdf",
+      "sha256": "7bb75b9e9356fdc495f6e84d6ff13d5689acfe08e62f45e6640a666cd7e2064b",
+      "size": 191164
+    },
+    {
+      "path": "downloads/programmes/LQP-22-reconstructed.pdf",
+      "sha256": "bb6ca155718822f6cdd028063cf2427837c04222e4b8b023c035b501e3e9c022",
+      "size": 191496
+    },
+    {
+      "path": "downloads/programmes/LQP-23-reconstructed.pdf",
+      "sha256": "8d0a5e392a1eea51a2196b13fef91151dd47e7f9b0495d31828a7fb7bd0248ee",
+      "size": 191214
+    },
+    {
+      "path": "downloads/programmes/LQP-24-reconstructed.pdf",
+      "sha256": "0996520e53ae44749c10e3a99d916e3b2055c70d052abc9125777b86425c38a8",
+      "size": 208866
+    },
+    {
+      "path": "downloads/programmes/LQP-25-reconstructed.pdf",
+      "sha256": "874122d4285cd068cf19ec45ee09924edcb6752b11aa2c28bc77f2f2e66016d8",
+      "size": 191058
+    },
+    {
+      "path": "downloads/programmes/LQP-26-reconstructed.pdf",
+      "sha256": "084da6e585034d4e3911e45da89da343d22407d5dad68bfb03d2914c67f8662a",
+      "size": 191828
+    },
+    {
+      "path": "downloads/programmes/LQP-27-reconstructed.pdf",
+      "sha256": "6973f46c202809173c85a37ba3e81b57e62ec2b7ef27fe99c6ace67c3d8cf688",
+      "size": 189894
+    },
+    {
+      "path": "downloads/programmes/LQP-28-reconstructed.pdf",
+      "sha256": "48d4277ea8d2580bcfa832eea8963076dacbab5a8759432511792ece47da4636",
+      "size": 191258
+    },
+    {
+      "path": "downloads/programmes/LQP-29-reconstructed.pdf",
+      "sha256": "ffab929dd4b619ae7bd6ffab87c48d8c2b7bd60c904c171f90e667eb75493fe1",
+      "size": 191495
+    },
+    {
+      "path": "downloads/programmes/LQP-30-reconstructed.pdf",
+      "sha256": "f699915222bf00f58845e706bbd355f64a28e4fbabf0500111b81686396462e2",
+      "size": 191294
+    },
+    {
+      "path": "downloads/programmes/LQP-31-reconstructed.pdf",
+      "sha256": "aeec0e89ad4d072965124ea18ef11aedfc41c0de540eade6c3b175b40f27fae5",
+      "size": 191586
+    },
+    {
+      "path": "downloads/programmes/LQP-32-reconstructed.pdf",
+      "sha256": "637273db35bb3727de883f4294ab0e632dc4b57c739f0541dbe6003ed2fa70b8",
+      "size": 191856
+    },
+    {
+      "path": "downloads/programmes/LQP-33-reconstructed.pdf",
+      "sha256": "fdebe41b3ccc741abb8d95d3b752a5c68663f610a7d531bcd587e61c630200d6",
+      "size": 190004
+    },
+    {
+      "path": "downloads/programmes/LQP-34-reconstructed.pdf",
+      "sha256": "64d74b6bfbe45990b692b4a6e5e2fc3fbff46fa9bbe7fd6a98e7fceba3e45507",
+      "size": 191625
+    },
+    {
+      "path": "downloads/programmes/LQP-35-reconstructed.pdf",
+      "sha256": "13c314aa4309685595f2780041cfe3386952218a310e21d70d887f35d94a4d82",
+      "size": 191746
+    },
+    {
+      "path": "downloads/programmes/LQP-36-reconstructed.pdf",
+      "sha256": "13e434de9e8088e2ad312b566fb6e5af344e4fd476a3cab6457b3351eb883a02",
+      "size": 191754
+    },
+    {
+      "path": "downloads/programmes/LQP-37-reconstructed.pdf",
+      "sha256": "5a9c30919706dd960bdd3de160d5f0fc011dfb112b6707e02354efaeb71185c9",
+      "size": 191498
+    },
+    {
+      "path": "downloads/programmes/LQP-38-reconstructed.pdf",
+      "sha256": "5374644806ddcb7b450c7bfc11ceeac99b244a9fc984c9630365cb3644446247",
+      "size": 208040
+    },
+    {
+      "path": "downloads/programmes/LQP-39-reconstructed.pdf",
+      "sha256": "edecdf0ede19a45286f31ebade87b443a8d6f8e6c031b38227adff3c51774d1d",
+      "size": 192111
+    },
+    {
+      "path": "downloads/programmes/LQP-40-reconstructed.pdf",
+      "sha256": "66e4337e9988357888e58a9c1303c9351e9da20d076cf47532f30df963c98384",
+      "size": 191846
+    },
+    {
+      "path": "downloads/programmes/LQP-41-reconstructed.pdf",
+      "sha256": "a0be7822b9a59a33b4cf4b473863ad3617f1dca172aaf545e60f6e34232074bd",
+      "size": 191369
+    },
+    {
+      "path": "downloads/programmes/LQP-42-reconstructed.pdf",
+      "sha256": "2e7c80e9a1b85c61ef103225062681e721d1e4e6a6e8788404889e638c5034e7",
+      "size": 191539
+    },
+    {
+      "path": "downloads/programmes/LQP-43-reconstructed.pdf",
+      "sha256": "2c39b5a99e08e19494d4b080730f04a7ac66f05e03033531ec367b515988557f",
+      "size": 193065
+    },
+    {
+      "path": "downloads/programmes/LQP-44-reconstructed.pdf",
+      "sha256": "ef7781a24aa7133e3d935f5959fdebb58977572d820f911b14d41329ad0b27e1",
+      "size": 207809
+    },
+    {
+      "path": "downloads/programmes/LQP-45-reconstructed.pdf",
+      "sha256": "756d7d28cb14f4632326f7854eea7486633d661df6bb905afb57af6bdd425d15",
+      "size": 192391
+    },
+    {
+      "path": "downloads/programmes/LQP-46-reconstructed.pdf",
+      "sha256": "e3c9c8f3c59a6d31523def978d3f6b4cdd1d4a0107f59c6126cdc832d421bedf",
+      "size": 191595
+    },
+    {
+      "path": "downloads/programmes/LQP-47-reconstructed.pdf",
+      "sha256": "b9b1d46dee4b1646527792a3639c3822d064261b0c601c37fbc1903eae2d1577",
+      "size": 192214
+    },
+    {
+      "path": "downloads/programmes/LQP-48-reconstructed.pdf",
+      "sha256": "bf0fd0aa5104ec18ec428a92e90ea9fc017e0f5ebacc27053a9c3fe7c78c791c",
+      "size": 195828
+    },
+    {
+      "path": "downloads/programmes/LQP-49-reconstructed.pdf",
+      "sha256": "bcf88de5b69631c10f2c899aba8f36a3a4ef727c5c7c4143f7f7ea6032c490a5",
+      "size": 192314
+    },
+    {
+      "path": "downloads/programmes/LQP-50-reconstructed.pdf",
+      "sha256": "97a51798711a0999a31b32a026faaa9d79ac062be04451033fee1e12f682e095",
+      "size": 191460
+    },
+    {
+      "path": "downloads/programmes/LQP-51-reconstructed.pdf",
+      "sha256": "e5570c5401a88b0d45857238612ffa7a255260b3ba9e504118b3001e37bb26bd",
+      "size": 209183
+    },
+    {
+      "path": "downloads/programmes/LQP-52-reconstructed.pdf",
+      "sha256": "74e99967311b5527226008fb93c9bf6be10e5e645203b77086ab154ee7644732",
+      "size": 192824
+    },
+    {
+      "path": "downloads/programmes/LQP-53-reconstructed.pdf",
+      "sha256": "f3787ac7bed06d0900412b3357693bb1030e90412b0c5ad983477e1994b0ec6f",
+      "size": 191957
+    },
+    {
+      "path": "downloads/snapshots/LQP-20-website.pdf",
+      "sha256": "dfd021d0252336832c45264cf40e0a5f1a7d2d02907cf7c0ba05f1c795cb6161",
+      "size": 150649
+    },
+    {
+      "path": "downloads/snapshots/LQP-22-website.pdf",
+      "sha256": "d4afb2a3e4350b52be8df5256b747efdcf372e4cfb6c5478d0cdf7c230110dae",
+      "size": 116263
+    },
+    {
+      "path": "downloads/snapshots/LQP-24-website.pdf",
+      "sha256": "060ebe166f278ce4ce547f6c2e886aea26f2223ce16cb2b3189a6e2b59843be4",
+      "size": 408912
+    },
+    {
+      "path": "downloads/snapshots/LQP-26-website.pdf",
+      "sha256": "0d411522b8732850a45dfa90b7ab47ad9da77140e1c91923a8a606bbbef8062a",
+      "size": 91877
+    },
+    {
+      "path": "downloads/snapshots/LQP-29-website.pdf",
+      "sha256": "8f901041bc49de1178a0c73e49791c91a2c765610298c48fa3eb741975b83570",
+      "size": 77552
+    },
+    {
+      "path": "downloads/snapshots/LQP-30-website.pdf",
+      "sha256": "6d2a402149aea9c5d333b51a0ce6aa0cf179d0ae281930e5b20d45465c101961",
+      "size": 76415
+    },
+    {
+      "path": "downloads/snapshots/LQP-31-website.pdf",
+      "sha256": "2e27505cd8697411e1038ab946ab8a114ae07675978395186048338bd50c38ed",
+      "size": 187857
+    },
+    {
+      "path": "downloads/snapshots/LQP-32-website.pdf",
+      "sha256": "6529a3dac52b077909bafd7679efc38124ddfd487e028024dcb81458ec9aa7de",
+      "size": 98595
+    },
+    {
+      "path": "downloads/snapshots/LQP-33-website.pdf",
+      "sha256": "ea5a0f868b5a5df5e3fd48220e96bf7ab6b44c1b3d60550e334e4c43f4945593",
+      "size": 70154
+    },
+    {
+      "path": "downloads/snapshots/LQP-34-website.pdf",
+      "sha256": "78a00e905250cf7477237b7bcb61cfc7bfd64447eda1795f14296728d87328dc",
+      "size": 158810
+    },
+    {
+      "path": "downloads/snapshots/LQP-35-website.pdf",
+      "sha256": "69f557fda5c83440d4ccb4d6406b06b964a7bb611eb0fcad7407ff4939f83398",
+      "size": 105708
+    },
+    {
+      "path": "downloads/snapshots/LQP-36-website.pdf",
+      "sha256": "0ae55c0e445d404e2e72f4ad41db03c786fdb51253d654816e4e8c487fc4475e",
+      "size": 140951
+    },
+    {
+      "path": "downloads/snapshots/LQP-37-website.pdf",
+      "sha256": "5d7a0b4fc2e34e3ed758b025a221cb30f33d3c7ea439867222d4aff0ddd2ec8f",
+      "size": 101220
+    },
+    {
+      "path": "downloads/snapshots/LQP-38-website.pdf",
+      "sha256": "cde27111dbeaf1b9d2b826c48e76e7a0754f1d6fe7ce80a5b3b87193c98b058d",
+      "size": 95872
+    },
+    {
+      "path": "downloads/snapshots/LQP-39-website.pdf",
+      "sha256": "c3ae2b109d03057950472e1553b409c919d9d3ca079eee74a2aa5b64e8899798",
+      "size": 98407
+    },
+    {
+      "path": "downloads/snapshots/LQP-40-website.pdf",
+      "sha256": "1f8e285be2c74fa95c7f1b309b92c5f1079d56b9c24ca8fa94dfc2905e55e538",
+      "size": 157953
+    },
+    {
+      "path": "downloads/snapshots/LQP-41-website.pdf",
+      "sha256": "89a56653508c97c761cfce880ce62d18352c11351dd6e291c097c7ba96e20e65",
+      "size": 98026
+    },
+    {
+      "path": "downloads/snapshots/LQP-42-website.pdf",
+      "sha256": "4c388b24b6d4f204da88edee2b88cfb7181fb24ae28992f209e322dea0b5778c",
+      "size": 101647
+    },
+    {
+      "path": "downloads/snapshots/LQP-43-website.pdf",
+      "sha256": "3e5b10660450953e9ffea4d287cc73b33ab4b6004fb152f3186d876fd779c1bc",
+      "size": 1221956
+    },
+    {
+      "path": "downloads/snapshots/LQP-44-website.pdf",
+      "sha256": "8165b444753c827c60afada15c1dcf1896bbc118b287ae7a06eb865b78109764",
+      "size": 146309
+    },
+    {
+      "path": "downloads/snapshots/LQP-45-website.pdf",
+      "sha256": "ec351d754967cf7252dc07a1963d927c3412232e037d3fabc5bbc8918051c1ce",
+      "size": 342260
+    },
+    {
+      "path": "downloads/snapshots/LQP-46-website.pdf",
+      "sha256": "ae41ed3d9aaa527a538bb8ef9c58a1b88fa9604417486dcaafc03ab84188c79a",
+      "size": 1134434
+    },
+    {
+      "path": "downloads/snapshots/LQP-47-website.pdf",
+      "sha256": "52515a098e4eb0ef8a46f0873f9869c3c901791eb42f0f267831b0df70043c67",
+      "size": 353019
+    },
+    {
+      "path": "downloads/snapshots/LQP-48-website.pdf",
+      "sha256": "36398089a2bdf2cc0609def44ef130c5b4ca7e4093250df18331628b73bb9828",
+      "size": 960144
+    },
+    {
+      "path": "downloads/snapshots/LQP-49-website.pdf",
+      "sha256": "cc2d9e73d602c6702aad84a90901eada4958ca559ed69764ae74f91b944f8d84",
+      "size": 245749
+    },
+    {
+      "path": "downloads/snapshots/LQP-50-website.pdf",
+      "sha256": "591a95bcf8d7943d7a3ccb66d3ecfc6dc17bedc02bbb0de10821b5048ba12522",
+      "size": 36486
+    },
+    {
+      "path": "downloads/snapshots/LQP-51-website.pdf",
+      "sha256": "a9aa25a1307ebe7945dceecb3a5ffe639e9d555e4a0300d490b15bafb1012d98",
+      "size": 360758
+    },
+    {
+      "path": "downloads/snapshots/LQP-52-website.pdf",
+      "sha256": "a0186a860acfdd38b07413d37056003af225e8e0e3723aa8378b7dfb4f97209d",
+      "size": 129722
+    },
+    {
+      "path": "downloads/snapshots/LQP-53-website.pdf",
+      "sha256": "48c1fde6e10455f6ec703f8e7fc64342ffa727c4fbc79eab87b2d9b9ecdb14f6",
+      "size": 176932
+    },
+    {
+      "path": "index.html",
+      "sha256": "fdd890a330a011d0846d649147f23ad635cc1607fa1bba78505a088901f0b261",
+      "size": 6111
+    },
+    {
+      "path": "site-config.js",
+      "sha256": "38a659fcbe477533259d8427b2b53e5082714cdfc1148f466beaca889249c919",
+      "size": 338
+    },
+    {
+      "path": "styles.css",
+      "sha256": "b088850e43a96e6c0f1a45b215fdb173e759948f7a6108139c999d2a254da8c6",
+      "size": 33485
+    }
+  ]
+}
