@@ -11,7 +11,7 @@ let theme = {...DEFAULT_THEME};
 if (SITE_FEATURES.designOptions) try {const saved = JSON.parse(localStorage.getItem('lqp-design-studio-theme') || '{}'); theme = {...theme,...saved}; if (theme.accent?.toUpperCase() === '#B72E2B') theme.accent = DEFAULT_THEME.accent;} catch {}
 let data = [], renderData = {}, ranking = [], stats = {}, themes = {}, downloads = {}, talks = [];
 let activeWorkshop = 53, view = 'overview', navAscending = false, navQuery = '', navCity = '';
-let talkQuery = '', talkYear = '', talkCity = '', abstractsOnly = false, speakerFilter = '', talkLimit = 50;
+let talkQuery = '', talkYear = '', talkCity = '', abstractsOnly = false, speakerFilter = '';
 let speakerQuery = '', speakerLimit = 20;
 let noticeTimer;
 
@@ -170,20 +170,18 @@ function renderTalkResult(t) {
 }
 function updateTalkResults() {
   const filtered = filteredTalks();
-  $('#talk-results-label').innerHTML = `<span>${filtered.length.toLocaleString()} of ${stats.talk_slots} talks</span>${filtered.length > talkLimit ? `<span>Showing ${Math.min(talkLimit,filtered.length)}</span>`:''}`;
-  $('#talk-results').innerHTML = filtered.slice(0,talkLimit).map(renderTalkResult).join('') || '<div class="empty-state"><h2>No matching talks</h2><p>Try another name, title, year or venue.</p></div>';
-  $('#more-talks').hidden = filtered.length <= talkLimit;
+  $('#talk-results-label').innerHTML = `<span>${filtered.length.toLocaleString()} of ${stats.talk_slots} talks</span>`;
+  $('#talk-results').innerHTML = filtered.map(renderTalkResult).join('') || '<div class="empty-state"><h2>No matching talks</h2><p>Try another name, title, year or venue.</p></div>';
   $$('[data-open-workshop]',$('#talk-results')).forEach(button => button.addEventListener('click',() => {const id = button.dataset.entry;setView('programme',button.dataset.openWorkshop);const entry = document.getElementById(id);if (entry) {entry.scrollIntoView({behavior:'instant',block:'center'});entry.style.background = 'var(--accent-soft)';setTimeout(() => entry.style.background = '',1600);}}));
 }
 function renderTalkSearch() {
-  $('#content').innerHTML = `<div class="document"><header class="view-heading"><span class="eyebrow">SEARCH THE PROGRAMMES</span><h1>Talks &amp; abstracts</h1><p>${stats.talk_slots} talks across the recovered programmes. Search by speaker, title or words from an abstract.</p></header><label class="search-field large-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><input id="talk-search" type="search" value="${esc(talkQuery)}" placeholder="Search talks, speakers and abstracts" aria-label="Search talks, speakers and abstracts"></label><div class="talk-filters"><select id="talk-year" aria-label="Filter talks by year"><option value="">All years</option>${stats.years.filter(y => y.count).map(y => `<option value="${y.year}" ${talkYear == y.year ? 'selected':''}>${y.year}</option>`).join('')}</select><select id="talk-city" aria-label="Filter talks by venue"><option value="">All venues</option>${stats.cities.map(c => `<option value="${esc(c.city)}" ${talkCity === c.city ? 'selected':''}>${esc(c.city)}</option>`).join('')}</select><label class="checkbox-label"><input id="abstracts-only" type="checkbox" ${abstractsOnly ? 'checked':''}>With abstract</label>${speakerFilter ? `<span class="filter-token">${esc(speakerFilter)}<button id="remove-speaker" aria-label="Remove speaker filter">×</button></span>`:''}<button id="clear-talks" class="text-button">Clear filters</button></div><p id="talk-results-label" class="results-label" aria-live="polite"></p><div id="talk-results"></div><button id="more-talks" class="button more-results">Show 50 more talks</button></div>`;
-  $('#talk-search').addEventListener('input',event => {talkQuery = event.target.value;talkLimit = 50;updateTalkResults();});
-  $('#talk-year').addEventListener('change',event => {talkYear = event.target.value;talkLimit = 50;updateTalkResults();});
-  $('#talk-city').addEventListener('change',event => {talkCity = event.target.value;talkLimit = 50;updateTalkResults();});
-  $('#abstracts-only').addEventListener('change',event => {abstractsOnly = event.target.checked;talkLimit = 50;updateTalkResults();});
+  $('#content').innerHTML = `<div class="document"><header class="view-heading"><span class="eyebrow">SEARCH THE PROGRAMMES</span><h1>Talks &amp; abstracts</h1><p>${stats.talk_slots} talks across the recovered programmes. Search by speaker, title or words from an abstract.</p></header><label class="search-field large-search"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><input id="talk-search" type="search" value="${esc(talkQuery)}" placeholder="Search talks, speakers and abstracts" aria-label="Search talks, speakers and abstracts"></label><div class="talk-filters"><select id="talk-year" aria-label="Filter talks by year"><option value="">All years</option>${stats.years.filter(y => y.count).map(y => `<option value="${y.year}" ${talkYear == y.year ? 'selected':''}>${y.year}</option>`).join('')}</select><select id="talk-city" aria-label="Filter talks by venue"><option value="">All venues</option>${stats.cities.map(c => `<option value="${esc(c.city)}" ${talkCity === c.city ? 'selected':''}>${esc(c.city)}</option>`).join('')}</select><label class="checkbox-label"><input id="abstracts-only" type="checkbox" ${abstractsOnly ? 'checked':''}>With abstract</label>${speakerFilter ? `<span class="filter-token">${esc(speakerFilter)}<button id="remove-speaker" aria-label="Remove speaker filter">×</button></span>`:''}<button id="clear-talks" class="text-button">Clear filters</button></div><p id="talk-results-label" class="results-label" aria-live="polite"></p><div id="talk-results"></div></div>`;
+  $('#talk-search').addEventListener('input',event => {talkQuery = event.target.value;updateTalkResults();});
+  $('#talk-year').addEventListener('change',event => {talkYear = event.target.value;updateTalkResults();});
+  $('#talk-city').addEventListener('change',event => {talkCity = event.target.value;updateTalkResults();});
+  $('#abstracts-only').addEventListener('change',event => {abstractsOnly = event.target.checked;updateTalkResults();});
   $('#remove-speaker')?.addEventListener('click',() => {speakerFilter = '';renderTalkSearch();});
-  $('#clear-talks').addEventListener('click',() => {talkQuery = '';talkYear = '';talkCity = '';abstractsOnly = false;speakerFilter = '';talkLimit = 50;renderTalkSearch();});
-  $('#more-talks').addEventListener('click',() => {talkLimit += 50;updateTalkResults();});
+  $('#clear-talks').addEventListener('click',() => {talkQuery = '';talkYear = '';talkCity = '';abstractsOnly = false;speakerFilter = '';renderTalkSearch();});
   updateTalkResults();
 }
 function updateSpeakerRows() {
@@ -191,7 +189,7 @@ function updateSpeakerRows() {
   $('#speaker-table-body').innerHTML = filtered.slice(0,speakerLimit).map(s => `<tr><td>${s.rank}</td><td><button class="speaker-name" data-speaker="${esc(s.name)}">${esc(s.name)}</button><div class="speaker-workshops">LQP ${s.workshops.join(', ')}</div></td><td class="speaker-score">${s.total}</td></tr>`).join('') || '<tr><td colspan="3">No matching speakers.</td></tr>';
   $('#more-speakers').hidden = filtered.length <= speakerLimit;
   $('#speaker-result-count').textContent = `${filtered.length} speakers${speakerQuery ? ' matching your search':''}`;
-  $$('[data-speaker]',$('#speaker-table-body')).forEach(button => button.addEventListener('click',() => {speakerFilter = button.dataset.speaker;talkQuery = '';talkYear = '';talkCity = '';abstractsOnly = false;talkLimit = 50;setView('talks');}));
+  $$('[data-speaker]',$('#speaker-table-body')).forEach(button => button.addEventListener('click',() => {speakerFilter = button.dataset.speaker;talkQuery = '';talkYear = '';talkCity = '';abstractsOnly = false;setView('talks');}));
 }
 function renderSpeakerRanking() {
   return `<section class="statistics-section"><h2>Most frequent speakers</h2><p class="section-caption">${stats.speaker_credits} speaker credits across ${stats.talk_slots} talks. A joint talk gives each speaker one credit. Select a name to explore their talks.</p><label class="search-field"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"/><path d="m16 16 4.5 4.5"/></svg><input type="search" id="speaker-search" value="${esc(speakerQuery)}" placeholder="Find a speaker" aria-label="Search speaker ranking"></label><table class="speaker-table"><thead><tr><th scope="col">Rank</th><th scope="col">Speaker and workshops</th><th scope="col">Talks</th></tr></thead><tbody id="speaker-table-body"></tbody></table><p id="speaker-result-count" class="section-caption" style="margin-top:12px"></p><button id="more-speakers" class="button more-results">Show all speakers</button></section>`;
