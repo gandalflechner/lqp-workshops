@@ -26,3 +26,9 @@ Baseline before further navigation and header experiments.
 - Full introduction retained below the workshop highlights.
 - Palette, typography, light/dark controls and archive functionality retained; no video or decorative photographs.
 - Version #1 remains preserved on its snapshot branch.
+
+## Navigation experiment — 13 December 2026
+
+The workshop sidebar appears only in Programmes. Overview, Talks, Statistics and
+Sources use a centred content area without the workshop browser. Mobile retains
+the collapsible browser within Programmes. The main top navigation is unchanged.

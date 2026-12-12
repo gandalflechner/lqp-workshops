@@ -99,6 +99,9 @@ function readHash() {
   if (view === 'programme' && getWorkshop(Number(parts[1]))?.number === Number(parts[1])) activeWorkshop = Number(parts[1]);
 }
 function updateView(scroll = false) {
+  const showWorkshopBrowser = view === 'programme';
+  $('.archive-nav').hidden = !showWorkshopBrowser;
+  $('#app-shell').classList.toggle('no-workshop-nav',!showWorkshopBrowser);
   $$('.main-nav [data-view]').forEach(button => {button.classList.toggle('active',button.dataset.view === view);button.setAttribute('aria-current',button.dataset.view === view ? 'page':'false');});
   renderWorkshopNav();
   if (view === 'overview') renderOverview();

@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="A searchable archive of the 53 Local Quantum Physics workshops, with programmes, talks, abstracts and source records.">
 <title>LQP Workshop Archive</title>
-<link rel="icon" href="assets/lqp-series-logo.png"><link rel="stylesheet" href="styles.css?v=slate-1">
+<link rel="icon" href="assets/lqp-series-logo.png"><link rel="stylesheet" href="styles.css?v=context-nav-1">
 </head>
 <body>
 <a class="skip-link" href="#content">Skip to archive</a>
@@ -14,8 +14,8 @@
   <button id="mode-toggle" class="mode-toggle" aria-label="Switch to dark theme" title="Switch to dark theme">☾</button>
   <button id="design-toggle" hidden class="design-toggle" aria-expanded="false" aria-controls="design-panel"><span aria-hidden="true">Aa</span> <span>Design</span></button>
 </header>
-<div class="app-shell design-hidden" id="app-shell">
-  <aside class="archive-nav" aria-label="Workshop navigation">
+<div class="app-shell design-hidden no-workshop-nav" id="app-shell">
+  <aside hidden class="archive-nav" aria-label="Workshop navigation">
     <button id="mobile-browse" class="mobile-browse" aria-expanded="false" aria-controls="workshop-browser">Browse workshops <span aria-hidden="true">＋</span></button>
     <div id="workshop-browser" class="workshop-browser">
     <div class="sidebar-top"><h2>Workshops <span id="nav-count">53</span></h2><button class="text-button" id="nav-sort">Newest first</button></div>
@@ -45,6 +45,6 @@
   </aside>
 </div>
 <div id="notice" role="status" aria-live="polite" class="notice" hidden></div>
-<script type="module" src="app.js?v=slate-1"></script>
+<script type="module" src="app.js?v=context-nav-1"></script>
 </body>
 </html>

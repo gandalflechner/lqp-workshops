@@ -167,3 +167,7 @@ select option{background:var(--paper);color:var(--ink)}
  .workshop-browser{padding:6px 0 12px}
 }
 @media(min-width:611px){.overview .cover-bands{height:5px;gap:8px}}
+
+/* Workshop browsing belongs to the programme view. */
+.app-shell.no-workshop-nav{grid-template-columns:minmax(0,1fr)}
+@media(min-width:1181px){.app-shell.no-workshop-nav:not(.design-hidden){grid-template-columns:minmax(0,1fr) var(--design)}}
