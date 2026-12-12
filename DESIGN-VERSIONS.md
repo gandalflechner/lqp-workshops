@@ -1,0 +1,20 @@
+# Design versions
+
+## Version #1 — 13 December 2026
+
+Baseline before further navigation and header experiments.
+
+- Snapshot branch: `design/version-1`
+- Exact commit: `c45dad798df70bd602c6043cf145d26e37d6e6e0`
+- Includes the existing archive functionality, large cover panel, original LQP logo, design switcher, light/dark/automatic appearance, and all current palettes including Ubuntu and KDE Oxygen.
+- Keep the snapshot branch unchanged. Continue experiments on main or separate experimental branches.
+- To restore the website, restore `site/` from this exact commit and publish a new commit on main; do not rewrite history. Other documents and later archive data should be reviewed before a full restoration.
+- Browser-local palette, font and mode selections are preferences, not part of this snapshot. Reset in Design restores the baseline defaults (Lagoon, Plex, light).
+
+## Preferences for subsequent experiments
+
+- No video.
+- Keep the existing LQP logo.
+- Santa Fe Institute's menu is a promising reference: https://www.santafe.edu/
+- Preserve the current archive functionality.
+- Number later agreed reference versions so designs can be compared or restored.
