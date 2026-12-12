@@ -18,3 +18,11 @@ Baseline before further navigation and header experiments.
 - Santa Fe Institute's menu is a promising reference: https://www.santafe.edu/
 - Preserve the current archive functionality.
 - Number later agreed reference versions so designs can be compared or restored.
+
+## Version #2 — 13 December 2026
+
+- Open, compact title header on the page background, original logo, and thin colour rule.
+- Upcoming and latest workshops appear immediately after the heading, side by side on wider screens.
+- Full introduction retained below the workshop highlights.
+- Palette, typography, light/dark controls and archive functionality retained; no video or decorative photographs.
+- Version #1 remains preserved on its snapshot branch.
