@@ -277,7 +277,7 @@ async function start() {
   bindStaticControls();applyTheme({persist:false});
   let panelOpen = false;if (SITE_FEATURES.designOptions) try {const stored = localStorage.getItem('lqp-design-studio-panel');if (stored !== null) panelOpen = stored === 'true';} catch {}setDesignOpen(panelOpen);
   try {
-    [data,renderData,ranking,stats,themes,downloads] = await Promise.all(['archive-data','render-data','speaker-ranking','stats','themes','downloads'].map(name => name === 'speaker-ranking' && !SITE_FEATURES.speakerRanking ? Promise.resolve([]) : fetch(`data/${name}.json`).then(response => {if (!response.ok) throw new Error(`Could not load ${name}`);return response.json();})));
+    [data,renderData,ranking,stats,themes,downloads] = await Promise.all(['archive-data','render-data','speaker-ranking','stats','themes','downloads'].map(name => name === 'speaker-ranking' && !SITE_FEATURES.speakerRanking ? Promise.resolve([]) : fetch(`data/${name}.json?v=${new URL(import.meta.url).searchParams.get("v") || "1"}`, {cache:"no-cache"}).then(response => {if (!response.ok) throw new Error(`Could not load ${name}`);return response.json();})));
     const yearMap = new Map(stats.years.map(y => [y.year,y]));
     const firstYear = Number(stats.first_date.slice(0,4)), lastYear = Number(stats.last_date.slice(0,4));
     stats.years = Array.from({length:lastYear-firstYear+1},(_,i) => yearMap.get(firstYear+i) || {year:firstYear+i,count:0,workshops:[]});
