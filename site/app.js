@@ -1,5 +1,5 @@
 import {mountVenueMap} from './venue-map.js?v=1';
-import {SITE_FEATURES, DEFAULT_THEME, UPCOMING_WORKSHOPS} from './site-config.js?v=upcoming-1';
+import {SITE_FEATURES, DEFAULT_THEME, UPCOMING_WORKSHOPS} from './site-config.js?v=studio-1';
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -7,6 +7,13 @@ const norm = value => String(value ?? '').normalize('NFD').replace(/[\u0300-\u03
 const plural = (n, word) => `${n} ${word}${n === 1 ? '' : 's'}`;
 const unique = list => [...new Set(list.filter(Boolean))];
 const externalIcon = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9 2h5v5M14 2 7 9M6 3H3v10h10v-3"/></svg>';
+const PALETTES = {
+  lagoon: {name:'Lagoon',description:'Teal · navy · gold',cover:'#142e40',light:['#007c78','#456d91','#b78c4b','#ffffff','#142e40','#5c6e77','#f3f6f7'],dark:['#72d5c9','#a4c6ed','#dfba7b','#152329','#e7eff2','#aebfc6','#0e191f']},
+  oxford: {name:'Oxford',description:'Blue · ivory · copper',cover:'#1e304e',light:['#315d99','#8b4935','#b18448','#fffdf8','#202e43','#626b79','#f3f1eb'],dark:['#a4c5ff','#e5ad97','#e5c28a','#1b2230','#edf0f7','#b8c0ce','#121824']},
+  forest: {name:'Botanical',description:'Forest · parchment · ochre',cover:'#213d32',light:['#356348','#80612e','#b18a42','#fffdf6','#263b30','#627062','#f1f3ea'],dark:['#a6d6ac','#e0c58f','#dcbf73','#1c2821','#edf1e8','#bac7b8','#131c17']},
+  plum: {name:'Mulberry',description:'Plum · rose · slate',cover:'#3a263e',light:['#7a406d','#506681','#b77f72','#fffbfc','#382e3b','#756675','#f4eef3'],dark:['#e4afd8','#afc6e8','#e0b0a1','#291f2b','#f4eaf3','#cbb9c9','#1d161f']}
+};
+const systemTheme = matchMedia('(prefers-color-scheme: dark)');
 let theme = {...DEFAULT_THEME};
 if (SITE_FEATURES.designOptions) try {const saved = JSON.parse(localStorage.getItem('lqp-design-studio-theme') || '{}'); theme = {...theme,...saved}; if (theme.accent?.toUpperCase() === '#B72E2B') theme.accent = DEFAULT_THEME.accent;} catch {}
 let data = [], renderData = {}, ranking = [], stats = {}, themes = {}, downloads = {}, talks = [];
@@ -217,30 +224,40 @@ function renderDownloads() {
   return links.length ? `<div class="downloads">${links.join('')}</div>` : '';
 }
 function applyTheme({persist = true} = {}) {
-  if (!SITE_FEATURES.designOptions) theme = {...DEFAULT_THEME};
-  if (!['plex','inter','brill'].includes(theme.font)) theme.font = 'plex';
-  if (!/^#[a-f0-9]{6}$/i.test(theme.accent)) theme.accent = DEFAULT_THEME.accent;
-  if (!/^#[a-f0-9]{6}$/i.test(theme.paper)) theme.paper = DEFAULT_THEME.paper;
+  if (!PALETTES[theme.palette]) theme.palette = 'lagoon';
+  if (!['light','dark','system'].includes(theme.mode)) theme.mode = 'light';
+  if (!['plex','inter','brill','georgia'].includes(theme.font)) theme.font = 'plex';
+  const dark = theme.mode === 'dark' || (theme.mode === 'system' && systemTheme.matches);
+  const palette = PALETTES[theme.palette], colors = palette[dark ? 'dark':'light'];
+  const root = document.documentElement;
+  root.dataset.mode = dark ? 'dark':'light'; root.style.colorScheme = dark ? 'dark':'light';
+  ['accent','blue','gold','paper','ink','muted','canvas'].forEach((key,i) => root.style.setProperty('--'+key,colors[i]));
+  root.style.setProperty('--cover',palette.cover);
+  root.style.setProperty('--accent-soft',`color-mix(in srgb, ${colors[0]} 12%, ${colors[3]})`);
+  root.style.setProperty('--blue-pale',`color-mix(in srgb, ${colors[1]} 12%, ${colors[3]})`);
+  root.style.setProperty('--rule',`color-mix(in srgb, ${colors[4]} 20%, ${colors[3]})`);
+  root.style.setProperty('--on-accent',dark ? '#152126':'#ffffff');
   theme.fontSize = Math.min(22,Math.max(16,Number(theme.fontSize) || 17));
   theme.lineHeight = Math.min(1.85,Math.max(1.35,Number(theme.lineHeight) || 1.5));
-  const root = document.documentElement;
-  root.style.setProperty('--accent',theme.accent);root.style.setProperty('--accent-soft',theme.accent+'18');root.style.setProperty('--paper',theme.paper);
-  root.style.setProperty('--body-font',theme.font === 'brill' ? 'BrillLocal, Georgia, serif' : theme.font === 'inter' ? 'Inter, Arial, sans-serif' : 'Plex, Arial, sans-serif');
+  root.style.setProperty('--body-font',theme.font === 'brill' ? 'BrillLocal, Georgia, serif' : theme.font === 'georgia' ? 'Georgia, serif' : theme.font === 'inter' ? 'Inter, Arial, sans-serif' : 'Plex, Arial, sans-serif');
   root.style.setProperty('--ui-font',theme.font === 'inter' ? 'Inter, Arial, sans-serif' : 'Plex, Arial, sans-serif');
   root.style.setProperty('--doc-size',theme.fontSize+'px');root.style.setProperty('--doc-leading',theme.lineHeight);
   $$('input[name="font"]').forEach(input => input.checked = input.value === theme.font);
-  $('#brill-note').hidden = theme.font !== 'brill';$('#accent-color').value = theme.accent;$('#accent-value').textContent = theme.accent.toUpperCase();$('#paper-color').value = theme.paper;
-  $('#paper-value').textContent = {'#FFFFFF':'White','#F7F9FA':'Cool','#FFFCF5':'Warm'}[theme.paper.toUpperCase()] || theme.paper.toUpperCase();
-  $('#font-size').value = theme.fontSize;$('#font-size-output').textContent = theme.fontSize+' px';$('#line-height').value = theme.lineHeight;$('#line-height-output').textContent = Number(theme.lineHeight).toFixed(2);
-  $$('[data-accent]').forEach(button => button.classList.toggle('selected',button.dataset.accent.toLowerCase() === theme.accent.toLowerCase()));
-  $$('[data-paper]').forEach(button => button.classList.toggle('selected',button.dataset.paper.toLowerCase() === theme.paper.toLowerCase()));
-  if (activeArchiveDownload()) $$('[data-archive-download]').forEach(a => {a.href = safeURL(downloadURL(activeArchiveDownload()));a.textContent = archiveDownloadLabel();});
-  if (persist && SITE_FEATURES.designOptions) {try {localStorage.setItem('lqp-design-studio-theme',JSON.stringify(theme));} catch {}}
+  $('#brill-note').hidden = theme.font !== 'brill';
+  $('#font-size').value = theme.fontSize;$('#font-size-output').textContent = theme.fontSize+' px';
+  $('#line-height').value = theme.lineHeight;$('#line-height-output').textContent = Number(theme.lineHeight).toFixed(2);
+  $$('[data-mode]').forEach(button => button.setAttribute('aria-pressed',String(button.dataset.mode === theme.mode)));
+  $$('[data-palette]').forEach(button => button.setAttribute('aria-pressed',String(button.dataset.palette === theme.palette)));
+  $('#mode-toggle').textContent = dark ? '☀':'☾';
+  $('#mode-toggle').setAttribute('aria-label',`Switch to ${dark ? 'light':'dark'} theme`);
+  $('#mode-toggle').title = $('#mode-toggle').getAttribute('aria-label');
+  if (persist) try {localStorage.setItem('lqp-design-studio-theme',JSON.stringify(theme));} catch {}
 }
 function setDesignOpen(open) {
   open = SITE_FEATURES.designOptions && open;
   $('#design-toggle').hidden = !SITE_FEATURES.designOptions;
   $('#design-panel').hidden = !open;
+  if (!open && $('#design-panel').contains(document.activeElement)) $('#design-toggle').focus();
   $('#app-shell').classList.toggle('design-hidden',!open);$('#design-toggle').setAttribute('aria-expanded',String(open));
   if (SITE_FEATURES.designOptions) try {localStorage.setItem('lqp-design-studio-panel',String(open));} catch {}
 }
@@ -254,26 +271,23 @@ function bindStaticControls() {
   $('#design-toggle').addEventListener('click',() => setDesignOpen($('#design-toggle').getAttribute('aria-expanded') !== 'true'));
   $('#design-close').addEventListener('click',() => setDesignOpen(false));
   $$('input[name="font"]').forEach(input => input.addEventListener('change',() => {theme.font = input.value;applyTheme();}));
-  $$('[data-accent]').forEach(button => button.addEventListener('click',() => {theme.accent = button.dataset.accent;applyTheme();}));
-  $$('[data-paper]').forEach(button => button.addEventListener('click',() => {theme.paper = button.dataset.paper;applyTheme();}));
-  $('#accent-color').addEventListener('input',event => {theme.accent = event.target.value;applyTheme();});
-  $('#paper-color').addEventListener('input',event => {theme.paper = event.target.value;applyTheme();});
+  $('#palette-choices').innerHTML = Object.entries(PALETTES).map(([id,p]) => `<button data-palette="${id}" aria-pressed="false"><span class="palette-preview" aria-hidden="true">${[p.cover,...p.light.slice(0,3)].map(c=>`<i style="background:${c}"></i>`).join('')}</span><strong>${p.name}</strong><small>${p.description}</small></button>`).join('');
+  $$('[data-palette]').forEach(button => button.addEventListener('click',() => {theme.palette = button.dataset.palette;applyTheme();}));
+  $$('[data-mode]').forEach(button => button.addEventListener('click',() => {theme.mode = button.dataset.mode;applyTheme();}));
+  $('#mode-toggle').addEventListener('click',() => {theme.mode = document.documentElement.dataset.mode === 'dark' ? 'light':'dark';applyTheme();});
+  systemTheme.addEventListener('change',() => {if (theme.mode === 'system') applyTheme({persist:false});});
   $('#font-size').addEventListener('input',event => {theme.fontSize = Number(event.target.value);applyTheme();});
   $('#line-height').addEventListener('input',event => {theme.lineHeight = Number(event.target.value);applyTheme();});
   $('#reset-theme').addEventListener('click',() => {theme = {...DEFAULT_THEME};applyTheme();flash('Default design restored.');});
   $('#export-theme').addEventListener('click',() => {
-    const exported = JSON.parse(JSON.stringify(themes));
-    exported.selected = theme.font;
-    exported.layout = {...exported.layout,body_size_pt:Number((theme.fontSize*.75).toFixed(2)),abstract_size_pt:Number((theme.fontSize*.75).toFixed(2)),line_height:theme.lineHeight};
-    const face = theme.font === 'plex' ? 'Plex' : theme.font === 'inter' ? 'Inter':'Brill';
-    exported.themes[theme.font] = {...exported.themes[theme.font],body_font:face,heading_font:face,ui_font:theme.font === 'inter' ? 'Inter':'Plex',accent:theme.accent,paper:theme.paper};
-    exported.web_reading = {body_size_px:theme.fontSize,line_height:theme.lineHeight,brill:'local font only'};
+    const exported = {...theme, paletteColors:PALETTES[theme.palette]};
     const blob = new Blob([JSON.stringify(exported,null,2)+'\n'],{type:'application/json'});const url = URL.createObjectURL(blob);const a = document.createElement('a');a.href = url;a.download = 'LQP-theme.json';document.body.append(a);a.click();a.remove();setTimeout(() => URL.revokeObjectURL(url),1000);flash('Theme exported.');
   });
   window.addEventListener('popstate',() => {readHash();updateView(false);});
   document.addEventListener('keydown',event => {if (event.key === '/' && !['INPUT','TEXTAREA','SELECT'].includes(document.activeElement.tagName)) {event.preventDefault();if (view !== 'talks') setView('talks');$('#talk-search')?.focus();}if (event.key === 'Escape' && $('#design-toggle').getAttribute('aria-expanded') === 'true') setDesignOpen(false);});
 }
 async function start() {
+  new ResizeObserver(() => document.documentElement.style.setProperty("--header-height",$(".app-header").offsetHeight+"px")).observe($(".app-header"));
   bindStaticControls();applyTheme({persist:false});
   let panelOpen = false;if (SITE_FEATURES.designOptions) try {const stored = localStorage.getItem('lqp-design-studio-panel');if (stored !== null) panelOpen = stored === 'true';} catch {}setDesignOpen(panelOpen);
   try {
