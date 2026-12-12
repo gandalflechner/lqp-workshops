@@ -89,3 +89,10 @@
 
 .venue-map-mobile-hint{display:none;margin:0;padding:10px 12px 0;font:12px var(--ui-font);color:var(--muted)}
 @media(max-width:900px){.venue-map-mobile-hint{display:block}}
+.latest-workshops{background:var(--blue-pale);border-top-color:var(--blue)}
+.latest-workshops .eyebrow{color:var(--blue)}
+.latest-workshops .upcoming-number{background:var(--blue)}
+.latest-workshops h3 a{color:var(--ink);text-decoration:none}
+.latest-workshops h3 a:hover{text-decoration:underline}
+.latest-programme-link{display:inline-block;margin-top:10px;font-size:14px}
+.latest-workshops a:focus-visible{outline:2px solid var(--blue);outline-offset:4px}
