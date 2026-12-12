@@ -32,3 +32,12 @@ Baseline before further navigation and header experiments.
 The workshop sidebar appears only in Programmes. Overview, Talks, Statistics and
 Sources use a centred content area without the workshop browser. Mobile retains
 the collapsible browser within Programmes. The main top navigation is unchanged.
+
+## Logo experiment — 13 December 2026
+
+Georgia serif LQP lettering inside a larger, thin causal diamond with clear inner
+space. The SVG lettering uses the active palette's ink, the border its accent;
+light/dark mode therefore needs no opaque background. The original PNG remains
+available in assets and in the saved design versions. No decorative arcs.
+
+A subtler inner diamond adds a warm palette accent; Oxygen uses muted orange.
