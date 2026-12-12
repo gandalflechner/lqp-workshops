@@ -166,4 +166,4 @@ select option{background:var(--paper);color:var(--ink)}
  .mobile-browse[aria-expanded=false]+.workshop-browser{display:none}
  .workshop-browser{padding:6px 0 12px}
 }
-@media(min-width:611px){.overview .cover-bands{height:8px;gap:10px}}
+@media(min-width:611px){.overview .cover-bands{height:5px;gap:8px}}
