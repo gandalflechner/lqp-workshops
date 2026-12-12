@@ -9,6 +9,7 @@ const unique = list => [...new Set(list.filter(Boolean))];
 const externalIcon = '<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M9 2h5v5M14 2 7 9M6 3H3v10h10v-3"/></svg>';
 const PALETTES = {
   lagoon: {name:'Lagoon',description:'Teal · navy · gold',cover:'#142e40',light:['#007c78','#456d91','#b78c4b','#ffffff','#142e40','#5c6e77','#f3f6f7'],dark:['#72d5c9','#a4c6ed','#dfba7b','#152329','#e7eff2','#aebfc6','#0e191f']},
+  'lagoon-orange': {name:'Lagoon Orange',description:'Teal · navy · orange',cover:'#142e40',light:['#007c78','#456d91','#ed7926','#ffffff','#142e40','#5c6e77','#f3f6f7'],dark:['#72d5c9','#a4c6ed','#ffab66','#152329','#e7eff2','#aebfc6','#0e191f']},
   oxford: {name:'Oxford',description:'Blue · ivory · copper',cover:'#1e304e',light:['#315d99','#8b4935','#b18448','#fffdf8','#202e43','#626b79','#f3f1eb'],dark:['#a4c5ff','#e5ad97','#e5c28a','#1b2230','#edf0f7','#b8c0ce','#121824']},
   forest: {name:'Botanical',description:'Forest · parchment · ochre',cover:'#213d32',light:['#356348','#80612e','#b18a42','#fffdf6','#263b30','#627062','#f1f3ea'],dark:['#a6d6ac','#e0c58f','#dcbf73','#1c2821','#edf1e8','#bac7b8','#131c17']},
   plum: {name:'Mulberry',description:'Plum · rose · slate',cover:'#3a263e',light:['#7a406d','#506681','#b77f72','#fffbfc','#382e3b','#756675','#f4eef3'],dark:['#e4afd8','#afc6e8','#e0b0a1','#291f2b','#f4eaf3','#cbb9c9','#1d161f']}
