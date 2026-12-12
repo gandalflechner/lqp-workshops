@@ -176,11 +176,11 @@ select option{background:var(--paper);color:var(--ink)}
 .lqp-mark{display:block;flex-shrink:0;overflow:visible}
 .lqp-mark .lqp-cone{fill:none;stroke:var(--accent);stroke-width:1.6;stroke-linejoin:miter}
 .lqp-mark .lqp-lettering{fill:var(--ink);font-family:Georgia,'Times New Roman',serif;font-size:43px;font-weight:400;letter-spacing:1px}
-.brand .brand-logo{width:58px;height:58px}
-.overview .cover-logo.lqp-mark{width:124px!important;height:124px;padding:0;background:none;border-radius:0;filter:none}
-.programme-logo.lqp-mark{width:84px;height:84px}
-@media(max-width:850px){.brand .brand-logo{width:44px;height:44px}}
-@media(max-width:700px){.overview .cover-logo.lqp-mark{width:88px!important;height:88px}.programme-logo.lqp-mark{width:62px;height:62px}}
-@media(max-width:610px){.brand .brand-logo{width:40px;height:40px}}
+.brand .brand-logo{width:64px;height:64px}
+.overview .cover-logo.lqp-mark{width:144px!important;height:144px;padding:0;background:none;border-radius:0;filter:none}
+.programme-logo.lqp-mark{width:96px;height:96px}
+@media(max-width:850px){.brand .brand-logo{width:48px;height:48px}}
+@media(max-width:700px){.overview .cover-logo.lqp-mark{width:96px!important;height:96px}.programme-logo.lqp-mark{width:68px;height:68px}}
+@media(max-width:610px){.brand .brand-logo{width:44px;height:44px}}
 
-.lqp-mark .lqp-inner-cone{fill:none;stroke:var(--logo-inner,var(--gold));stroke-width:1;opacity:.65;stroke-linejoin:miter}
+.lqp-mark .lqp-inner-cone{fill:none;stroke:var(--logo-inner,var(--gold));stroke-width:1.5;opacity:.9;stroke-linejoin:miter}
