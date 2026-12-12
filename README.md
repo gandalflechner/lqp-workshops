@@ -67,3 +67,11 @@ countries data, retrieved from `nvkelso/natural-earth-vector` on 12 December 202
 Upcoming workshop announcements are maintained in `UPCOMING_WORKSHOPS` in
 `site/site-config.js`. They appear on the front page and do not change the
 historical counts or programme navigation.
+
+## Editable PDF histories
+
+The editable XeLaTeX sources are in `tex/`; see [the build and editing guide](tex/HOWTO-LQP-TeX.md).
+Edit `tex/cover.tex` for the printed introduction and workshop announcements.
+Run `make -C tex all` to build the complete history, compact history and speaker
+index. Run `make -C tex package` for the source ZIP. Published downloads are in
+`site/downloads/`, and their website links are set in `site/data/downloads.json`.

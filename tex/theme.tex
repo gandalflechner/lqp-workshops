@@ -1,0 +1,54 @@
+% EDIT THIS FILE TO CHANGE THE ENTIRE DESIGN.
+% Fonts: plex, inter, brill, or custom. Brill must be installed locally.
+\providecommand{\LQPFont}{plex}
+% Palettes: lagoon, blue, plum. Or edit the HTML colour values below.
+\providecommand{\LQPPalette}{lagoon}
+\newcommand{\LQPCustomFont}{Libertinus Sans}
+\newcommand{\LQPCustomHeadingFont}{Libertinus Sans}
+\newcommand{\LQPBodySize}{11}
+\newcommand{\LQPBodyLeading}{13.2}
+\newcommand{\LQPCompactSize}{10}
+\newcommand{\LQPCompactLeading}{12.2}
+\newcommand{\LQPAbstractSize}{10.5}
+\newcommand{\LQPAbstractLeading}{14}
+\newcommand{\LQPRowGap}{1.35mm}
+\newcommand{\LQPColumnGap}{7mm}
+\newcommand{\LQPPageMargin}{16mm}
+\newcommand{\LQPLogoWidth}{17mm}
+% The current logo is rendered white on the cover by PDF colour decoding.
+% The cover PNG is a byte-identical copy so XeTeX caches the two colours separately.
+\newcommand{\LQPCoverLogoWidth}{45mm}
+\newcommand{\LQPCoverLogo}{\includegraphics[width=\LQPCoverLogoWidth,trim={32bp 31bp 34bp 35bp},clip,decodearray={1 1 1 1 1 1}]{assets/lqp-logo-cover.png}}
+% The original-style black mark is repeated on programme pages.
+% Change this definition to replace the black logo on programme pages.
+\newcommand{\LQPLogoAsset}{\includegraphics[width=\LQPLogoWidth,trim={32bp 31bp 34bp 35bp},clip]{assets/lqp-logo-black.png}}
+\AtBeginDocument{\xsbox{LQPMark}{\LQPLogoAsset}}
+\newcommand{\LQPLogo}{\xusebox{LQPMark}}
+\definecolor{LQPNavy}{HTML}{142E40}
+\definecolor{LQPTeal}{HTML}{007C78}
+\definecolor{LQPBlue}{HTML}{456D91}
+\definecolor{LQPGold}{HTML}{B78C4B}
+\definecolor{LQPMuted}{HTML}{5C6E77}
+\definecolor{LQPPale}{HTML}{E8F2F1}
+\definecolor{LQPBluePale}{HTML}{EAF0F5}
+\definecolor{LQPLine}{HTML}{C8D9DD}
+\ifdefstring{\LQPPalette}{blue}{
+ \definecolor{LQPTeal}{HTML}{365D8D}\definecolor{LQPBlue}{HTML}{548D9B}
+ \definecolor{LQPPale}{HTML}{EBF0F7}\definecolor{LQPBluePale}{HTML}{EAF4F4}
+}{}
+\ifdefstring{\LQPPalette}{plum}{
+ \definecolor{LQPTeal}{HTML}{62537D}\definecolor{LQPBlue}{HTML}{458B8B}
+ \definecolor{LQPPale}{HTML}{F0ECF5}\definecolor{LQPBluePale}{HTML}{EAF3F2}
+}{}
+% Included fonts have SIL OFL licences. File-based definitions are portable.
+\ifdefstring{\LQPFont}{plex}{
+ \setmainfont{IBMPlexSans_400Regular.ttf}[Path=assets/fonts/,BoldFont=IBMPlexSans_700Bold.ttf,ItalicFont=IBMPlexSans_400Regular_Italic.ttf,BoldItalicFont=IBMPlexSans_700Bold_Italic.ttf]
+ \newfontfamily\headingfont{IBMPlexSans_400Regular.ttf}[Path=assets/fonts/,BoldFont=IBMPlexSans_700Bold.ttf]
+}{}
+\ifdefstring{\LQPFont}{inter}{
+ \setmainfont{Inter_400Regular.ttf}[Path=assets/fonts/,BoldFont=Inter_700Bold.ttf,ItalicFont=Inter_400Regular_Italic.ttf,BoldItalicFont=Inter_700Bold_Italic.ttf]
+ \newfontfamily\headingfont{Inter_400Regular.ttf}[Path=assets/fonts/,BoldFont=Inter_700Bold.ttf]
+}{}
+\ifdefstring{\LQPFont}{brill}{\setmainfont{Brill}\newfontfamily\headingfont{Brill}}{}
+\ifdefstring{\LQPFont}{custom}{\setmainfont{\LQPCustomFont}\newfontfamily\headingfont{\LQPCustomHeadingFont}}{}
+\setmathfont{latinmodern-math.otf}[Path=assets/fonts/]

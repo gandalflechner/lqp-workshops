@@ -1,0 +1,38 @@
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{lqp-style}[2026/12/12 LQP programme edition]
+\RequirePackage{fontspec,unicode-math,geometry,xcolor,graphicx,etoolbox}
+\RequirePackage{hyperref,bookmark,fancyhdr,tabularx,array,longtable,needspace,multicol,xsavebox}
+\input{theme.tex}
+\geometry{a4paper,margin=\LQPPageMargin,top=15mm,bottom=16mm,headheight=10mm,headsep=3mm,footskip=8mm}
+\hypersetup{colorlinks=true,linkcolor=LQPTeal,urlcolor=LQPBlue,pdftitle={LQP workshops - history of the series},pdfauthor={Prepared for Gandalf Lechner},bookmarksopen=false}
+\setlength{\parindent}{0pt}\setlength{\parskip}{0pt}
+\setlength{\tabcolsep}{0pt}\setlength{\emergencystretch}{2em}
+\color{LQPNavy}\raggedbottom
+\newcommand{\CurrentWorkshop}{LQP workshops}
+\pagestyle{fancy}\fancyhf{}\fancyhead[L]{\small\color{LQPTeal}\CurrentWorkshop}
+\fancyhead[R]{\resizebox{7mm}{!}{\LQPLogo}}\fancyfoot[L]{\fontsize{8}{10}\selectfont\color{LQPMuted}LQP WORKSHOPS\enspace/\enspace SINCE 1997}
+\fancyfoot[R]{\fontsize{9}{10}\selectfont\color{LQPTeal}\thepage}
+\renewcommand{\headrulewidth}{0pt}\renewcommand{\footrulewidth}{0pt}
+\fancypagestyle{programme}{\fancyhead{}\fancyfoot[L]{\fontsize{8}{10}\selectfont\color{LQPMuted}LQP WORKSHOPS\enspace/\enspace SINCE 1997}\fancyfoot[R]{\fontsize{9}{10}\selectfont\color{LQPTeal}\thepage}}
+\newcommand{\Kicker}[1]{{\color{LQPTeal}\headingfont\bfseries\fontsize{9}{12}\selectfont #1}\par\vspace{3mm}}
+\newcommand{\Title}[1]{{\headingfont\bfseries\fontsize{29}{33}\selectfont #1}\par\vspace{7mm}}
+\newcommand{\ProgrammeHeader}[5]{%
+ \thispagestyle{programme}\def\CurrentWorkshop{LQP #1\enspace/\enspace#2}%
+ \noindent\colorbox{LQPTeal}{\parbox[c][23mm][c]{23mm}{\centering\color{white}\headingfont\bfseries\fontsize{8}{10}\selectfont LQP\par\fontsize{34}{34}\selectfont #1}}\hspace{5mm}%
+ \begin{minipage}[c]{\dimexpr\textwidth-52mm\relax}{\headingfont\bfseries\fontsize{25}{28}\selectfont #2}\par\vspace{2mm}{\color{LQPBlue}\fontsize{11}{14}\selectfont #3}\end{minipage}\hfill\makebox[17mm][c]{\LQPLogo}\par
+ \vspace{3mm}{\fontsize{8.5}{10.5}\selectfont\color{LQPMuted}#4}\par\vspace{2mm}
+ {\fontsize{8}{10}\selectfont #5}\par\vspace{2mm}{\color{LQPGold}\rule{\textwidth}{1.2pt}}\par\vspace{2mm}}
+\newcounter{LQPDay}
+\newcommand{\Day}[2]{\stepcounter{LQPDay}\par\addvspace{2mm}%
+ \begingroup\setlength{\fboxsep}{1.6mm}\ifodd\value{LQPDay}\colorlet{DayBG}{LQPPale}\colorlet{DayInk}{LQPTeal}\else\colorlet{DayBG}{LQPBluePale}\colorlet{DayInk}{LQPBlue}\fi
+ \colorbox{DayBG}{\parbox{\dimexpr\linewidth-3.2mm\relax}{\headingfont\bfseries\color{DayInk}\fontsize{9.5}{11.5}\selectfont #1}}\par\endgroup
+ \ifstrempty{#2}{}{\vspace{.9mm}{\color{LQPMuted}\fontsize{7.5}{9}\selectfont #2}\par}\vspace{.7mm}}
+\newcommand{\Talk}[5]{\noindent\begin{minipage}[t]{18mm}\vspace{0pt}\raggedright\color{LQPMuted}\fontsize{8}{10}\selectfont #1\end{minipage}%
+ \begin{minipage}[t]{\dimexpr\linewidth-18mm\relax}\vspace{0pt}\raggedright\hypertarget{#5}{}\textbf{\color{LQPNavy}#2}\par #3\ifstrempty{#4}{}{\nobreak\hspace{.5em}\hyperlink{#4}{{\fontsize{7}{8}\selectfont Abstract}}}\end{minipage}\par\vspace{\LQPRowGap}}
+\newcommand{\Other}[2]{\noindent\begin{minipage}[t]{18mm}\vspace{0pt}\raggedright\color{LQPMuted}\fontsize{7.8}{9.4}\selectfont #1\end{minipage}%
+ \begin{minipage}[t]{\dimexpr\linewidth-18mm\relax}\vspace{0pt}\raggedright\color{LQPMuted}\fontsize{8.4}{10}\selectfont #2\end{minipage}\par\vspace{.65mm}}
+\newcommand{\SourceNote}[1]{\par\vspace{2mm}{\color{LQPMuted}\fontsize{7.5}{9.5}\selectfont #1}\par}
+\newsavebox{\LQPProgrammeBox}
+\newcommand{\OneColumn}[1]{\sbox{\LQPProgrammeBox}{\begin{minipage}{\textwidth}\setcounter{LQPDay}{0}\fontsize{\LQPBodySize}{\LQPBodyLeading}\selectfont #1\end{minipage}}\typeout{LQPBOX:\CurrentWorkshop:\the\ht\LQPProgrammeBox}\usebox{\LQPProgrammeBox}}
+\newcommand{\TwoColumns}[2]{\setcounter{LQPDay}{0}\noindent\begin{minipage}[t]{\dimexpr(\textwidth-\LQPColumnGap)/2\relax}\vspace{0pt}\fontsize{\LQPCompactSize}{\LQPCompactLeading}\selectfont #1\end{minipage}\hspace{\LQPColumnGap}\begin{minipage}[t]{\dimexpr(\textwidth-\LQPColumnGap)/2\relax}\vspace{0pt}\fontsize{\LQPCompactSize}{\LQPCompactLeading}\selectfont #2\end{minipage}}
+\newcommand{\AbstractEntry}[5]{\par\needspace{30mm}\hypertarget{#1}{}\vspace{4mm}{\color{LQPTeal}\bfseries #2}\par\vspace{1mm}{\bfseries #3}\par\vspace{2mm}#4\par\vspace{1.5mm}{\fontsize{8}{10}\selectfont #5}\par}

@@ -1,0 +1,6 @@
+Logo direction selected by the user: original-style, bold distinctive black lettering and a substantial diamond frame.
+Created with the built-in image generator, using the historical LQP49 banner as a reference.
+Brief: standalone transparent LQP series mark; no workshop number, QR code, address, date, room or rainbow stripes. Strong black diamond outline; heavy, distinctive geometric black LQP letters, circular Q with flaring curved tail; clean flat artwork legible at 17 mm width. No colour, gradients, shading, ornaments or slogan.
+Reference: https://en.www.math.fau.de/wp-content/uploads/sites/3/2024/10/lqp49.png
+
+Current revision: subtly slimmer LQP letter strokes, preserving the circular Q and its sweeping curved tail. Original heavier asset retained as lqp-logo-original.png. Cover and programme assets are identical; white is applied only by PDF colour decoding.

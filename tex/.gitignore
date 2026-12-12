@@ -1,0 +1,8 @@
+output/
+__pycache__/
+*.aux
+*.log
+*.out
+*.toc
+*.xdv
+*.fmt

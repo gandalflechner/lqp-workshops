@@ -1,68 +1,69 @@
-# LQP TeX files — quick HOWTO
+# LQP workshop histories: editing and building
 
-## 1. Unpack and compile
+Unpack **LQP workshops - LaTeX source.zip**, then open a terminal in
+`LQP-workshops-source`, the directory containing `theme.tex` and `Makefile`.
+You need a standard TeX installation with **XeLaTeX**.
 
-Extract `LQP-XeLaTeX-source.zip`. Open a terminal in the extracted **LQP-TeX** folder (the folder containing `theme.tex`). You need a TeX installation with **XeLaTeX**.
+```sh
+make complete   # LQP workshops - complete history.pdf
+make compact    # LQP workshops - compact history.pdf
+make speakers   # LQP workshops - speaker index.pdf
+make all        # All three
+```
 
-To build the complete volume:
+The PDFs appear in `output/`. Each target runs XeLaTeX twice to resolve links and
+page references. To compile without Make, for example:
 
-```bash
+```sh
 mkdir -p output
-xelatex -output-directory=output LQP-complete-TeX.tex
-xelatex -output-directory=output LQP-complete-TeX.tex
+xelatex -output-directory=output -jobname="LQP workshops - complete history" LQP-workshops-complete-history.tex
+xelatex -output-directory=output -jobname="LQP workshops - complete history" LQP-workshops-complete-history.tex
 ```
 
-Run twice to resolve page references and links. Open `output/LQP-complete-TeX.pdf`.
+Keep the complete and compact PDFs together under these filenames: links from
+the compact volume point to the abstract sections in the complete volume.
 
-Alternatively, the supplied Makefile provides:
+## Edit the text
 
-```bash
-make complete    # Programmes and abstracts
-make programmes  # Compact programme volume
-make ranking     # Speaker ranking
-make all         # All three
-```
+- `cover.tex`: introduction, link to LQP2, update date, upcoming and latest workshops.
+- `frontmatter.tex`: chronology, page references and statistics.
+- `venue-map.tex`: map page, city counts and links to the programmes.
+- `workshops/LQP-01.tex` through `LQP-53.tex`: individually editable programmes.
+- `abstracts/`: abstract texts and mathematical notation.
+- `LQP-workshops-complete-history.tex`: programmes followed by abstracts.
+- `LQP-workshops-compact-history.tex`: programmes without the abstract appendix.
+- `LQP-workshops-speaker-index.tex`: separate speaker index.
 
-In a TeX editor, select **XeLaTeX** as the compiler and open the relevant main file, such as `LQP-complete-TeX.tex`. Keep the working directory at the project root. Do not compile individual workshop files directly.
+Use the existing `\Day`, `\Talk` and `\Other` commands when editing programmes.
+Compile a main document, not an individual workshop file.
 
-## 2. Change fonts and colours
+## Edit the design
 
-Edit the existing settings near the top of **theme.tex**, then compile again:
+`theme.tex` controls fonts, colours, margins, line spacing and logos. The default
+is **Plex / lagoon**, matching the website. Plex, Inter and Latin Modern Math
+are bundled with their licences. Brill requires a local installation.
 
 ```tex
-\providecommand{\LQPFont}{inter}    % plex, inter, brill, custom
-\providecommand{\LQPPalette}{blue}  % lagoon, blue, plum
+\providecommand{\LQPFont}{plex}       % plex, inter, brill, custom
+\providecommand{\LQPPalette}{lagoon} % lagoon, blue, plum
 ```
 
-Plex and Inter are included. Brill requires a locally installed copy. To use another installed font, choose `custom` and edit `\LQPCustomFont` and `\LQPCustomHeadingFont`.
+`lqp-style.sty` defines the document layout. Inspect the PDF after changing
+font sizes or spacing so programmes continue to fit their pages.
 
-For your own colours, select `lagoon` and change the six-digit HTML values below the settings, for example:
+## Map and regeneration
 
-```tex
-\definecolor{LQPTeal}{HTML}{007C78}
-\definecolor{LQPBlue}{HTML}{456D91}
-\definecolor{LQPGold}{HTML}{B78C4B}
-```
+The vector map is bundled as `assets/workshop-venues.pdf`. Compiling the TeX
+requires no Python. To update the map or its counts, run `build-venue-map.py`
+with Python and matplotlib. It uses bundled public-domain Natural Earth outlines
+and approximate host-city coordinates. Cardiff is explicitly marked as virtual.
 
-The `blue` and `plum` presets override some of these values further down the file.
+`generate.py` rebuilds the programmes, abstracts, front matter and main files
+from `archive-data.json`; it preserves `cover.tex`, `theme.tex` and the map.
+**Do not run it after manual changes to the files it regenerates unless you
+intend to replace those changes.** `make_ranking.py` regenerates only the
+speaker index. `make package` creates the source ZIP after building the PDFs.
 
-## 3. Adjust spacing or the logo
-
-Also in **theme.tex**:
-
-- `\LQPBodySize` and `\LQPBodyLeading`: single-column programme text size and line spacing, in points.
-- `\LQPCompactSize` and `\LQPCompactLeading`: two-column text.
-- `\LQPRowGap`, `\LQPColumnGap`, `\LQPPageMargin`: spacing and margins.
-- `\LQPLogoWidth`: logo size on programme pages.
-- `\LQPLogoAsset`: the black logo image on programme pages.
-- `\LQPCoverLogoWidth` and `\LQPCoverLogo`: the size and logo used on the cover. The cover PNG is an exact copy of the black logo; `decodearray={1 1 1 1 1 1}` makes it white in the PDF without changing its shapes.
-
-After changing fonts or spacing, check that programmes still fit their pages.
-
-## 4. Edit a programme
-
-Open, for example, **workshops/LQP-49.tex**. Edit the text inside `\Day`, `\Talk` and `\Other`, preserving the braces and link identifiers. Abstracts are in **abstracts/**; the cover, chronology and statistics are in **frontmatter.tex**.
-
-Recompile the main document afterwards. No Python is needed for ordinary editing or compilation.
-
-**Do not run `generate.py` after editing the generated TeX files:** it regenerates and overwrites their contents. Keep the compact and complete PDFs together so their companion-file links can work.
+The documentary PDF preserves original programmes and website snapshots; it
+is separate from these newly typeset histories. Its historical pages remain
+unchanged.

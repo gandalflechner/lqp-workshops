@@ -1,6 +1,6 @@
 {
   "comparison": "downloads/LQP-TeX-design-options.pdf",
-  "speakers": "downloads/LQP-speaker-ranking-TeX.pdf",
+  "speakers": "downloads/LQP workshops - speaker index.pdf",
   "programmes": {
     "1": "downloads/programmes/LQP-01-reconstructed.pdf",
     "2": "downloads/programmes/LQP-02-reconstructed.pdf",
@@ -140,18 +140,18 @@
     "49": "downloads/snapshots/LQP-49-website.pdf",
     "32": "downloads/snapshots/LQP-32-website.pdf"
   },
-  "documentary": "downloads/LQP-original-documents-and-snapshots.pdf",
+  "documentary": "downloads/LQP workshops - original documents and websites.pdf",
   "source": {
-    "url": "downloads/LQP-XeLaTeX-source.zip",
-    "label": "Editable TeX source"
+    "url": "downloads/LQP workshops - LaTeX source.zip",
+    "label": "Editable LaTeX source"
   },
   "archive": {
-    "url": "downloads/LQP-complete-TeX.pdf",
-    "label": "Complete PDF \u00b7 programmes & abstracts"
+    "url": "downloads/LQP workshops - complete history.pdf",
+    "label": "Complete history PDF"
   },
   "compact": {
-    "url": "downloads/LQP-programmes-TeX.pdf",
-    "label": "Compact programme PDF"
+    "url": "downloads/LQP workshops - compact history.pdf",
+    "label": "Compact history PDF"
   },
   "howto": {
     "url": "downloads/HOWTO-LQP-TeX.md",
