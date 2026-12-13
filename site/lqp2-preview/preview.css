@@ -35,3 +35,5 @@ aside .panel h2{font-family:Plex,Arial,sans-serif;font-size:23px;font-weight:700
 .people-map-marker.is-cluster .map-dot{fill:var(--teal);stroke-width:2}.people-map-marker.is-cluster text{font-weight:700}
 
 .directory-map-section{margin-top:38px}.directory-map-section .section-title{margin-bottom:20px}#paper-search-hint{margin:8px 0 15px;font-size:12px}
+
+.panel>a.workshop-archive-link{display:flex;align-items:center;justify-content:space-between;gap:14px;width:100%;padding:15px 16px;margin-top:8px;background:var(--accent);color:var(--paper);font-size:16px;font-weight:700;line-height:1.35;border-radius:3px;text-decoration:none}.panel>a.workshop-archive-link:hover{background:var(--teal)}.workshop-archive-link>span:last-child{font-size:24px;font-weight:400}
