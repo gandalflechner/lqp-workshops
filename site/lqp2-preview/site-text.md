@@ -13,8 +13,7 @@ Welcome to LQP2
 
 ## title
 
-Local Quantum Physics
-Crossroads
+Local Quantum Physics Crossroads
 
 ## subtitle
 
