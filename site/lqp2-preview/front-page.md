@@ -36,11 +36,11 @@ Contribute to LQP2
 
 ## feed-title
 
-Community newsfeed
+News
 
 ## feed-description
 
-Papers, events, opportunities and new members · newest posts first. Sign-ups and non-paper posting dates are illustrative in this preview.
+Papers, events, job announcements and new members · newest posts first.
 
 ## filter-all
 
