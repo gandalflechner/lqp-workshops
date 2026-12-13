@@ -7,13 +7,10 @@ html[data-mode=dark]{--focus-fill:#273b3b;--focus-accent:#94c9bc}
  border-radius:2px;
 }
 :root a:focus-visible{text-decoration:underline;text-decoration-color:var(--focus-accent);text-underline-offset:4px}
-/* Highlight the whole selected item, leaving the marker outside its text. */
+/* Extend the fill into the gutter; the marker is its left edge, not a detached line. */
 main :is(.entry,.event-row,.person-row,.profile-list li):has(a:focus-visible){
- position:relative;background:var(--focus-fill);
-}
-main :is(.entry,.event-row,.person-row,.profile-list li):has(a:focus-visible)::before{
- content:'';position:absolute;left:-10px;top:6px;bottom:6px;width:3px;
- background:var(--focus-accent);border-radius:2px;pointer-events:none;
+ background:var(--focus-fill);box-shadow:inset 3px 0 var(--focus-accent);
+ margin-left:-12px;margin-right:-12px;padding-left:12px;padding-right:12px;
 }
 :root :is(.global-result-group article h3,.entry h3,.event-row h3,.person-row strong,.profile-list h3)>a:focus-visible{
  background:transparent;box-shadow:none;text-decoration:none;
