@@ -118,6 +118,15 @@ function updateView(scroll = false) {
   const heading = $('.view-heading', $('#content'));
   if (heading) heading.insertAdjacentHTML('beforeend',renderLogo('page-logo'));
   if (scroll) window.scrollTo({top:0,behavior:'instant'});
+  if (view === 'programme') {
+    const entryId = location.hash.split('/')[2];
+    const entry = entryId && document.getElementById(entryId);
+    if (entry && entry.classList.contains('schedule-row')) {
+      entry.scrollIntoView({behavior:'instant',block:'center'});
+      entry.style.background = 'var(--accent-soft)';
+      setTimeout(() => entry.style.background = '',2400);
+    }
+  }
 }
 function renderWorkshopNav() {
   const filtered = data.filter(w => (!navCity || w.city === navCity) && (!navQuery || norm(`${w.number} ${w.city} ${w.start} ${w.venue}`).includes(norm(navQuery)))).sort((a,b) => navAscending ? a.number-b.number : b.number-a.number);
