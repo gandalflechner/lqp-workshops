@@ -81,7 +81,9 @@ const itemIcons={
  Event:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M7 14h2M12 14h2M7 17h2"/>',
  Job:'<rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 12c5 4 13 4 18 0M10 14h4"/>'
 };
-function itemType(type){return `<span class="type item-type item-type-${type.toLowerCase()}"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path class="cone-frame" d="M20 2 38 20 20 38 2 20Z"/><path class="cone-inner" d="M20 6 34 20 20 34 6 20Z"/><g class="type-glyph" transform="translate(10 10) scale(.833333)">${itemIcons[type]||''}</g></svg><span>${escapeText(type)}</span></span>`}
+let typeIconSequence=0;
+function itemType(type){const clipId=`type-cone-${++typeIconSequence}`;return `<span class="type item-type item-type-${type.toLowerCase()}"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><defs><clipPath id="${clipId}"><path d="M20 3 37 20 20 37 3 20Z"/></clipPath></defs><g clip-path="url(#${clipId})"><g class="type-glyph" transform="translate(8 13)">${itemIcons[type]||''}</g></g><path class="cone-frame" d="M20 2 38 20 20 38 2 20Z"/></svg><span>${escapeText(type)}</span></span>`}
+
 const feedDate=iso=>new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(iso+'T12:00:00Z'));
 function paperRows(list,feed=false){return list.map((p)=>`<article class="entry"><div class="meta">${itemType('Paper')}<time class="${feed?'feed-posted':''}" datetime="${new Date(p[2]+' 12:00:00 GMT').toISOString().slice(0,10)}">${feed?'<span class="date-label">Posted</span> ':''}${p[2]}</time></div><h3><a href="#paper-${papers.indexOf(p)}">${escapeText(p[0])}</a></h3><p class="authors">${authorLinks(p)}</p><div class="tags">${p[3].map(t=>`<span class="tag">${t}</span>`).join('')}</div></article>`).join('')||'<p class="empty">No papers match this search.</p>'}
 // Sample posting dates illustrate the feed; original submission timestamps are not migrated.
