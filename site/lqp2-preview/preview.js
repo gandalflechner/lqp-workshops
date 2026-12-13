@@ -65,7 +65,7 @@ async function loadPapers(){
  paperDetails=Object.fromEntries(paperRecords.map(p=>[p.id,{...p,source:p.abstractSource||p.sourceUrl,checkedAt:p.provenance?.metadataCheckedAt}]));
 }
 
-const heading=(title,desc,kicker=copy('site-name'),home=false)=>`<div class="hero"><div class="hero-kicker"><span class="eyebrow">${kicker}</span>${home&&siteText['preview-label']?`<span class="preview-label" title="${copy('preview-description')}">${copy('preview-label')}</span>`:''}</div><h1>${title}</h1><p>${desc}</p>${logo}<button class="hero-account" data-demo>Sign up / Log in</button></div><div class="bands" aria-hidden="true"><i></i><i></i><i></i></div>`;
+const heading=(title,desc,kicker=copy('site-name'),home=false)=>`<div class="hero"><div class="hero-kicker"><span class="eyebrow">${kicker}</span>${home&&siteText['preview-label']?`<span class="preview-label" title="${copy('preview-description')}">${copy('preview-label')}</span>`:''}</div><h1>${title}</h1><p>${desc}</p>${logo}${home?'<button class="hero-account" data-demo>Sign up / Log in</button>':''}</div><div class="bands" aria-hidden="true"><i></i><i></i><i></i></div>`;
 const eventPanel=`<section class="panel green"><span class="eyebrow">Next in the series</span><h2>LQP workshops</h2><div class="event"><span class="number">LQP 54</span><strong><a href="../lqp54/">Erlangen</a></strong><p>Spring 2027 · dates to be announced</p></div><div class="event"><span class="number">LQP 55</span><strong>Budapest</strong><p>Autumn 2027 · dates to be announced</p></div><a href="#events">Explore events <span aria-hidden="true">→</span></a></section>`;
 const communityEvents=[
  {title:'From Randomness to Quantum Theory',subtitle:'A Winter Workshop in Probability and Mathematical Physics',place:'Roma Tre University · Rome, Italy',date:'15–17 February 2027',month:'FEB',days:'15–17',year:'2027',kind:'Workshop',future:true,url:'https://www.iamp.org/page.php?page=page_conferences_c'},
@@ -120,7 +120,7 @@ function mountNewsFeed(){
  });
  update();
 }
-function demo(){document.querySelector('#demo').showModal()}
+function demo(event){event?.preventDefault();document.querySelector('#demo').showModal()}
 const people=[
  [
   "Michael Karowski",
