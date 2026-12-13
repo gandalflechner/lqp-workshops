@@ -197,3 +197,5 @@ select option{background:var(--paper);color:var(--ink)}
 
 /* Connect selected map venues to their years in the timeline. */
 .year-bar.is-venue-year .year-stick{background:var(--gold);opacity:1}.year-bar.is-venue-year .year-count,.year-bar.is-venue-year .year-number{color:var(--ink);font-weight:700}.venue-bar[aria-pressed="true"] .bar-fill{background:var(--gold)}.venue-bar[aria-pressed="true"] .bar-label{font-weight:700}
+
+.venue-map-marker .venue-map-city-label{pointer-events:auto;cursor:pointer}
