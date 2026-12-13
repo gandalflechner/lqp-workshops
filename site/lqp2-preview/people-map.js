@@ -6,6 +6,7 @@ function mountPeopleMap(root,people,onSelect){
  Object.assign(coords,{"Ottawa": [-75.7, 45.42], "Rende": [16.18, 39.33], "Lyon": [4.84, 45.76], "Paris": [2.35, 48.86], "Belgrade": [20.46, 44.82], "Delft": [4.36, 52.01], "Kiel": [10.12, 54.32], "Pune": [73.86, 18.52], "Cachoeira do Sul": [-52.9, -30.04], "Wroc\u0142aw": [17.04, 51.11], "Buenos Aires": [-58.38, -34.6], "San Jos\u00e9": [-84.09, 9.93]});
  Object.assign(coords,{"Columbus, OH":[-82.999,39.962],"Orsay":[2.187,48.699],"Munich":[11.582,48.135]});
  Object.assign(coords,{"Lausanne":[6.632,46.520],"Gainesville":[-82.325,29.652],"London, Ontario":[-81.246,42.984]});
+ Object.assign(coords,{"Riverside":[-117.396,33.953],"Leganés":[-3.764,40.327],"Como":[9.085,45.808],"Juiz de Fora":[-43.35,-21.76],"Namur":[4.867,50.467]});
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
  const groups=Object.entries(coords).map(([city,coordinates])=>({city,coordinates,people:people.filter(p=>p[1]===city)})).filter(g=>g.people.length);

@@ -688,7 +688,7 @@ const people=[
  [
   "Sergio Albeverio",
   "Bonn",
-  "Universität Bonn",
+  "Universität Bonn (emeritus)",
   "Albeverio"
  ],
  [
@@ -886,7 +886,7 @@ const people=[
  [
   "Nicolaas P. Landsman",
   "Nijmegen",
-  "Radboud University Nijmegen",
+  "Radboud University",
   "Landsman"
  ],
  [
@@ -1036,7 +1036,7 @@ const people=[
  [
   "Detlev Buchholz",
   "Göttingen",
-  "Universität Göttingen",
+  "Universität Göttingen (retired)",
   "Buchholz"
  ],
  [
@@ -1090,7 +1090,7 @@ const people=[
  [
   "Harald Grosse",
   "Vienna",
-  "Universität Wien",
+  "Universität Wien (retired)",
   "Grosse"
  ],
  [
@@ -1102,7 +1102,7 @@ const people=[
  [
   "Jakob Yngvason",
   "Vienna",
-  "Universität Wien",
+  "Universität Wien (emeritus)",
   "Yngvason"
  ],
  [
@@ -1704,6 +1704,84 @@ const people=[
   "York",
   "University of York",
   "Janssen"
+ ],
+ [
+  "Feng Xu",
+  "Riverside",
+  "University of California, Riverside",
+  "Xu"
+ ],
+ [
+  "Roberto Conti",
+  "Rome",
+  "Sapienza Università di Roma",
+  "Conti"
+ ],
+ [
+  "Fernando Lledó",
+  "Leganés",
+  "Universidad Carlos III de Madrid",
+  "Lledó"
+ ],
+ [
+  "Ugo Moschella",
+  "Como",
+  "Università dell’Insubria",
+  "Moschella"
+ ],
+ [
+  "Jens Mund",
+  "Juiz de Fora",
+  "Universidade Federal de Juiz de Fora",
+  "Mund"
+ ],
+ [
+  "Nicolas Franco",
+  "Namur",
+  "Université de Namur; UHasselt (scientific collaborator)",
+  "Franco"
+ ],
+ [
+  "Hans Kastrup",
+  "Hamburg",
+  "DESY (guest scientist); RWTH Aachen (emeritus)",
+  "Kastrup"
+ ],
+ [
+  "Eyvind H. Wichmann",
+  "Berkeley",
+  "University of California, Berkeley",
+  "Wichmann"
+ ],
+ [
+  "Giovanni Morchio",
+  "Pisa",
+  "Università di Pisa",
+  "Morchio"
+ ],
+ [
+  "Florian Scheck",
+  "Mainz",
+  "Johannes Gutenberg-Universität Mainz",
+  "Scheck"
+ ],
+ [
+  "Klaus Sibold",
+  "Leipzig",
+  "Universität Leipzig",
+  "Sibold"
+ ],
+ [
+  "Ivan T. Todorov",
+  "Sofia",
+  "INRNE, Bulgarian Academy of Sciences",
+  "Todorov"
+ ],
+ [
+  "Armin Uhlmann",
+  "Leipzig",
+  "Universität Leipzig",
+  "Uhlmann"
  ]
 ].sort((a,b)=>(a[1]||'zz').localeCompare(b[1]||'zz','en')||a[3].localeCompare(b[3],'en'));
 const normaliseSearch=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
