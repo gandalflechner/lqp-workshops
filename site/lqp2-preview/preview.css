@@ -112,3 +112,12 @@ aside .panel h2{font-family:Plex,Arial,sans-serif;font-size:calc(23px * var(--te
 .navigation nav a:focus-visible{background:var(--green);color:var(--ink);outline:2px solid var(--teal);outline-offset:4px;border-radius:2px}
 
 main .entry:has(h3 a:focus-visible),main .event-row:has(h3 a:focus-visible),main .person-row:has(strong>a:focus-visible),main .profile-list li:has(h3 a:focus-visible){background:var(--green)}
+
+/* Account entry below the large double-cone mark, separate from navigation. */
+.hero:has(.hero-account){min-height:210px;padding-right:210px}
+.hero-account{position:absolute;right:0;bottom:0;border:1px solid var(--teal);border-radius:4px;padding:8px 13px;color:var(--teal);background:var(--paper);font:calc(14px * var(--text-scale, 1))/1.3 Plex,Arial,sans-serif;white-space:nowrap}
+.hero-account:hover{background:var(--green)}
+@media(max-width:700px){
+ .hero:has(.hero-account){min-height:110px;padding-right:105px}
+ .hero .hero-account{position:static;display:block;margin-top:18px;width:max-content}
+}
