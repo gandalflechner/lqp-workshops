@@ -1,0 +1,9 @@
+# Unlinked LQP2 design preview
+
+Direct URL: https://gandalflechner.github.io/lqp-workshops/lqp2-preview/
+
+A static visual study using the workshop site's approved Georgia/Plex, slate/teal/orange design and vector logo. No incoming link is added to the workshop website. `noindex,nofollow` discourages indexing; this is public, not access-controlled.
+
+Content is a small representative selection from publicly indexed lqp2.org pages as viewed on 13 December 2026. Direct access returned HTTP 403. Sources: https://lqp2.org/, https://lqp2.org/documentation, https://www.lqp2.org/welcome?page=187. Workshop announcements are supplied by the site owner. Topic labels are illustrative. Job entries are explicitly archived. No accounts, submissions, email collection or backend are connected.
+
+Navigation, paper search, topic filters and theme switching work locally. The default appearance follows the device; a manual choice uses the same lqp-appearance preference as the workshop site. Fonts are loaded from ../assets/fonts/.
