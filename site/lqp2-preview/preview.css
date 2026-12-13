@@ -25,3 +25,5 @@ aside .panel h2{font-family:Plex,Arial,sans-serif;font-size:23px;font-weight:700
 /* Section labels use Plex; scientific titles remain in Georgia. */
 .section-title h2{font-family:Plex,Arial,sans-serif;font-size:25px;font-weight:700;line-height:1.25;letter-spacing:-.3px}
 @media(max-width:700px){.section-title h2{font-size:23px}}
+
+.authors a{color:var(--accent);text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:3px}.authors a:hover{text-decoration-color:currentColor}.paper-scope{display:flex;align-items:baseline;justify-content:space-between;gap:12px;flex-wrap:wrap;margin:15px 0}.paper-scope p{margin:0;font-size:14px}.paper-scope>a{font-size:13px;white-space:nowrap}
