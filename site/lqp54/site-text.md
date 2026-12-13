@@ -22,7 +22,7 @@ Erlangen · Spring 2027
 
 ### Local quantum physics in Erlangen
 
-LQP54 will take place in Erlangen in spring 2027, continuing the biannual LQP workshop series that began in Göttingen in 1997.
+LQP54 will take place in Erlangen in spring 2027, continuing the biannual LQP workshop series.
 
 The series brings together researchers in mathematical quantum physics, with a particular focus on quantum field theory and operator algebras.
 
