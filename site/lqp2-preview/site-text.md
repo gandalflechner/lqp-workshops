@@ -30,7 +30,7 @@ Representative content from LQP2 · not a live database
 
 ## introduction
 
-This website gathers information about various LQP (local quantum physics) related items. Feel free to add papers to the article database and books to the bibliography. You are also encouraged to post information about upcoming events and job opportunities.
+This website gathers information about various LQP (local quantum physics) related items. Members can add content (articles, books, conference/job announcements).
 
 ## contribute-button
 
