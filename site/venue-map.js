@@ -11,7 +11,7 @@ const locations = {
 };
 const regions = {
   europe: [-6.5, 42.6, 20.5, 55.8],
-  germany: [5.5, 47.2, 15.8, 54.8]
+  germany: [5.5, 47.2, 18.3, 54.8]
 };
 const countryLabels = [
   ['FRANCE', 2, 47], ['GERMANY', 10.3, 50.1], ['POLAND', 18, 50.5],
@@ -35,6 +35,7 @@ export async function mountVenueMap(root, workshops) {
   })).filter(group => group.workshops.length);
   const missing = workshops.filter(w => !locations[w.city]);
   let region = 'europe', selected = 'Göttingen';
+  let locationFits = () => true;
   if (!groups.some(g => g.city === selected)) selected = groups[0]?.city;
   if (!selected) return;
   root.innerHTML = `
@@ -79,7 +80,14 @@ export async function mountVenueMap(root, workshops) {
     const scale = Math.min((width-2*pad)/(east-west), (height-2*pad)/(north-south));
     const x0 = (width-scale*(east-west))/2, y0 = (height-scale*(north-south))/2;
     const project = ([lon,lat]) => [x0 + (lon*Math.PI/180-west)*scale, y0 + (north-mercator(lat))*scale];
-    const visible = ([lon,lat]) => lon >= bounds[0] && lon <= bounds[2] && lat >= bounds[1] && lat <= bounds[3];
+    // The fitted map can show land beyond the nominal zoom bounds. Include
+    // every venue inside the actual frame, with room for its marker.
+    const visible = coordinates => {
+      const [x,y] = project(coordinates);
+      return x >= pad && x <= width-pad && y >= pad && y <= height-pad;
+    };
+    locationFits = visible;
+    if (!visible(locations[selected])) selected = 'Göttingen';
     const path = rings => rings.map(ring => ring.map((point,i) => {
       const [x,y] = project(point); return `${i ? 'L' : 'M'}${x.toFixed(1)},${y.toFixed(1)}`;
     }).join('')+'Z').join('');
@@ -152,15 +160,12 @@ export async function mountVenueMap(root, workshops) {
   showDetails();
   select.addEventListener('change',() => {
     selected=select.value;
-    const [lon,lat]=locations[selected], b=regions[region];
-    if (geography && (lon<b[0] || lon>b[2] || lat<b[1] || lat>b[3])) {region='europe';drawMap();}
+    if (geography && !locationFits(locations[selected])) {region='europe';drawMap();}
     else showDetails();
   });
   root.querySelectorAll('[data-map-region]').forEach(button => button.addEventListener('click',() => {
     if (!geography) return;
     region=button.dataset.mapRegion;
-    const [lon,lat]=locations[selected], b=regions[region];
-    if (lon<b[0] || lon>b[2] || lat<b[1] || lat>b[3]) selected='Göttingen';
     drawMap();
   }));
   try {

@@ -1,4 +1,4 @@
-import {mountVenueMap} from './venue-map.js?v=coastlines-2';
+import {mountVenueMap} from './venue-map.js?v=venues-3';
 import {SITE_FEATURES, DEFAULT_THEME, UPCOMING_WORKSHOPS} from './site-config.js?v=final-style-1';
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
