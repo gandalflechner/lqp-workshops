@@ -2651,6 +2651,306 @@
         "metadataCheckedAt": "2026-12-13",
         "note": "Consolidated without changing existing metadata; source publication date is not a site submission timestamp."
       }
+    },
+    {
+      "id": "arxiv:2303.03740",
+      "title": "On the running and the UV limit of Wilsonian renormalization group flows",
+      "authors": [
+        "Andras Laszlo",
+        "Zsigmond Tarcsay"
+      ],
+      "date": "2024-05-23",
+      "dateLabel": "23 May 2024",
+      "dateKind": "source-publication-date",
+      "keywords": [
+        "Wilsonian renormalization",
+        "renormalization group flow",
+        "distribution theory",
+        "generally covariant"
+      ],
+      "sourceUrl": "https://arxiv.org/abs/2303.03740",
+      "arxivId": "2303.03740",
+      "abstract": "In nonperturbative formulation of quantum field theory (QFT), the vacuum state is characterized by the Wilsonian renormalization group (RG) flow of Feynman type field correlators. Such a flow is a parametric family of ultraviolet (UV) regularized field correlators, the parameter being the strength of the UV regularization, and the instances with different strength of UV regularizations are linked by the renormalization group equation (RGE). Important RG flows are those which reach out to any UV regularization strengths. In this paper it is shown that for these flows a natural, mathematically rigorous generally covariant definition can be given, and that they form a topological vector space which is Hausdorff, locally convex, complete, nuclear, semi-Montel, Schwartz. That is, they form a generalized function space having favorable properties, similar to multivariate distributions. The other theorem proved in the paper is that for Wilsonian RG flows reaching out to all UV regularization strengths, a simple factorization formula holds in case of bosonic fields over flat (affine) spacetime: the flow always originates from a regularization-independent distributional correlator, and its running satisfies an algebraic ansatz. The conjecture is that this factorization theorem should generically hold, which is worth future investigations.",
+      "abstractSource": "https://arxiv.org/abs/2303.03740",
+      "publication": {
+        "citation": "Classical and Quantum Gravity 41, 125009 (2024)",
+        "journal": "Classical and Quantum Gravity",
+        "year": 2024,
+        "doi": "10.1088/1361-6382/ad4a1a",
+        "url": "https://doi.org/10.1088/1361-6382/ad4a1a",
+        "metadataSource": "https://api.crossref.org/works/10.1088/1361-6382/ad4a1a",
+        "publishedTitle": "On the running and the UV limit of Wilsonian renormalization group flows",
+        "publishedOnline": "2024-05-23"
+      },
+      "provenance": {
+        "origin": "lqp2-indexed-archive",
+        "listingUrl": "https://www.lqp2.org/search?page=3",
+        "originalTitle": "On the running and the UV limit of Wilsonian renormalization group flows",
+        "originalAuthors": [
+          "Andras Laszlo",
+          "Zsigmond Tarcsay"
+        ],
+        "importedAt": "2026-12-13",
+        "metadataCheckedAt": "2026-12-13",
+        "arxivPublishedAt": "2023-03-07T08:56:51Z",
+        "arxivUpdatedAt": "2024-05-23T12:08:11Z",
+        "note": "LQP2 membership verified through indexed archive listing and its explicit arXiv link. Archive snapshots can be older than the live website."
+      }
+    },
+    {
+      "id": "arxiv:2405.09366",
+      "title": "sQFT: an autonomous explanation of the interactions of quantum particles",
+      "authors": [
+        "Karl-Henning Rehren",
+        "Lucas T. Cardoso",
+        "Christian Gass",
+        "José M. Gracia-Bondía",
+        "Bert Schroer",
+        "Joseph C. Várilly"
+      ],
+      "date": "2024-05-15",
+      "dateLabel": "15 May 2024",
+      "dateKind": "source-publication-date",
+      "keywords": [],
+      "sourceUrl": "https://arxiv.org/abs/2405.09366",
+      "arxivId": "2405.09366",
+      "abstract": "Successful applications of a conceptually novel setup of Quantum Field Theory, that accounts for all subtheories of the Standard Model (QED, Electroweak Interaction and Higgs, Yang-Mills and QCD) and beyond (Helicity 2), call for a perspective view in a broader conceptual context. The setting is \"autonomous\" in the sense of being intrinsically quantum. Its principles are: Hilbert space, Poincaré symmetry and causality. Its free quantum fields are obtained from Wigner's unitary representations of the Poincaré group, with only physical and observable degrees of freedom. A \"quantization\" of an \"underlying\" classical theory is not needed. It allows renormalizable perturbation theory with interactions whose detailed structure, and in some cases even the particle content, is predicted by internal consistency. The results confirm and extend observable predictions for the interactions of the SM without assuming a \"principle\" of gauge invariance.",
+      "abstractSource": "https://arxiv.org/abs/2405.09366",
+      "publication": {
+        "citation": "Foundations of Physics 54, 57 (2024)",
+        "journal": "Foundations of Physics",
+        "year": 2024,
+        "doi": "10.1007/s10701-024-00795-1",
+        "url": "https://doi.org/10.1007/s10701-024-00795-1",
+        "metadataSource": "https://api.crossref.org/works/10.1007/s10701-024-00795-1",
+        "publishedTitle": "sQFT: An Autonomous Explanation of the Interactions of Quantum Particles",
+        "publishedOnline": "2024-08-18"
+      },
+      "provenance": {
+        "origin": "lqp2-indexed-archive",
+        "listingUrl": "https://www.lqp2.org/search?page=3",
+        "originalTitle": "sQFT: an autonomous explanation of the interactions of quantum particles",
+        "originalAuthors": [
+          "Karl-Henning Rehren",
+          "Lucas T. Cardoso",
+          "Christian Gass",
+          "José M. Gracia-Bondía",
+          "Bert Schroer",
+          "Joseph C. Várilly"
+        ],
+        "importedAt": "2026-12-13",
+        "metadataCheckedAt": "2026-12-13",
+        "arxivPublishedAt": "2024-05-15T14:18:27Z",
+        "arxivUpdatedAt": "2024-09-18T08:26:37Z",
+        "note": "LQP2 membership verified through indexed archive listing and its explicit arXiv link. Archive snapshots can be older than the live website."
+      }
+    },
+    {
+      "id": "arxiv:2404.14510",
+      "title": "Haag-Kastler stacks",
+      "authors": [
+        "Marco Benini",
+        "Alastair Grant-Stuart",
+        "Alexander Schenkel"
+      ],
+      "date": "2024-04-22",
+      "dateLabel": "22 April 2024",
+      "dateKind": "source-publication-date",
+      "keywords": [
+        "algebraic quantum field theory",
+        "locally covariant quantum field theory",
+        "Lorentzian geometry",
+        "stacks",
+        "descent conditions",
+        "locally presentable categories"
+      ],
+      "sourceUrl": "https://arxiv.org/abs/2404.14510",
+      "arxivId": "2404.14510",
+      "abstract": "This paper provides an alternative implementation of the principle of general local covariance for algebraic quantum field theories (AQFTs) which is more flexible than the original one by Brunetti, Fredenhagen and Verch. This is realized by considering the $2$-functor $\\mathsf{HK} : \\mathbf{Loc}^\\mathrm{op} \\to \\mathbf{CAT}$ which assigns to each Lorentzian manifold $M$ the category $\\mathsf{HK}(M)$ of Haag-Kastler-style AQFTs over $M$ and to each embedding $f:M\\to N$ a pullback functor $f^\\ast = \\mathsf{HK}(f) : \\mathsf{HK}(N) \\to \\mathsf{HK}(M)$ restricting theories from $N$ to $M$. Locally covariant AQFTs are recovered as the points of the $2$-functor $\\mathsf{HK}$. The main advantages of this new perspective are: 1.) It leads to technical simplifications, in particular with regard to the time-slice axiom, since global problems on $\\mathbf{Loc}$ become families of simpler local problems on individual Lorentzian manifolds. 2.) Some aspects of the Haag-Kastler framework which previously got lost in locally covariant AQFT, such as a relative compactness condition on the open subsets in a Lorentzian manifold $M$, are reintroduced. 3.) It provides a radically new perspective on descent conditions in AQFT, i.e. local-to-global conditions which allow one to recover a global AQFT on a Lorentzian manifold $M$ from its local data in an open cover $\\{U_i \\subseteq M\\}$.",
+      "abstractSource": "https://arxiv.org/abs/2404.14510",
+      "publication": {
+        "citation": "Communications in Contemporary Mathematics 29, 2550099 (2027)",
+        "journal": "Communications in Contemporary Mathematics",
+        "year": 2027,
+        "doi": "10.1142/s0219199725500993",
+        "url": "https://doi.org/10.1142/s0219199725500993",
+        "metadataSource": "https://api.crossref.org/works/10.1142/s0219199725500993",
+        "publishedTitle": "Haag–Kastler stacks",
+        "publishedOnline": "2025-11-19"
+      },
+      "provenance": {
+        "origin": "lqp2-indexed-archive",
+        "listingUrl": "https://www.lqp2.org/search?page=3",
+        "originalTitle": "Haag-Kastler stacks",
+        "originalAuthors": [
+          "Marco Benini",
+          "Alastair Grant-Stuart",
+          "Alexander Schenkel"
+        ],
+        "importedAt": "2026-12-13",
+        "metadataCheckedAt": "2026-12-13",
+        "arxivPublishedAt": "2024-04-22T18:22:18Z",
+        "arxivUpdatedAt": "2025-11-26T20:41:21Z",
+        "note": "LQP2 membership verified through indexed archive listing and its explicit arXiv link. Archive snapshots can be older than the live website."
+      }
+    },
+    {
+      "id": "arxiv:2404.05619",
+      "title": "Mourre theory and spectral analysis of energy-momentum operators in relativistic quantum field theory",
+      "authors": [
+        "Janik Kruse"
+      ],
+      "date": "2024-04-08",
+      "dateLabel": "8 April 2024",
+      "dateKind": "source-publication-date",
+      "keywords": [
+        "spectral theory",
+        "Mourre's conjugate operator method",
+        "absence of singular continuous spectrum",
+        "representations of the Poincaré group"
+      ],
+      "sourceUrl": "https://arxiv.org/abs/2404.05619",
+      "arxivId": "2404.05619",
+      "abstract": "A central task of theoretical physics is to analyse spectral properties of quantum mechanical observables. In this endeavour, Mourre's conjugate operator method emerged as an effective tool in the spectral theory of Schrödinger operators. This paper introduces a novel class of examples from relativistic quantum field theory that are amenable to Mourre's method. By assuming Lorentz covariance and the spectrum condition, we derive a limiting absorption principle for the energy-momentum operators and provide new proofs of the absolute continuity of the energy-momentum spectra. Moreover, under the assumption of dilation covariance, we show that the spectrum of the relativistic mass operator is purely absolutely continuous in $(0,\\infty)$.",
+      "abstractSource": "https://arxiv.org/abs/2404.05619",
+      "publication": {
+        "citation": "Letters in Mathematical Physics 114, 106 (2024)",
+        "journal": "Letters in Mathematical Physics",
+        "year": 2024,
+        "doi": "10.1007/s11005-024-01859-z",
+        "url": "https://doi.org/10.1007/s11005-024-01859-z",
+        "metadataSource": "https://api.crossref.org/works/10.1007/s11005-024-01859-z",
+        "publishedTitle": "Mourre theory and spectral analysis of energy-momentum operators in relativistic quantum field theory",
+        "publishedOnline": "2024-08-22"
+      },
+      "provenance": {
+        "origin": "lqp2-indexed-archive",
+        "listingUrl": "https://www.lqp2.org/search?page=3",
+        "originalTitle": "Mourre theory and spectral analysis of energy-momentum operators in relativistic quantum field theory",
+        "originalAuthors": [
+          "Janik Kruse"
+        ],
+        "importedAt": "2026-12-13",
+        "metadataCheckedAt": "2026-12-13",
+        "arxivPublishedAt": "2024-04-08T15:46:58Z",
+        "arxivUpdatedAt": "2024-08-26T09:04:57Z",
+        "note": "LQP2 membership verified through indexed archive listing and its explicit arXiv link. Archive snapshots can be older than the live website."
+      }
+    },
+    {
+      "id": "arxiv:2403.12804",
+      "title": "The Bayes Principle and Segal Axioms for $P(φ)_2$, with application to Periodic Covers",
+      "authors": [
+        "Jiasheng Lin"
+      ],
+      "date": "2024-03-19",
+      "dateLabel": "19 March 2024",
+      "dateKind": "source-publication-date",
+      "keywords": [
+        "constructive quantum field theory",
+        "renormalization"
+      ],
+      "sourceUrl": "https://arxiv.org/abs/2403.12804",
+      "arxivId": "2403.12804",
+      "abstract": "We construct a $P(φ)_2$ Gibbs state on infinite volume periodic surfaces (namely, with discrete ``time translations'') by analogy with 1-dimensional spin chains and establish the mass gap for our Gibbs state, there are no phase transitions. We also derive asymptotic properties of the $P(φ)_2$ partition function on certain towers of cyclic covers of large degrees that converge to the periodic surface in some appropriate sense. This gives the first construction of an interacting Quantum Field Theory on surfaces of infinite genus with a mass gap. The main ingredient in our approach is to reconcile the so-called $P(φ)_2$ model from classical constructive quantum field theory (CQFT) with Riemannian version of the axioms proposed by G. Segal in the 90's. We show the $P(φ)_2$ model satisfies these axioms, appropriately adjusted. One key ingredient in our proof is to use what we call ``the Bayes principle'' of conditional probabilities in the infinite dimensional setting. We also give a precise statement and full proof of the locality of the $P(φ)_2$ interaction.",
+      "abstractSource": "https://arxiv.org/abs/2403.12804",
+      "publication": {
+        "citation": "Annales Henri Poincaré 27, 3403–3467 (2026)",
+        "journal": "Annales Henri Poincaré",
+        "year": 2026,
+        "doi": "10.1007/s00023-025-01615-6",
+        "url": "https://doi.org/10.1007/s00023-025-01615-6",
+        "metadataSource": "https://api.crossref.org/works/10.1007/s00023-025-01615-6",
+        "publishedTitle": "On Segal Axioms for the $$P(\\phi )_2$$ Model, and Application to Periodic Covers",
+        "publishedOnline": "2025-09-04"
+      },
+      "provenance": {
+        "origin": "lqp2-indexed-archive",
+        "listingUrl": "https://www.lqp2.org/search?page=3",
+        "originalTitle": "The Bayes Principle and Segal Axioms for $P(φ)_2$, with application to Periodic Covers",
+        "originalAuthors": [
+          "Jiasheng Lin"
+        ],
+        "importedAt": "2026-12-13",
+        "metadataCheckedAt": "2026-12-13",
+        "arxivPublishedAt": "2024-03-19T15:05:38Z",
+        "arxivUpdatedAt": "2024-08-03T07:40:39Z",
+        "note": "LQP2 membership verified through indexed archive listing and its explicit arXiv link. Archive snapshots can be older than the live website."
+      }
+    },
+    {
+      "id": "arxiv:2304.02133",
+      "title": "On the Relativistic Spatial Localization for massive real scalar Klein-Gordon quantum particles",
+      "authors": [
+        "Valter Moretti"
+      ],
+      "date": "2023-04-06",
+      "dateLabel": "6 April 2023",
+      "dateKind": "source-publication-date",
+      "keywords": [],
+      "sourceUrl": "https://arxiv.org/abs/2304.02133",
+      "arxivId": "2304.02133",
+      "abstract": "I rigorously analyze a proposal, introduced by D.R.Terno, about a spatial localization observable for a Klein-Gordon massive real particle in terms of a Poincaré-covariant family of POVMs. I prove that these POVMs are actually a kinematic deformation of the Newton-Wigner PVMs. The first moment of one of these POVMs however exactly coincides with a restriction (on a core) of the Newton-Wigner selfadjoint position operator, though the second moment does not. This fact permits to preserve all nice properties of the Newton-Wigner position observable, dropping the unphysical features arising from the Hegerfeldt theorem. The considered POVM does not permit spatially sharply localized states, but it admits families of almost localized states with arbitrary precision. Next, I establish that the Terno localization observable satisfies part of a requirement introduced by D.P.L.Castrigiano about causal temporal evolution concerning the Lebesgue measurable spatial regions of any Minkowskian reference frame. The validity of the complete Castrigiano's causality requirement is also proved for a notion of spatial localization which generalizes Terno's one in a natural way.",
+      "abstractSource": "https://arxiv.org/abs/2304.02133",
+      "publication": {
+        "citation": "Letters in Mathematical Physics 113, 66 (2023)",
+        "journal": "Letters in Mathematical Physics",
+        "year": 2023,
+        "doi": "10.1007/s11005-023-01689-5",
+        "url": "https://doi.org/10.1007/s11005-023-01689-5",
+        "metadataSource": "https://api.crossref.org/works/10.1007/s11005-023-01689-5",
+        "publishedTitle": "On the relativistic spatial localization for massive real scalar Klein–Gordon quantum particles",
+        "publishedOnline": "2023-06-07"
+      },
+      "provenance": {
+        "origin": "lqp2-indexed-archive",
+        "listingUrl": "https://www.lqp2.org/search?page=5",
+        "originalTitle": "On the Relativistic Spatial Localization for massive real scalar Klein-Gordon quantum particles",
+        "originalAuthors": [
+          "Valter Moretti"
+        ],
+        "importedAt": "2026-12-13",
+        "metadataCheckedAt": "2026-12-13",
+        "arxivPublishedAt": "2023-04-04T21:34:57Z",
+        "arxivUpdatedAt": "2023-05-24T11:59:48Z",
+        "note": "LQP2 membership verified through indexed archive listing and its explicit arXiv link. Archive snapshots can be older than the live website."
+      }
+    },
+    {
+      "id": "arxiv:2303.01479",
+      "title": "A Lorentzian renormalisation group equation for gauge theories",
+      "authors": [
+        "Edoardo D'Angelo",
+        "Kasia Rejzner"
+      ],
+      "date": "2023-03-02",
+      "dateLabel": "2 March 2023",
+      "dateKind": "source-publication-date",
+      "keywords": [],
+      "sourceUrl": "https://arxiv.org/abs/2303.01479",
+      "arxivId": "2303.01479",
+      "abstract": "In a recent paper, with Drago and Pinamonti we have introduced a Wetterich-type flow equation for scalar fields on Lorentzian manifolds, using the algebraic approach to perturbative QFT. The equation governs the flow of the effective average action, under changes of a mass parameter k. Here we introduce an analogous flow equation for gauge theories, with the aid of the Batalin-Vilkovisky (BV) formalism. We also show that the corresponding effective average action satisfies a Slavnov-Taylor identity in Zinn-Justin form. We interpret the equation as a cohomological constraint on the functional form of the effective average action, and we show that it is consistent with the flow.",
+      "abstractSource": "https://arxiv.org/abs/2303.01479",
+      "publication": {
+        "citation": "Annales Henri Poincaré (2025)",
+        "doi": "10.1007/s00023-024-01535-x",
+        "url": "https://doi.org/10.1007/s00023-024-01535-x",
+        "metadataSource": "https://arxiv.org/abs/2303.01479"
+      },
+      "provenance": {
+        "origin": "lqp2-indexed-archive",
+        "listingUrl": "https://www.lqp2.org/search?page=6",
+        "originalTitle": "Lorentzian Wetterich equation for gauge theories",
+        "originalAuthors": [
+          "Edoardo D'Angelo",
+          "Kasia Rejzner"
+        ],
+        "importedAt": "2026-12-13",
+        "metadataCheckedAt": "2026-12-13",
+        "arxivPublishedAt": "2023-03-02T18:40:35Z",
+        "arxivUpdatedAt": "2024-10-30T16:32:42Z",
+        "note": "LQP2 membership verified through indexed archive listing and its explicit arXiv link. Archive snapshots can be older than the live website."
+      }
     }
   ]
 }

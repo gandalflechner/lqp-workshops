@@ -16,3 +16,9 @@ Each record has an immutable `id`. Prefer `arxiv:<identifier without version>` f
 Run `node scripts/tests/papers.test.cjs` from the repository root before pushing. The importer must deduplicate by arXiv ID/DOI and review matching titles rather than assume that a missing identifier means a new paper.
 
 The JSON has `schemaVersion: 1` and a `papers` array. A future database import can map these fields directly; the JavaScript adapter is only for the existing static views. Historical audit files in `scripts/data/` are evidence, not live sources of paper metadata.
+
+## Importing batches
+
+Prepare a reviewed JSON file with the same `schemaVersion` and `papers` shape. Check it with `python scripts/import-papers.py /path/to/batch.json`, then repeat with `--apply` to merge. The importer never overwrites existing records; it skips known identities, rejects ambiguous title-only matches and conflicting identifiers, and requires abstracts and provenance. Run `python scripts/tests/test_paper_import.py` to check importer behavior.
+
+Import progress and access limitations are recorded in `scripts/data/paper-import-status.md`; reviewed candidate records are tracked in `scripts/data/paper-import-queue.json`.

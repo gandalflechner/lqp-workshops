@@ -1,0 +1,114 @@
+[
+  {
+    "title": "On the running and the UV limit of Wilsonian renormalization group flows",
+    "authors": [
+      "Andras Laszlo",
+      "Zsigmond Tarcsay"
+    ],
+    "dateLabel": "May 23, 2024",
+    "listing": "https://www.lqp2.org/search?page=3",
+    "arxivId": "2303.03740",
+    "status": "imported",
+    "canonicalId": "arxiv:2303.03740"
+  },
+  {
+    "title": "sQFT: an autonomous explanation of the interactions of quantum particles",
+    "authors": [
+      "Karl-Henning Rehren",
+      "Lucas T. Cardoso",
+      "Christian Gass",
+      "José M. Gracia-Bondía",
+      "Bert Schroer",
+      "Joseph C. Várilly"
+    ],
+    "dateLabel": "May 15, 2024",
+    "listing": "https://www.lqp2.org/search?page=3",
+    "arxivId": "2405.09366",
+    "status": "imported",
+    "canonicalId": "arxiv:2405.09366"
+  },
+  {
+    "title": "Haag-Kastler stacks",
+    "authors": [
+      "Marco Benini",
+      "Alastair Grant-Stuart",
+      "Alexander Schenkel"
+    ],
+    "dateLabel": "April 22, 2024",
+    "listing": "https://www.lqp2.org/search?page=3",
+    "arxivId": "2404.14510",
+    "status": "imported",
+    "canonicalId": "arxiv:2404.14510"
+  },
+  {
+    "title": "Mourre theory and spectral analysis of energy-momentum operators in relativistic quantum field theory",
+    "authors": [
+      "Janik Kruse"
+    ],
+    "dateLabel": "April 08, 2024",
+    "listing": "https://www.lqp2.org/search?page=3",
+    "arxivId": "2404.05619",
+    "status": "imported",
+    "canonicalId": "arxiv:2404.05619"
+  },
+  {
+    "title": "The Bayes Principle and Segal Axioms for $P(φ)_2$, with application to Periodic Covers",
+    "authors": [
+      "Jiasheng Lin"
+    ],
+    "dateLabel": "March 19, 2024",
+    "listing": "https://www.lqp2.org/search?page=3",
+    "arxivId": "2403.12804",
+    "status": "imported",
+    "canonicalId": "arxiv:2403.12804"
+  },
+  {
+    "title": "KMS states on $\\mathbb{Z}_2$-crossed products and twisted KMS functionals",
+    "authors": [
+      "Ricardo Correa da Silva",
+      "Johannes Große",
+      "Gandalf Lechner"
+    ],
+    "dateLabel": "February 23, 2024",
+    "listing": "https://www.lqp2.org/search?page=3",
+    "arxivId": "2402.15574",
+    "status": "already-present",
+    "canonicalId": "arxiv:2402.15574"
+  },
+  {
+    "title": "On the Cauchy problem for the Fadaray tensor on globally hyperbolic manifolds with timelike boundary",
+    "authors": [
+      "Nicoló Drago",
+      "Nicolas Ginoux",
+      "Simone Murro"
+    ],
+    "dateLabel": "June 12, 2023",
+    "listing": "https://www.lqp2.org/search?page=5",
+    "arxivId": "2306.06896",
+    "status": "already-present",
+    "canonicalId": "arxiv:2306.06896"
+  },
+  {
+    "title": "On the Relativistic Spatial Localization for massive real scalar Klein-Gordon quantum particles",
+    "authors": [
+      "Valter Moretti"
+    ],
+    "dateLabel": "April 06, 2023",
+    "listing": "https://www.lqp2.org/search?page=5",
+    "arxivId": "2304.02133",
+    "status": "imported",
+    "canonicalId": "arxiv:2304.02133"
+  },
+  {
+    "title": "Lorentzian Wetterich equation for gauge theories",
+    "authors": [
+      "Edoardo D'Angelo",
+      "Kasia Rejzner"
+    ],
+    "dateLabel": "March 02, 2023",
+    "listing": "https://www.lqp2.org/search?page=6",
+    "arxivId": "2303.01479",
+    "status": "imported",
+    "canonicalId": "arxiv:2303.01479"
+  }
+]
