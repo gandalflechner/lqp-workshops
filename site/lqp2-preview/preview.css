@@ -46,3 +46,5 @@ aside .panel h2{font-family:Plex,Arial,sans-serif;font-size:23px;font-weight:700
 
 /* Keep the introductory label readable on desktop and mobile. */
 .hero .eyebrow{font-size:14px;letter-spacing:.08em}
+
+.feed-note{font-size:14px;color:var(--muted);margin:14px 0}.feed-controls{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:24px;flex-wrap:wrap}.feed-controls p{font-size:14px;color:var(--muted);margin:0}.feed-controls button{font-size:15px}
