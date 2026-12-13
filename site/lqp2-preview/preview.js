@@ -760,13 +760,13 @@ const people=[
  [
   "David Brydges",
   "Vancouver",
-  "University of British Columbia",
+  "University of British Columbia (emeritus)",
   "Brydges"
  ],
  [
   "Hendrik Grundling",
   "Sydney",
-  "University of New South Wales",
+  "University of New South Wales (honorary)",
   "Grundling"
  ],
  [
@@ -982,7 +982,7 @@ const people=[
  [
   "David E. Evans",
   "Cardiff",
-  "Cardiff University",
+  "Cardiff University (honorary)",
   "Evans"
  ],
  [
@@ -1096,7 +1096,7 @@ const people=[
  [
   "Heide Narnhofer",
   "Vienna",
-  "Universität Wien",
+  "Universität Wien (retired)",
   "Narnhofer"
  ],
  [
@@ -1638,6 +1638,72 @@ const people=[
   "Columbus, OH",
   "Mimecast",
   "Bischoff"
+ ],
+ [
+  "Rafael Felipe Cordoba Lopez",
+  "Paris",
+  "LPENS, École normale supérieure",
+  "Lopez"
+ ],
+ [
+  "stefano demichelis",
+  "Pavia",
+  "Università di Pavia",
+  "demichelis"
+ ],
+ [
+  "Maria Stella Adamo",
+  "Erlangen",
+  "FAU Erlangen–Nürnberg",
+  "Adamo"
+ ],
+ [
+  "Davide Pastorello",
+  "Bologna",
+  "Università di Bologna",
+  "Pastorello"
+ ],
+ [
+  "Umberto Lupo",
+  "Lausanne",
+  "Isomorphic Labs",
+  "Lupo"
+ ],
+ [
+  "Christoph Stephan",
+  "Potsdam",
+  "Universität Potsdam",
+  "Stephan"
+ ],
+ [
+  "Stephen J. Summers",
+  "Gainesville",
+  "University of Florida (retired)",
+  "Summers"
+ ],
+ [
+  "Albert Georg Passegger",
+  "Leipzig",
+  "Universität Leipzig",
+  "Passegger"
+ ],
+ [
+  "Gerd Rudolph",
+  "Leipzig",
+  "Universität Leipzig",
+  "Rudolph"
+ ],
+ [
+  "Wayne C. Myrvold",
+  "London, Ontario",
+  "Western University",
+  "Myrvold"
+ ],
+ [
+  "Daan Willem Janssen",
+  "York",
+  "University of York",
+  "Janssen"
  ]
 ].sort((a,b)=>(a[1]||'zz').localeCompare(b[1]||'zz','en')||a[3].localeCompare(b[3],'en'));
 const normaliseSearch=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();

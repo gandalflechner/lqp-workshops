@@ -5,6 +5,7 @@ function mountPeopleMap(root,people,onSelect){
  Object.assign(coords,{"Athens": [23.73, 37.98], "Metz": [6.18, 49.12], "Freiburg": [7.85, 48.0], "Jena": [11.59, 50.93], "Krak\u00f3w": [19.94, 50.06], "Lancaster": [-2.8, 54.05], "New Brunswick": [-74.45, 40.49], "Oxford": [-1.26, 51.75], "Santo Andr\u00e9": [-46.54, -23.66], "Sofia": [23.32, 42.7], "Tartu": [26.73, 58.38], "W\u00fcrzburg": [9.94, 49.79], "New Haven": [-72.93, 41.31], "Ghent": [3.72, 51.05]});
  Object.assign(coords,{"Ottawa": [-75.7, 45.42], "Rende": [16.18, 39.33], "Lyon": [4.84, 45.76], "Paris": [2.35, 48.86], "Belgrade": [20.46, 44.82], "Delft": [4.36, 52.01], "Kiel": [10.12, 54.32], "Pune": [73.86, 18.52], "Cachoeira do Sul": [-52.9, -30.04], "Wroc\u0142aw": [17.04, 51.11], "Buenos Aires": [-58.38, -34.6], "San Jos\u00e9": [-84.09, 9.93]});
  Object.assign(coords,{"Columbus, OH":[-82.999,39.962],"Orsay":[2.187,48.699],"Munich":[11.582,48.135]});
+ Object.assign(coords,{"Lausanne":[6.632,46.520],"Gainesville":[-82.325,29.652],"London, Ontario":[-81.246,42.984]});
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
  const groups=Object.entries(coords).map(([city,coordinates])=>({city,coordinates,people:people.filter(p=>p[1]===city)})).filter(g=>g.people.length);

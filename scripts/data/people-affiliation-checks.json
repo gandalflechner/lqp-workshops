@@ -964,5 +964,319 @@
     "checkedAt": "2026-12-13",
     "status": "verified",
     "note": "Employer biography explicitly matches the former Ohio University mathematician; based in Columbus, Ohio. Community status not inferred from move to industry."
+  },
+  {
+    "name": "Bernard S. Kay",
+    "affiliation": "University of York",
+    "city": "York",
+    "source": "https://www.york.ac.uk/maths/people/bernard-kay/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Rafael Felipe Cordoba Lopez",
+    "affiliation": "LPENS, École normale supérieure",
+    "city": "Paris",
+    "source": "https://www.lpens.ens.psl.eu/research/phystat/equipe-04/?lang=en",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "stefano demichelis",
+    "affiliation": "Università di Pavia",
+    "city": "Pavia",
+    "source": "https://unipv.unifind.cineca.it/v1/dataservice/files/ugovcv/DEMICHELIS_STEFANO_en_34106.pdf#page=1",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Hendrik Grundling",
+    "affiliation": "University of New South Wales (honorary)",
+    "city": "Sydney",
+    "source": "https://www.unsw.edu.au/staff/hendrik-grundling",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Maria Stella Adamo",
+    "affiliation": "FAU Erlangen–Nürnberg",
+    "city": "Erlangen",
+    "source": "https://www.mariastella-adamo.com/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Yasuyuki Kawahigashi",
+    "affiliation": "The University of Tokyo",
+    "city": "Tokyo",
+    "source": "https://www.u-tokyo.ac.jp/focus/en/people/people000340.html",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Romeo Brunetti",
+    "affiliation": "Università di Trento",
+    "city": "Trento",
+    "source": "https://www.maths.unitn.it/en/96/mathematical-physics-and-analytical-and-geometrical-methods-in-physics",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Nicolò Drago",
+    "affiliation": "Università di Genova",
+    "city": "Genoa",
+    "source": "https://dima.unige.it/nicolo.drago%40unige.it",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Davide Pastorello",
+    "affiliation": "Università di Bologna",
+    "city": "Bologna",
+    "source": "https://www.unibo.it/sitoweb/davide.pastorello3/download/en/CV_Davide_Pastorello.pdf#page=1",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Koen van den Dungen",
+    "affiliation": "Universität Bonn",
+    "city": "Bonn",
+    "source": "https://www.math.uni-bonn.de/people/kdungen/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Gherardo Piacitelli",
+    "affiliation": "SISSA",
+    "city": "Trieste",
+    "source": "https://www.math.sissa.it/users/gherardo-piacitelli/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Leon Loveridge",
+    "affiliation": "University of South-Eastern Norway",
+    "city": "Kongsberg",
+    "source": "https://www.usn.no/english/about/contact-us/employees/leon-deryck-loveridge",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "David Brydges",
+    "affiliation": "University of British Columbia (emeritus)",
+    "city": "Vancouver",
+    "source": "https://personal.math.ubc.ca/~db5d/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Heide Narnhofer",
+    "affiliation": "Universität Wien (retired)",
+    "city": "Vienna",
+    "source": "https://ufind.univie.ac.at/en/person.html?id=3763",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Jan Derezinski",
+    "affiliation": "University of Warsaw",
+    "city": "Warsaw",
+    "source": "https://users.fuw.edu.pl/~derezins/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Christopher J. Fewster",
+    "affiliation": "University of York",
+    "city": "York",
+    "source": "https://www.york.ac.uk/maths/people/chris-fewster/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Umberto Lupo",
+    "affiliation": "Isomorphic Labs",
+    "city": "Lausanne",
+    "source": "https://ulupo.github.io/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Kasia Rejzner",
+    "affiliation": "University of York",
+    "city": "York",
+    "source": "https://www.rejzner.com/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Christoph Stephan",
+    "affiliation": "Universität Potsdam",
+    "city": "Potsdam",
+    "source": "https://lorelei.math.uni-potsdam.de/en/professuren/geometry/team/dr-christoph-stephan",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "note": "Alumni classification retained from LQP2; separate from current affiliation or retirement."
+  },
+  {
+    "name": "Stephen J. Summers",
+    "affiliation": "University of Florida (retired)",
+    "city": "Gainesville",
+    "source": "https://people.clas.ufl.edu/sjs/",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "note": "Alumni classification retained from LQP2; separate from current affiliation or retirement."
+  },
+  {
+    "name": "Alan Carey",
+    "affiliation": "Australian National University",
+    "city": "Canberra",
+    "source": "https://maths-people.anu.edu.au/~acarey/personal.html",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "David E. Evans",
+    "affiliation": "Cardiff University (honorary)",
+    "city": "Cardiff",
+    "source": "https://profiles.cardiff.ac.uk/honorary/evansde",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Pieter Naaijkens",
+    "affiliation": "Cardiff University",
+    "city": "Cardiff",
+    "source": "https://pieter.naaijkens.nl/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Robert M. Wald",
+    "affiliation": "University of Chicago",
+    "city": "Chicago",
+    "source": "https://physics.uchicago.edu/people/profile/robert-wald/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Ian Koot",
+    "affiliation": "FAU Erlangen–Nürnberg",
+    "city": "Erlangen",
+    "source": "https://en.www.math.fau.de/mathematical-physics/gandalf-lechner/team/ian-koot/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Gandalf Lechner",
+    "affiliation": "FAU Erlangen–Nürnberg",
+    "city": "Erlangen",
+    "source": "https://www.math.fau.de/mathematische-physik/gandalf-lechner/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Hanno Sahlmann",
+    "affiliation": "FAU Erlangen–Nürnberg",
+    "city": "Erlangen",
+    "source": "https://www.gravity.physik.fau.de/person/hanno-sahlmann/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Markus B. Fröb",
+    "affiliation": "FAU Erlangen–Nürnberg",
+    "city": "Erlangen",
+    "source": "https://en.www.math.fau.de/staff-members-a-z/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Stefan Hollands",
+    "affiliation": "Universität Leipzig",
+    "city": "Leipzig",
+    "source": "https://home.uni-leipzig.de/tet/?page_id=215",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Albert Georg Passegger",
+    "affiliation": "Universität Leipzig",
+    "city": "Leipzig",
+    "source": "https://www.agpassegger.at/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Gerd Rudolph",
+    "affiliation": "Universität Leipzig",
+    "city": "Leipzig",
+    "source": "https://www.physik.uni-leipzig.de/~rudolph/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Rainer Verch",
+    "affiliation": "Universität Leipzig",
+    "city": "Leipzig",
+    "source": "https://www.uni-leipzig.de/en/profile/mitarbeiter/prof-dr-rainer-verch",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Jochen Zahn",
+    "affiliation": "Universität Leipzig",
+    "city": "Leipzig",
+    "source": "https://home.uni-leipzig.de/tet/?page_id=1201",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Miklós Rédei",
+    "affiliation": "London School of Economics",
+    "city": "London",
+    "source": "https://personal.lse.ac.uk/redeim/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Wayne C. Myrvold",
+    "affiliation": "Western University",
+    "city": "London, Ontario",
+    "source": "https://www.uwo.ca/philosophy/people/myrvold.html",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Thomas Thiemann",
+    "affiliation": "FAU Erlangen–Nürnberg",
+    "city": "Erlangen",
+    "source": "https://www.physics.nat.fau.eu/faudir/thomas-thiemann/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Daan Willem Janssen",
+    "affiliation": "University of York",
+    "city": "York",
+    "source": "https://www.york.ac.uk/maths/people/daan-janssen/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Leonardo Sangaletti",
+    "affiliation": "Università di Genova",
+    "city": "Genoa",
+    "source": "https://rubrica.unige.it/personale/UUBPU1lg",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Albert Much",
+    "affiliation": "University of Sharjah",
+    "city": "Sharjah",
+    "source": "https://journals.aps.org/prd/abstract/10.1103/z7jp-p1xx",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
   }
 ]
