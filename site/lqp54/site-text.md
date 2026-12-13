@@ -104,7 +104,11 @@ Organisers
 
 ## organisers-list
 
-- To be announced.
+- Markus Fröb
+- Johannes Große
+- Moritz Lanz
+- Gandalf Lechner
+- Andreas Rothemund
 
 ## overview-label
 
