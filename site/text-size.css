@@ -25,3 +25,11 @@ button.text-size-toggle{width:68px;height:38px}
  .navigation .brand strong{overflow-wrap:anywhere}
  .navigation #login{font-size:13px;padding-left:8px}
 }
+
+/* One account entry, below the appearance controls at the header's right edge. */
+.navigation .controls{display:grid;grid-template-columns:1fr 68px 34px;column-gap:8px;row-gap:8px;margin-top:0;justify-items:end}
+.navigation .controls #search-toggle{grid-column:1;grid-row:1}
+.navigation .controls #text-size-toggle{grid-column:2;grid-row:1}
+.navigation .controls #theme{grid-column:3;grid-row:1}
+.navigation .controls #login{grid-column:1/-1;grid-row:2;border:1px solid var(--teal);border-radius:4px;padding:7px 11px;color:var(--teal);font-size:13px;line-height:1.2;white-space:nowrap}
+.navigation .controls #login:hover{background:var(--green)}
