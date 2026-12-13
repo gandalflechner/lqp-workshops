@@ -43,7 +43,7 @@ def daytitle(d,continuation=False):
 # One page for ordinary meetings; long joint festivals may use two pages.
 # Each value is a list of page layouts, each page is a list of columns,
 # and each column is a list of day indices. This is deliberately editable.
-LAYOUTS={24:[[[0,1,2],[3,4,5]]],38:[[[0],[1]]],43:[[[0,1],[2]]],45:[[[0],[1,2]]],47:[[[0],[1]]],48:[[[0],[1]],[[2],[3]]],49:[[[0],[1,2]]],51:[[[0,1],[2]]],52:[[[0],[1,2]]]}
+LAYOUTS={33:[[[0,1],[2]]],24:[[[0,1,2],[3,4,5]]],38:[[[0],[1]]],43:[[[0,1],[2]]],45:[[[0],[1,2]]],47:[[[0],[1]]],48:[[[0],[1]],[[2],[3]]],49:[[[0],[1,2]]],51:[[[0,1],[2]]],52:[[[0],[1,2]]]}
 # For uneven days, split columns by entry weight while retaining day headings.
 def balance(w,indices=None):
  units=[]
@@ -76,7 +76,7 @@ def entry(e):
   note=e.get('notes','')
   if 'parallel session' in note.lower():title+=r' {\color{LQPMuted}\scriptsize '+tex(note)+'}'
   return r'\Talk{'+esc(t)+'}{'+tex(e.get('speaker'))+'}{'+title+'}{'+absmap.get(e['id'],'')+'}{'+e['id']+'}\n'
- return r'\Other{'+esc(t)+'}{'+tex(e.get('title'))+'}\n'
+ return r'\Other{'+esc(t)+'}{'+tex((e.get('speaker')+' — ' if e.get('speaker') else '')+(e.get('title') or ''))+'}\n'
 def units_tex(w,units):
  out=[];last=None
  for di,ei,e in units:
@@ -143,7 +143,7 @@ def main():
  counts=collections.Counter(w['city'] for w in A)
  for city,count in counts.most_common():
   out.append(r'\noindent\makebox[42mm][l]{'+esc(city)+r'}\textcolor{LQPTeal}{\rule{'+f'{count/19*105:.2f}'+r'mm}{3.5mm}}\hspace{3mm}\textbf{'+str(count)+r'}\par\vspace{3mm}'+'\n')
- out.append(r'\vspace{5mm}\Title{Talks so far: 619}'+'\n')
+ out.append(r'\vspace{5mm}\Title{Talks so far: 638}'+'\n')
  (R/'frontmatter.tex').write_text(''.join(out))
  for name,full in [('LQP-workshops-compact-history',False),('LQP-workshops-complete-history',True)]:
   s='\\documentclass[10pt,a4paper]{article}\n\\usepackage{lqp-style}\n'

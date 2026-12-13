@@ -1947,7 +1947,7 @@ function indexWorkshopTalks(workshops){
 }
 async function loadWorkshopTalks(){
  try{
-  const response=await fetch('../data/archive-data.json');
+  const response=await fetch('../data/archive-data.json',{cache:'no-cache'});
   if(!response.ok)throw new Error('Workshop archive unavailable');
   const workshops=await response.json();workshopTalks=indexWorkshopTalks(workshops);workshopEditions=indexWorkshopEditions(workshops);workshopTalkState='ready';
  }catch{workshopTalkState='error'}

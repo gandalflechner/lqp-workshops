@@ -10,7 +10,7 @@ s=r'''\documentclass[10pt,a4paper]{article}
 \def\CurrentWorkshop{LQP / Speaker ranking}
 \Kicker{THE FIRST 53 WORKSHOPS}\Title{Speaker ranking}
 \fontsize{10.5}{14}\selectfont
-620 documented speaker credits across 619 talk slots, from 51 recovered programmes. All documented scientific days are counted together. A joint talk gives each speaker one credit; separately scheduled lectures count separately. Ties share a rank. Programmes 27 and 33 remain missing.\par\vspace{4mm}
+639 documented speaker credits across 638 talk slots, from 52 recovered programmes. All documented scientific days are counted together. A joint talk gives each speaker one credit; separately scheduled lectures count separately. Ties share a rank. Programme 27 remains missing.\par\vspace{4mm}
 Uncertain historical initials remain as printed. These are counts of scheduled talks, not independently verified delivery. Workshop numbers link to the source records.\par\vspace{5mm}
 \fontsize{9.5}{12}\selectfont\renewcommand{\arraystretch}{1.35}
 \begin{longtable}{@{}p{12mm}p{62mm}p{12mm}p{90mm}@{}}

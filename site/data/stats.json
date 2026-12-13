@@ -1,21 +1,20 @@
 {
   "workshops": 53,
-  "talk_slots": 619,
-  "speaker_credits": 620,
-  "speakers": 324,
+  "talk_slots": 638,
+  "speaker_credits": 639,
+  "speakers": 328,
   "abstracts": 228,
-  "schedule_entries": 913,
+  "schedule_entries": 940,
   "first_date": "1997-12-05",
   "last_date": "2026-11-07",
   "programme_counts": {
-    "available": 51,
-    "recovered": 50,
+    "available": 52,
+    "recovered": 51,
     "reconstructed": 1,
-    "missing": 2
+    "missing": 1
   },
   "missing_workshops": [
-    27,
-    33
+    27
   ],
   "reconstructed_workshops": [
     26
@@ -400,6 +399,6 @@
     }
   ],
   "credits_note": "All documented programme talks are counted together. A joint talk contributes one credit to each speaker.",
-  "coverage_note": "Speaker frequencies describe the recovered programmes; workshop programmes 27 and 33 remain missing.",
+  "coverage_note": "Speaker frequencies describe the recovered programmes; only workshop programme 27 remains missing.",
   "math_fragments": 70
 }

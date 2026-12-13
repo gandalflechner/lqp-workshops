@@ -1,19 +1,18 @@
 {
-  "speaker_credits": 620,
-  "talk_slots": 619,
-  "speaker_labels": 324,
-  "covered_workshops": 51,
+  "speaker_credits": 639,
+  "talk_slots": 638,
+  "speaker_labels": 328,
+  "covered_workshops": 52,
   "missing_workshops": [
-    27,
-    33
+    27
   ],
   "theme": "plex",
-  "pages": 15,
+  "pages": 8,
   "ranking": [
     {
       "rank": 1,
       "speaker": "Wojciech Dybalski",
-      "credits": 11,
+      "credits": 12,
       "workshops": [
         {
           "number": 15,
@@ -37,6 +36,10 @@
         },
         {
           "number": 30,
+          "credits": 1
+        },
+        {
+          "number": 33,
           "credits": 1
         },
         {
@@ -64,7 +67,7 @@
     {
       "rank": 2,
       "speaker": "Daniela Cadamuro",
-      "credits": 10,
+      "credits": 11,
       "workshops": [
         {
           "number": 29,
@@ -72,6 +75,10 @@
         },
         {
           "number": 31,
+          "credits": 1
+        },
+        {
+          "number": 33,
           "credits": 1
         },
         {
@@ -109,7 +116,7 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": 3,
       "speaker": "Gandalf Lechner",
       "credits": 10,
       "workshops": [
@@ -383,6 +390,37 @@
     },
     {
       "rank": 10,
+      "speaker": "Alexander Stottmeister",
+      "credits": 6,
+      "workshops": [
+        {
+          "number": 30,
+          "credits": 1
+        },
+        {
+          "number": 33,
+          "credits": 1
+        },
+        {
+          "number": 41,
+          "credits": 1
+        },
+        {
+          "number": 42,
+          "credits": 1
+        },
+        {
+          "number": 43,
+          "credits": 1
+        },
+        {
+          "number": 44,
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "rank": 10,
       "speaker": "Claudio Dappiaggi",
       "credits": 6,
       "workshops": [
@@ -404,6 +442,37 @@
         },
         {
           "number": 32,
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "rank": 10,
+      "speaker": "Giuseppe Ruzzi",
+      "credits": 6,
+      "workshops": [
+        {
+          "number": 14,
+          "credits": 1
+        },
+        {
+          "number": 17,
+          "credits": 1
+        },
+        {
+          "number": 18,
+          "credits": 1
+        },
+        {
+          "number": 21,
+          "credits": 1
+        },
+        {
+          "number": 33,
+          "credits": 1
+        },
+        {
+          "number": 38,
           "credits": 1
         }
       ]
@@ -471,20 +540,20 @@
       ]
     },
     {
-      "rank": 13,
-      "speaker": "Alexander Stottmeister",
+      "rank": 15,
+      "speaker": "Detlev Buchholz",
       "credits": 5,
       "workshops": [
         {
-          "number": 30,
+          "number": 3,
           "credits": 1
         },
         {
-          "number": 41,
+          "number": 33,
           "credits": 1
         },
         {
-          "number": 42,
+          "number": 39,
           "credits": 1
         },
         {
@@ -492,13 +561,13 @@
           "credits": 1
         },
         {
-          "number": 44,
+          "number": 51,
           "credits": 1
         }
       ]
     },
     {
-      "rank": 13,
+      "rank": 15,
       "speaker": "Fabio Ciolli",
       "credits": 5,
       "workshops": [
@@ -525,34 +594,7 @@
       ]
     },
     {
-      "rank": 13,
-      "speaker": "Giuseppe Ruzzi",
-      "credits": 5,
-      "workshops": [
-        {
-          "number": 14,
-          "credits": 1
-        },
-        {
-          "number": 17,
-          "credits": 1
-        },
-        {
-          "number": 18,
-          "credits": 1
-        },
-        {
-          "number": 21,
-          "credits": 1
-        },
-        {
-          "number": 38,
-          "credits": 1
-        }
-      ]
-    },
-    {
-      "rank": 13,
+      "rank": 15,
       "speaker": "Hanno Gottschalk",
       "credits": 5,
       "workshops": [
@@ -579,7 +621,7 @@
       ]
     },
     {
-      "rank": 13,
+      "rank": 15,
       "speaker": "Jan Dereziński",
       "credits": 5,
       "workshops": [
@@ -606,7 +648,7 @@
       ]
     },
     {
-      "rank": 13,
+      "rank": 15,
       "speaker": "Michał Wrochna",
       "credits": 5,
       "workshops": [
@@ -633,7 +675,7 @@
       ]
     },
     {
-      "rank": 13,
+      "rank": 15,
       "speaker": "Walter van Suijlekom",
       "credits": 5,
       "workshops": [
@@ -660,7 +702,7 @@
       ]
     },
     {
-      "rank": 13,
+      "rank": 15,
       "speaker": "Yoh Tanimoto",
       "credits": 5,
       "workshops": [
@@ -687,7 +729,30 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
+      "speaker": "Albert Much",
+      "credits": 4,
+      "workshops": [
+        {
+          "number": 31,
+          "credits": 1
+        },
+        {
+          "number": 33,
+          "credits": 1
+        },
+        {
+          "number": 47,
+          "credits": 1
+        },
+        {
+          "number": 49,
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "rank": 22,
       "speaker": "András László",
       "credits": 4,
       "workshops": [
@@ -710,7 +775,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "speaker": "Bert Schroer",
       "credits": 4,
       "workshops": [
@@ -733,7 +798,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "speaker": "Christiaan van de Ven",
       "credits": 4,
       "workshops": [
@@ -756,7 +821,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "speaker": "Christian Fleischhack",
       "credits": 4,
       "workshops": [
@@ -779,7 +844,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "speaker": "Christiane Klein",
       "credits": 4,
       "workshops": [
@@ -802,7 +867,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "speaker": "Daniel Siemssen",
       "credits": 4,
       "workshops": [
@@ -825,30 +890,7 @@
       ]
     },
     {
-      "rank": 21,
-      "speaker": "Detlev Buchholz",
-      "credits": 4,
-      "workshops": [
-        {
-          "number": 3,
-          "credits": 1
-        },
-        {
-          "number": 39,
-          "credits": 1
-        },
-        {
-          "number": 43,
-          "credits": 1
-        },
-        {
-          "number": 51,
-          "credits": 1
-        }
-      ]
-    },
-    {
-      "rank": 21,
+      "rank": 22,
       "speaker": "Dorothea Bahns",
       "credits": 4,
       "workshops": [
@@ -871,7 +913,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "speaker": "Francesco Fidaleo",
       "credits": 4,
       "workshops": [
@@ -894,7 +936,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "speaker": "Jan Mandrysch",
       "credits": 4,
       "workshops": [
@@ -917,7 +959,30 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
+      "speaker": "Jan Schlemmer",
+      "credits": 4,
+      "workshops": [
+        {
+          "number": 17,
+          "credits": 1
+        },
+        {
+          "number": 25,
+          "credits": 1
+        },
+        {
+          "number": 31,
+          "credits": 1
+        },
+        {
+          "number": 33,
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "rank": 22,
       "speaker": "Jens Mund",
       "credits": 4,
       "workshops": [
@@ -940,7 +1005,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "speaker": "Jesper Grimstrup",
       "credits": 4,
       "workshops": [
@@ -963,7 +1028,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "speaker": "Ko Sanders",
       "credits": 4,
       "workshops": [
@@ -986,7 +1051,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "speaker": "Markus B. Fröb",
       "credits": 4,
       "workshops": [
@@ -1009,7 +1074,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "speaker": "Maximilian Duell",
       "credits": 4,
       "workshops": [
@@ -1032,7 +1097,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "speaker": "Nicolaas P. Landsman",
       "credits": 4,
       "workshops": [
@@ -1055,7 +1120,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "speaker": "Nicolò Drago",
       "credits": 4,
       "workshops": [
@@ -1078,7 +1143,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "speaker": "Onirban Islam",
       "credits": 4,
       "workshops": [
@@ -1101,7 +1166,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "speaker": "Stephen J. Summers",
       "credits": 4,
       "workshops": [
@@ -1120,7 +1185,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "speaker": "Thomas-Paul Hack",
       "credits": 4,
       "workshops": [
@@ -1143,7 +1208,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "speaker": "Tiziano Gaudio",
       "credits": 4,
       "workshops": [
@@ -1166,7 +1231,7 @@
       ]
     },
     {
-      "rank": 21,
+      "rank": 22,
       "speaker": "Vincenzo Morinelli",
       "credits": 4,
       "workshops": [
@@ -1189,26 +1254,26 @@
       ]
     },
     {
-      "rank": 43,
-      "speaker": "Albert Much",
+      "rank": 45,
+      "speaker": "Alexander Schenkel",
       "credits": 3,
       "workshops": [
         {
-          "number": 31,
+          "number": 26,
           "credits": 1
         },
         {
-          "number": 47,
+          "number": 30,
           "credits": 1
         },
         {
-          "number": 49,
+          "number": 33,
           "credits": 1
         }
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Alexander Strohmaier",
       "credits": 3,
       "workshops": [
@@ -1227,7 +1292,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Benjamin Bahr",
       "credits": 3,
       "workshops": [
@@ -1246,7 +1311,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Benjamin Eltzner",
       "credits": 3,
       "workshops": [
@@ -1265,7 +1330,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Christian Gaß",
       "credits": 3,
       "workshops": [
@@ -1284,7 +1349,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Christian Wieczerkowski",
       "credits": 3,
       "workshops": [
@@ -1303,7 +1368,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Christoph Dehne",
       "credits": 3,
       "workshops": [
@@ -1322,7 +1387,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Christopher J. Fewster",
       "credits": 3,
       "workshops": [
@@ -1341,7 +1406,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Daniel Paulino",
       "credits": 3,
       "workshops": [
@@ -1360,7 +1425,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Fernando Lledó",
       "credits": 3,
       "workshops": [
@@ -1379,7 +1444,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Hanno Sahlmann",
       "credits": 3,
       "workshops": [
@@ -1398,26 +1463,7 @@
       ]
     },
     {
-      "rank": 43,
-      "speaker": "Jan Schlemmer",
-      "credits": 3,
-      "workshops": [
-        {
-          "number": 17,
-          "credits": 1
-        },
-        {
-          "number": 25,
-          "credits": 1
-        },
-        {
-          "number": 31,
-          "credits": 1
-        }
-      ]
-    },
-    {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Jörg Teschner",
       "credits": 3,
       "workshops": [
@@ -1436,7 +1482,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Klaus Sibold",
       "credits": 3,
       "workshops": [
@@ -1455,7 +1501,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Lorenzo Pettinari",
       "credits": 3,
       "workshops": [
@@ -1474,7 +1520,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Luca Tomassini",
       "credits": 3,
       "workshops": [
@@ -1493,7 +1539,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Marcel Bischoff",
       "credits": 3,
       "workshops": [
@@ -1512,7 +1558,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Marco Benini",
       "credits": 3,
       "workshops": [
@@ -1531,7 +1577,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Matthias Schmidt",
       "credits": 3,
       "workshops": [
@@ -1550,7 +1596,26 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
+      "speaker": "Nicolas Franco",
+      "credits": 3,
+      "workshops": [
+        {
+          "number": 29,
+          "credits": 1
+        },
+        {
+          "number": 33,
+          "credits": 1
+        },
+        {
+          "number": 37,
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "rank": 45,
       "speaker": "Nikolay Nikolov",
       "credits": 3,
       "workshops": [
@@ -1569,7 +1634,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Paolo Camassa",
       "credits": 3,
       "workshops": [
@@ -1588,7 +1653,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Pieter Naaijkens",
       "credits": 3,
       "workshops": [
@@ -1607,7 +1672,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Simone Del Vecchio",
       "credits": 3,
       "workshops": [
@@ -1626,7 +1691,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Stefan Hollands",
       "credits": 3,
       "workshops": [
@@ -1645,7 +1710,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Thomas Thiemann",
       "credits": 3,
       "workshops": [
@@ -1664,7 +1729,7 @@
       ]
     },
     {
-      "rank": 43,
+      "rank": 45,
       "speaker": "Volker Schomerus",
       "credits": 3,
       "workshops": [
@@ -1683,7 +1748,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Adriano Chialastri",
       "credits": 2,
       "workshops": [
@@ -1698,7 +1763,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Alessandro Pizzo",
       "credits": 2,
       "workshops": [
@@ -1713,7 +1778,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Alexander Hock",
       "credits": 2,
       "workshops": [
@@ -1728,37 +1793,7 @@
       ]
     },
     {
-      "rank": 69,
-      "speaker": "Alexander Schenkel",
-      "credits": 2,
-      "workshops": [
-        {
-          "number": 26,
-          "credits": 1
-        },
-        {
-          "number": 30,
-          "credits": 1
-        }
-      ]
-    },
-    {
-      "rank": 69,
-      "speaker": "André Henriques",
-      "credits": 2,
-      "workshops": [
-        {
-          "number": 21,
-          "credits": 1
-        },
-        {
-          "number": 26,
-          "credits": 1
-        }
-      ]
-    },
-    {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Andreas Fring",
       "credits": 2,
       "workshops": [
@@ -1773,7 +1808,22 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
+      "speaker": "André Henriques",
+      "credits": 2,
+      "workshops": [
+        {
+          "number": 21,
+          "credits": 1
+        },
+        {
+          "number": 26,
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "rank": 71,
       "speaker": "Antoine Géré",
       "credits": 2,
       "workshops": [
@@ -1788,7 +1838,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Beatrice Costeri",
       "credits": 2,
       "workshops": [
@@ -1803,7 +1853,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Benjamin Lang",
       "credits": 2,
       "workshops": [
@@ -1818,7 +1868,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Bernd Kuckert",
       "credits": 2,
       "workshops": [
@@ -1833,7 +1883,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Carlos Ignacio Pérez Sánchez",
       "credits": 2,
       "workshops": [
@@ -1848,7 +1898,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Carmine De Rosa",
       "credits": 2,
       "workshops": [
@@ -1863,7 +1913,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Ch. Rupp",
       "credits": 2,
       "workshops": [
@@ -1878,7 +1928,22 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
+      "speaker": "Christian Gérard",
+      "credits": 2,
+      "workshops": [
+        {
+          "number": 13,
+          "credits": 1
+        },
+        {
+          "number": 33,
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "rank": 71,
       "speaker": "Christian Köhler",
       "credits": 2,
       "workshops": [
@@ -1893,7 +1958,22 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
+      "speaker": "Christian Pfeifer",
+      "credits": 2,
+      "workshops": [
+        {
+          "number": 33,
+          "credits": 1
+        },
+        {
+          "number": 37,
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "rank": 71,
       "speaker": "Christoph Minz",
       "credits": 2,
       "workshops": [
@@ -1908,7 +1988,22 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
+      "speaker": "Christoph Schweigert",
+      "credits": 2,
+      "workshops": [
+        {
+          "number": 18,
+          "credits": 1
+        },
+        {
+          "number": 33,
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "rank": 71,
       "speaker": "Christoph Stephan",
       "credits": 2,
       "workshops": [
@@ -1923,7 +2018,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Daan W. Janssen",
       "credits": 2,
       "workshops": [
@@ -1938,7 +2033,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Diego Pardo Santos",
       "credits": 2,
       "workshops": [
@@ -1953,7 +2048,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Dirk Prange",
       "credits": 2,
       "workshops": [
@@ -1968,7 +2063,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Edoardo D'Angelo",
       "credits": 2,
       "workshops": [
@@ -1983,7 +2078,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Falk Lindner",
       "credits": 2,
       "workshops": [
@@ -1998,7 +2093,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Florian Hanisch",
       "credits": 2,
       "workshops": [
@@ -2013,7 +2108,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Florian Robl",
       "credits": 2,
       "workshops": [
@@ -2028,7 +2123,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Francesco Bussola",
       "credits": 2,
       "workshops": [
@@ -2043,7 +2138,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Gennaro Tedesco",
       "credits": 2,
       "workshops": [
@@ -2058,7 +2153,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Gudrun Pinter",
       "credits": 2,
       "workshops": [
@@ -2073,7 +2168,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Heiner Olbermann",
       "credits": 2,
       "workshops": [
@@ -2088,7 +2183,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Hellmut Baumgärtel",
       "credits": 2,
       "workshops": [
@@ -2103,7 +2198,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Hendrik Grundling",
       "credits": 2,
       "workshops": [
@@ -2114,7 +2209,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Holger Knuth",
       "credits": 2,
       "workshops": [
@@ -2129,7 +2224,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Hugo Ferreira",
       "credits": 2,
       "workshops": [
@@ -2144,7 +2239,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Igor Kanatchikov",
       "credits": 2,
       "workshops": [
@@ -2159,7 +2254,22 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
+      "speaker": "Igor Khavkine",
+      "credits": 2,
+      "workshops": [
+        {
+          "number": 33,
+          "credits": 1
+        },
+        {
+          "number": 36,
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "rank": 71,
       "speaker": "Jacques Bros",
       "credits": 2,
       "workshops": [
@@ -2174,7 +2284,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Janik Kruse",
       "credits": 2,
       "workshops": [
@@ -2189,7 +2299,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Joachim Freund",
       "credits": 2,
       "workshops": [
@@ -2204,7 +2314,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Jobst Ziebell",
       "credits": 2,
       "workshops": [
@@ -2219,7 +2329,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Johannes Brunnemann",
       "credits": 2,
       "workshops": [
@@ -2234,7 +2344,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Johannes Göttker-Schnetmann",
       "credits": 2,
       "workshops": [
@@ -2249,7 +2359,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Karim Shedid Attifa",
       "credits": 2,
       "workshops": [
@@ -2264,7 +2374,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Leonardo Sangaletti",
       "credits": 2,
       "workshops": [
@@ -2279,7 +2389,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Luca Giorgetti",
       "credits": 2,
       "workshops": [
@@ -2294,7 +2404,22 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
+      "speaker": "Manuel Hohmann",
+      "credits": 2,
+      "workshops": [
+        {
+          "number": 31,
+          "credits": 1
+        },
+        {
+          "number": 33,
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "rank": 71,
       "speaker": "Mario Paschke",
       "credits": 2,
       "workshops": [
@@ -2309,7 +2434,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Martin Porrmann",
       "credits": 2,
       "workshops": [
@@ -2324,7 +2449,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Mathias Hänsel",
       "credits": 2,
       "workshops": [
@@ -2339,7 +2464,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Michael Müger",
       "credits": 2,
       "workshops": [
@@ -2354,22 +2479,22 @@
       ]
     },
     {
-      "rank": 69,
-      "speaker": "Nicolas Franco",
+      "rank": 71,
+      "speaker": "Michał Eckstein",
       "credits": 2,
       "workshops": [
         {
-          "number": 29,
+          "number": 31,
           "credits": 1
         },
         {
-          "number": 37,
+          "number": 33,
           "credits": 1
         }
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Olaf Richter",
       "credits": 2,
       "workshops": [
@@ -2384,7 +2509,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Paolo Meda",
       "credits": 2,
       "workshops": [
@@ -2399,7 +2524,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Pedro Lauridsen Ribeiro",
       "credits": 2,
       "workshops": [
@@ -2414,7 +2539,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Pierre Martinetti",
       "credits": 2,
       "workshops": [
@@ -2429,7 +2554,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Piotr Marecki",
       "credits": 2,
       "workshops": [
@@ -2444,7 +2569,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Raimar Wulkenhaar",
       "credits": 2,
       "workshops": [
@@ -2459,7 +2584,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Rainer Matthes",
       "credits": 2,
       "workshops": [
@@ -2474,7 +2599,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Roberta Iseppi",
       "credits": 2,
       "workshops": [
@@ -2489,7 +2614,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Romeo Brunetti",
       "credits": 2,
       "workshops": [
@@ -2504,7 +2629,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Sergio Albeverio",
       "credits": 2,
       "workshops": [
@@ -2519,22 +2644,7 @@
       ]
     },
     {
-      "rank": 69,
-      "speaker": "Sören Köster",
-      "credits": 2,
-      "workshops": [
-        {
-          "number": 10,
-          "credits": 1
-        },
-        {
-          "number": 11,
-          "credits": 1
-        }
-      ]
-    },
-    {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Stefano Galanda",
       "credits": 2,
       "workshops": [
@@ -2549,7 +2659,22 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
+      "speaker": "Sören Köster",
+      "credits": 2,
+      "workshops": [
+        {
+          "number": 10,
+          "credits": 1
+        },
+        {
+          "number": 11,
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "rank": 71,
       "speaker": "Teun van Nuland",
       "credits": 2,
       "workshops": [
@@ -2564,7 +2689,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Tobias Schlegelmilch",
       "credits": 2,
       "workshops": [
@@ -2579,7 +2704,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Volker Bach",
       "credits": 2,
       "workshops": [
@@ -2594,7 +2719,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Walter Kunhardt",
       "credits": 2,
       "workshops": [
@@ -2609,7 +2734,7 @@
       ]
     },
     {
-      "rank": 69,
+      "rank": 71,
       "speaker": "Wolfgang Junker",
       "credits": 2,
       "workshops": [
@@ -2624,7 +2749,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "A. Grüning",
       "credits": 1,
       "workshops": [
@@ -2635,7 +2760,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Albert Georg Passegger",
       "credits": 1,
       "workshops": [
@@ -2646,7 +2771,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Aleksei Bykov",
       "credits": 1,
       "workshops": [
@@ -2657,7 +2782,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Alessandro Pietro Contini",
       "credits": 1,
       "workshops": [
@@ -2668,7 +2793,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Alessio Marta",
       "credits": 1,
       "workshops": [
@@ -2679,7 +2804,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Alexander Efremov",
       "credits": 1,
       "workshops": [
@@ -2690,7 +2815,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Andrea Cappelli",
       "credits": 1,
       "workshops": [
@@ -2701,7 +2826,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Andrea Pistolesi",
       "credits": 1,
       "workshops": [
@@ -2712,7 +2837,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Andrea Pizzamiglio",
       "credits": 1,
       "workshops": [
@@ -2723,7 +2848,18 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
+      "speaker": "Andreas Andersson",
+      "credits": 1,
+      "workshops": [
+        {
+          "number": 33,
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "rank": 138,
       "speaker": "Andreas Degner",
       "credits": 1,
       "workshops": [
@@ -2734,7 +2870,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Andreas Recknagel",
       "credits": 1,
       "workshops": [
@@ -2745,7 +2881,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Andreas Thom",
       "credits": 1,
       "workshops": [
@@ -2756,7 +2892,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Andrei Bytsko",
       "credits": 1,
       "workshops": [
@@ -2767,7 +2903,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Ansgar Schneider",
       "credits": 1,
       "workshops": [
@@ -2778,7 +2914,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Arafat Medini",
       "credits": 1,
       "workshops": [
@@ -2789,7 +2925,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Arkadiusz Bochniak",
       "credits": 1,
       "workshops": [
@@ -2800,7 +2936,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Arne Hofmann",
       "credits": 1,
       "workshops": [
@@ -2811,7 +2947,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Artur Zając",
       "credits": 1,
       "workshops": [
@@ -2822,7 +2958,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Ashkan Sadat Kyaee",
       "credits": 1,
       "workshops": [
@@ -2833,7 +2969,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Atle Hahn",
       "credits": 1,
       "workshops": [
@@ -2844,7 +2980,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Atsushi Higuchi",
       "credits": 1,
       "workshops": [
@@ -2855,7 +2991,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Axel de Goursac",
       "credits": 1,
       "workshops": [
@@ -2866,7 +3002,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Bartosz Biadasiewicz",
       "credits": 1,
       "workshops": [
@@ -2877,7 +3013,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Beatriz Elizaga de Navascués",
       "credits": 1,
       "workshops": [
@@ -2888,7 +3024,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Benedikt Wegener",
       "credits": 1,
       "workshops": [
@@ -2899,7 +3035,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Berend Visser",
       "credits": 1,
       "workshops": [
@@ -2910,7 +3046,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Bernard Kay",
       "credits": 1,
       "workshops": [
@@ -2921,7 +3057,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Bin Gui",
       "credits": 1,
       "workshops": [
@@ -2932,7 +3068,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Bodo Geyer",
       "credits": 1,
       "workshops": [
@@ -2943,7 +3079,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Bruno Chilian",
       "credits": 1,
       "workshops": [
@@ -2954,7 +3090,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "C. Ford",
       "credits": 1,
       "workshops": [
@@ -2965,7 +3101,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "C. Hennig",
       "credits": 1,
       "workshops": [
@@ -2976,7 +3112,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Carolina Dias Alexiou",
       "credits": 1,
       "workshops": [
@@ -2987,18 +3123,18 @@
       ]
     },
     {
-      "rank": 132,
-      "speaker": "Christian Gérard",
+      "rank": 138,
+      "speaker": "Christian Jäkel",
       "credits": 1,
       "workshops": [
         {
-          "number": 13,
+          "number": 33,
           "credits": 1
         }
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Christian Korff",
       "credits": 1,
       "workshops": [
@@ -3009,18 +3145,7 @@
       ]
     },
     {
-      "rank": 132,
-      "speaker": "Christian Pfeifer",
-      "credits": 1,
-      "workshops": [
-        {
-          "number": 37,
-          "credits": 1
-        }
-      ]
-    },
-    {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Christoph Richter",
       "credits": 1,
       "workshops": [
@@ -3031,18 +3156,7 @@
       ]
     },
     {
-      "rank": 132,
-      "speaker": "Christoph Schweigert",
-      "credits": 1,
-      "workshops": [
-        {
-          "number": 18,
-          "credits": 1
-        }
-      ]
-    },
-    {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Claudia Pinzari",
       "credits": 1,
       "workshops": [
@@ -3053,7 +3167,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "D. Hausser",
       "credits": 1,
       "workshops": [
@@ -3064,7 +3178,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "D. Lledo",
       "credits": 1,
       "workshops": [
@@ -3075,7 +3189,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Daniele Pranzetti",
       "credits": 1,
       "workshops": [
@@ -3086,7 +3200,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "David Hasler",
       "credits": 1,
       "workshops": [
@@ -3097,7 +3211,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "David Mitrouskas",
       "credits": 1,
       "workshops": [
@@ -3108,7 +3222,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Denis Perice",
       "credits": 1,
       "workshops": [
@@ -3119,7 +3233,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Dirk Deckert",
       "credits": 1,
       "workshops": [
@@ -3130,7 +3244,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Dirk Kreimer",
       "credits": 1,
       "workshops": [
@@ -3141,7 +3255,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Dirk Schlingemann",
       "credits": 1,
       "workshops": [
@@ -3152,7 +3266,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Duc Viet Hoang",
       "credits": 1,
       "workshops": [
@@ -3163,7 +3277,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Eleni Kontou",
       "credits": 1,
       "workshops": [
@@ -3174,7 +3288,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Eli Hawkins",
       "credits": 1,
       "workshops": [
@@ -3185,7 +3299,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Elmar Wagner",
       "credits": 1,
       "workshops": [
@@ -3196,7 +3310,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Erhard Seiler",
       "credits": 1,
       "workshops": [
@@ -3207,7 +3321,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Eric Morfa-Morales",
       "credits": 1,
       "workshops": [
@@ -3218,7 +3332,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "F. Zielen",
       "credits": 1,
       "workshops": [
@@ -3229,7 +3343,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Fabian Nolte",
       "credits": 1,
       "workshops": [
@@ -3240,7 +3354,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Fabrizio Zanello",
       "credits": 1,
       "workshops": [
@@ -3251,7 +3365,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Federico Faldino",
       "credits": 1,
       "workshops": [
@@ -3262,7 +3376,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Felix Finster",
       "credits": 1,
       "workshops": [
@@ -3273,7 +3387,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Felix Kurpicz",
       "credits": 1,
       "workshops": [
@@ -3284,7 +3398,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Ferdinand Brennecke",
       "credits": 1,
       "workshops": [
@@ -3295,7 +3409,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Filippo Nava",
       "credits": 1,
       "workshops": [
@@ -3306,7 +3420,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Fridolin Melong",
       "credits": 1,
       "workshops": [
@@ -3317,7 +3431,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Friedemann Brandt",
       "credits": 1,
       "workshops": [
@@ -3328,7 +3442,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Gabriel Schmid",
       "credits": 1,
       "workshops": [
@@ -3339,7 +3453,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Gabriele Nosari",
       "credits": 1,
       "workshops": [
@@ -3350,7 +3464,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Gabriele Tornetta",
       "credits": 1,
       "workshops": [
@@ -3361,7 +3475,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Gerardo Morsella",
       "credits": 1,
       "workshops": [
@@ -3372,7 +3486,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Gerd Rudolph",
       "credits": 1,
       "workshops": [
@@ -3383,7 +3497,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Gherardo Piacitelli",
       "credits": 1,
       "workshops": [
@@ -3394,7 +3508,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Gianpiero Mangano",
       "credits": 1,
       "workshops": [
@@ -3405,7 +3519,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Gilles Jordan Pedieu Tcheuha",
       "credits": 1,
       "workshops": [
@@ -3416,7 +3530,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Giovanni Collini",
       "credits": 1,
       "workshops": [
@@ -3427,7 +3541,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Gregor Leiler",
       "credits": 1,
       "workshops": [
@@ -3438,7 +3552,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "H. Tuneke",
       "credits": 1,
       "workshops": [
@@ -3449,7 +3563,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Hans-Jürgen Borchers",
       "credits": 1,
       "workshops": [
@@ -3460,7 +3574,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Hans-Werner Wiesbrock",
       "credits": 1,
       "workshops": [
@@ -3471,7 +3585,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Heinz Siedentop",
       "credits": 1,
       "workshops": [
@@ -3482,7 +3596,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Helmut Hölzler",
       "credits": 1,
       "workshops": [
@@ -3493,7 +3607,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Horst Thaler",
       "credits": 1,
       "workshops": [
@@ -3504,7 +3618,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Huzihiro Araki",
       "credits": 1,
       "workshops": [
@@ -3515,7 +3629,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Ian Koot",
       "credits": 1,
       "workshops": [
@@ -3526,18 +3640,7 @@
       ]
     },
     {
-      "rank": 132,
-      "speaker": "Igor Khavkine",
-      "credits": 1,
-      "workshops": [
-        {
-          "number": 36,
-          "credits": 1
-        }
-      ]
-    },
-    {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Ivan Romualdo de Oliveira",
       "credits": 1,
       "workshops": [
@@ -3548,7 +3651,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Ivan Todorov",
       "credits": 1,
       "workshops": [
@@ -3559,7 +3662,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "J. Schimmel",
       "credits": 1,
       "workshops": [
@@ -3570,7 +3673,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Jacob Steiner",
       "credits": 1,
       "workshops": [
@@ -3581,7 +3684,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "James Franson",
       "credits": 1,
       "workshops": [
@@ -3592,7 +3695,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "James MacManus",
       "credits": 1,
       "workshops": [
@@ -3603,7 +3706,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Jani Kastikainen",
       "credits": 1,
       "workshops": [
@@ -3614,7 +3717,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Jesús Fernando Barbero González",
       "credits": 1,
       "workshops": [
@@ -3625,7 +3728,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Jins de Jong",
       "credits": 1,
       "workshops": [
@@ -3636,7 +3739,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Joao Braga de Goes e Vasconcellos",
       "credits": 1,
       "workshops": [
@@ -3647,7 +3750,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Johanna Erdmenger",
       "credits": 1,
       "workshops": [
@@ -3658,7 +3761,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Johannes Aastrup",
       "credits": 1,
       "workshops": [
@@ -3669,7 +3772,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Johannes Große",
       "credits": 1,
       "workshops": [
@@ -3680,7 +3783,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "John Roberts",
       "credits": 1,
       "workshops": [
@@ -3691,7 +3794,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Jonathan Dimock",
       "credits": 1,
       "workshops": [
@@ -3702,7 +3805,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Juan Felipe Lopez Restrepo",
       "credits": 1,
       "workshops": [
@@ -3713,7 +3816,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Juliane Stanja",
       "credits": 1,
       "workshops": [
@@ -3724,7 +3827,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "K. Kratzert",
       "credits": 1,
       "workshops": [
@@ -3735,7 +3838,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Kai Johannes Keller",
       "credits": 1,
       "workshops": [
@@ -3746,7 +3849,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Kamil Ziemian",
       "credits": 1,
       "workshops": [
@@ -3757,7 +3860,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Karl-Hermann Neeb",
       "credits": 1,
       "workshops": [
@@ -3768,7 +3871,18 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
+      "speaker": "Koen van den Dungen",
+      "credits": 1,
+      "workshops": [
+        {
+          "number": 33,
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "rank": 138,
       "speaker": "Konstantin Eder",
       "credits": 1,
       "workshops": [
@@ -3779,7 +3893,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Krzysztof Myśliwy",
       "credits": 1,
       "workshops": [
@@ -3790,7 +3904,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Leander Fiedler",
       "credits": 1,
       "workshops": [
@@ -3801,7 +3915,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Lena Janshen",
       "credits": 1,
       "workshops": [
@@ -3812,7 +3926,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Lennart Ronge",
       "credits": 1,
       "workshops": [
@@ -3823,7 +3937,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Lorenzo Trezzini",
       "credits": 1,
       "workshops": [
@@ -3834,7 +3948,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Luigi Borasi",
       "credits": 1,
       "workshops": [
@@ -3845,7 +3959,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "M. Grott",
       "credits": 1,
       "workshops": [
@@ -3856,7 +3970,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "M. Trucks",
       "credits": 1,
       "workshops": [
@@ -3867,7 +3981,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Magdalena Lottner",
       "credits": 1,
       "workshops": [
@@ -3878,7 +3992,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Maik Reddiger",
       "credits": 1,
       "workshops": [
@@ -3889,18 +4003,7 @@
       ]
     },
     {
-      "rank": 132,
-      "speaker": "Manuel Hohmann",
-      "credits": 1,
-      "workshops": [
-        {
-          "number": 31,
-          "credits": 1
-        }
-      ]
-    },
-    {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Marcel Griesemer",
       "credits": 1,
       "workshops": [
@@ -3911,7 +4014,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Marco Perin",
       "credits": 1,
       "workshops": [
@@ -3922,7 +4025,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Maria Stella Adamo",
       "credits": 1,
       "workshops": [
@@ -3933,7 +4036,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Markus Borris",
       "credits": 1,
       "workshops": [
@@ -3944,7 +4047,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Martin Peev",
       "credits": 1,
       "workshops": [
@@ -3955,7 +4058,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Martin Reuter",
       "credits": 1,
       "workshops": [
@@ -3966,7 +4069,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Mathias Makedonski",
       "credits": 1,
       "workshops": [
@@ -3977,7 +4080,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Matteo Bruno",
       "credits": 1,
       "workshops": [
@@ -3988,7 +4091,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Matteo Capoferri",
       "credits": 1,
       "workshops": [
@@ -3999,7 +4102,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Matthias Huber",
       "credits": 1,
       "workshops": [
@@ -4010,7 +4113,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Max Niedermaier",
       "credits": 1,
       "workshops": [
@@ -4021,7 +4124,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Maximilian H. Ruep",
       "credits": 1,
       "workshops": [
@@ -4032,7 +4135,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Maximilian Hanusch",
       "credits": 1,
       "workshops": [
@@ -4043,7 +4146,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Maximilian Kähler",
       "credits": 1,
       "workshops": [
@@ -4054,7 +4157,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Mayuko Yamashita",
       "credits": 1,
       "workshops": [
@@ -4065,7 +4168,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Michael Flohr",
       "credits": 1,
       "workshops": [
@@ -4076,7 +4179,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Michael Gransee",
       "credits": 1,
       "workshops": [
@@ -4087,7 +4190,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Michael Karowski",
       "credits": 1,
       "workshops": [
@@ -4098,7 +4201,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Michael Keyl",
       "credits": 1,
       "workshops": [
@@ -4109,18 +4212,7 @@
       ]
     },
     {
-      "rank": 132,
-      "speaker": "Michał Eckstein",
-      "credits": 1,
-      "workshops": [
-        {
-          "number": 31,
-          "credits": 1
-        }
-      ]
-    },
-    {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Mojtaba Taslimitehrani",
       "credits": 1,
       "workshops": [
@@ -4131,7 +4223,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Nadine Große",
       "credits": 1,
       "workshops": [
@@ -4142,7 +4234,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Nguyen Viet Dang",
       "credits": 1,
       "workshops": [
@@ -4153,7 +4245,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Nicolai Rothe",
       "credits": 1,
       "workshops": [
@@ -4164,7 +4256,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Nikolai Leopold",
       "credits": 1,
       "workshops": [
@@ -4175,7 +4267,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Nils Carqueville",
       "credits": 1,
       "workshops": [
@@ -4186,7 +4278,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Olaf Müller",
       "credits": 1,
       "workshops": [
@@ -4197,7 +4289,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Olalla Castro-Alvaredo",
       "credits": 1,
       "workshops": [
@@ -4208,7 +4300,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Ole Kniemeyer",
       "credits": 1,
       "workshops": [
@@ -4219,7 +4311,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Ole Vollertsen",
       "credits": 1,
       "workshops": [
@@ -4230,7 +4322,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Oliver Matte",
       "credits": 1,
       "workshops": [
@@ -4241,7 +4333,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Paolo Rinaldi",
       "credits": 1,
       "workshops": [
@@ -4252,7 +4344,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Paweł Duch",
       "credits": 1,
       "workshops": [
@@ -4263,7 +4355,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Peter Paulovics",
       "credits": 1,
       "workshops": [
@@ -4274,7 +4366,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Philipp Dorau",
       "credits": 1,
       "workshops": [
@@ -4285,7 +4377,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Piotr Sołtan",
       "credits": 1,
       "workshops": [
@@ -4296,7 +4388,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "R. Sen",
       "credits": 1,
       "workshops": [
@@ -4307,7 +4399,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Rainer Mühlhoff",
       "credits": 1,
       "workshops": [
@@ -4318,7 +4410,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Reidun Twarock",
       "credits": 1,
       "workshops": [
@@ -4329,7 +4421,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Reinhard F. Werner",
       "credits": 1,
       "workshops": [
@@ -4340,7 +4432,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Reinhard Lorenzen",
       "credits": 1,
       "workshops": [
@@ -4351,7 +4443,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Renata Ferrero",
       "credits": 1,
       "workshops": [
@@ -4362,7 +4454,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Reza Safari",
       "credits": 1,
       "workshops": [
@@ -4373,7 +4465,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Ricardo Correa da Silva",
       "credits": 1,
       "workshops": [
@@ -4384,7 +4476,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Robert Helling",
       "credits": 1,
       "workshops": [
@@ -4395,7 +4487,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Robert Oeckl",
       "credits": 1,
       "workshops": [
@@ -4406,7 +4498,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Roberto Longo",
       "credits": 1,
       "workshops": [
@@ -4417,7 +4509,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Robin Simmons",
       "credits": 1,
       "workshops": [
@@ -4428,7 +4520,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Rodrigo Vargas Le-Bert",
       "credits": 1,
       "workshops": [
@@ -4439,7 +4531,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Ruben Zeitoun",
       "credits": 1,
       "workshops": [
@@ -4450,7 +4542,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Rubens Longhi",
       "credits": 1,
       "workshops": [
@@ -4461,7 +4553,18 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
+      "speaker": "Ryszard Nest",
+      "credits": 1,
+      "workshops": [
+        {
+          "number": 33,
+          "credits": 1
+        }
+      ]
+    },
+    {
+      "rank": 138,
       "speaker": "Samuel Rutili",
       "credits": 1,
       "workshops": [
@@ -4472,7 +4575,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Sascha Lill",
       "credits": 1,
       "workshops": [
@@ -4483,7 +4586,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Sebastian de Haro",
       "credits": 1,
       "workshops": [
@@ -4494,7 +4597,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Sebastiano Carpi",
       "credits": 1,
       "workshops": [
@@ -4505,7 +4608,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Sergey Morozov",
       "credits": 1,
       "workshops": [
@@ -4516,7 +4619,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Sergio Doplicher",
       "credits": 1,
       "workshops": [
@@ -4527,7 +4630,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Simen Bruinsma",
       "credits": 1,
       "workshops": [
@@ -4538,7 +4641,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Simone Murro",
       "credits": 1,
       "workshops": [
@@ -4549,7 +4652,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Stefan Waldmann",
       "credits": 1,
       "workshops": [
@@ -4560,7 +4663,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Stefano Viaggiu",
       "credits": 1,
       "workshops": [
@@ -4571,7 +4674,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Steffen Polzer",
       "credits": 1,
       "workshops": [
@@ -4582,7 +4685,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Sylvie Paycha",
       "credits": 1,
       "workshops": [
@@ -4593,7 +4696,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Thijs van den Broek",
       "credits": 1,
       "workshops": [
@@ -4604,7 +4707,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Thomas Faulkner",
       "credits": 1,
       "workshops": [
@@ -4615,7 +4718,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Thomas Norman Dam",
       "credits": 1,
       "workshops": [
@@ -4626,7 +4729,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Thomas Quella",
       "credits": 1,
       "workshops": [
@@ -4637,7 +4740,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Thomas Zilker",
       "credits": 1,
       "workshops": [
@@ -4648,7 +4751,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Tobias Osborne",
       "credits": 1,
       "workshops": [
@@ -4659,7 +4762,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Tobias Reichenbach",
       "credits": 1,
       "workshops": [
@@ -4670,7 +4773,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Tomasz Miller",
       "credits": 1,
       "workshops": [
@@ -4681,7 +4784,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Umberto Lupo",
       "credits": 1,
       "workshops": [
@@ -4692,7 +4795,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Vasily Sazonov",
       "credits": 1,
       "workshops": [
@@ -4703,7 +4806,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Walter de Siqueira Pedra",
       "credits": 1,
       "workshops": [
@@ -4714,7 +4817,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Wojciech Kamiński",
       "credits": 1,
       "workshops": [
@@ -4725,7 +4828,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Yi Liao",
       "credits": 1,
       "workshops": [
@@ -4736,7 +4839,7 @@
       ]
     },
     {
-      "rank": 132,
+      "rank": 138,
       "speaker": "Zhirayr Avetisyan",
       "credits": 1,
       "workshops": [

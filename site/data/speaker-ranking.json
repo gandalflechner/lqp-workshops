@@ -1,7 +1,7 @@
 [
   {
     "name": "Wojciech Dybalski",
-    "total": 11,
+    "total": 12,
     "workshops": [
       15,
       19,
@@ -9,6 +9,7 @@
       24,
       28,
       30,
+      33,
       36,
       42,
       44,
@@ -22,6 +23,7 @@
       "2009-06-26",
       "2011-07-02",
       "2012-06-23",
+      "2013-11-16",
       "2015-05-29",
       "2018-06-22",
       "2019-10-25",
@@ -78,6 +80,14 @@
         "entry_id": "w30-d1-e7"
       },
       {
+        "credit_id": "T0635",
+        "workshop": 33,
+        "date": "2013-11-16",
+        "title": "A criterion for asymptotic completeness in local relativistic QFT",
+        "source": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+        "entry_id": "w33-d2-e1"
+      },
+      {
         "credit_id": "T0343",
         "workshop": 36,
         "date": "2015-05-29",
@@ -122,10 +132,11 @@
   },
   {
     "name": "Daniela Cadamuro",
-    "total": 10,
+    "total": 11,
     "workshops": [
       29,
       31,
+      33,
       34,
       36,
       39,
@@ -138,6 +149,7 @@
     "dates": [
       "2011-11-18",
       "2012-11-23",
+      "2013-11-15",
       "2014-04-26",
       "2015-05-29",
       "2017-01-21",
@@ -163,6 +175,14 @@
         "title": "Locality in integrable QFTs - characterization and explicit examples",
         "source": "https://www.lqp2.org/lqp31",
         "entry_id": "w31-d0-e2"
+      },
+      {
+        "credit_id": "T0627",
+        "workshop": 33,
+        "date": "2013-11-15",
+        "title": "A Quantum Energy Inequality for the Massive Ising Model",
+        "source": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+        "entry_id": "w33-d1-e2"
       },
       {
         "credit_id": "T0325",
@@ -869,6 +889,77 @@
     "rank": 7
   },
   {
+    "name": "Alexander Stottmeister",
+    "total": 6,
+    "workshops": [
+      30,
+      33,
+      41,
+      42,
+      43,
+      44
+    ],
+    "dates": [
+      "2012-06-22",
+      "2013-11-16",
+      "2018-02-02",
+      "2018-06-22",
+      "2019-02-22",
+      "2019-10-25"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0286",
+        "workshop": 30,
+        "date": "2012-06-22",
+        "title": "Gauge symmetry exchange and its relation to dynamics with applications to general relativity",
+        "source": "https://math.uni-paderborn.de/ag/chfl/research/lqp-30-workshop",
+        "entry_id": "w30-d0-e7"
+      },
+      {
+        "credit_id": "T0636",
+        "workshop": 33,
+        "date": "2013-11-16",
+        "title": "Structural aspects of loop quantum gravity from an algebraic perspective",
+        "source": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+        "entry_id": "w33-d2-e3"
+      },
+      {
+        "credit_id": "T0404",
+        "workshop": 41,
+        "date": "2018-02-02",
+        "title": "Hamiltonian lattice-gauge theory and Duflo-Weyl quantization",
+        "source": "https://www.lqp2.org/node/1430",
+        "entry_id": "w41-d0-e5"
+      },
+      {
+        "credit_id": "T0416",
+        "workshop": 42,
+        "date": "2018-06-22",
+        "title": "An operator algebraic approach to Yang-Mills theory in two dimensions",
+        "source": "https://www.lqp2.org/lqp42",
+        "entry_id": "w42-d0-e4"
+      },
+      {
+        "credit_id": "T0443",
+        "workshop": 43,
+        "date": "2019-02-22",
+        "title": "Lattice gauge theory: operator algebras and renormalization",
+        "source": "https://drive.google.com/file/d/1nLJkskjOiIjmD7ss_c64nrGlULIUWVi9/view",
+        "entry_id": "w43-d2-e0"
+      },
+      {
+        "credit_id": "T0448",
+        "workshop": 44,
+        "date": "2019-10-25",
+        "title": "Real-space renormalization group, operator algebras, and wavelets",
+        "source": "https://www.lqp2.org/node/1575",
+        "entry_id": "w44-d0-e4"
+      }
+    ],
+    "rank": 13
+  },
+  {
     "name": "Claudio Dappiaggi",
     "total": 6,
     "workshops": [
@@ -937,6 +1028,77 @@
       }
     ],
     "rank": 10
+  },
+  {
+    "name": "Giuseppe Ruzzi",
+    "total": 6,
+    "workshops": [
+      14,
+      17,
+      18,
+      21,
+      33,
+      38
+    ],
+    "dates": [
+      "2004-07-02",
+      "2005-12-10",
+      "2006-05-13",
+      "2008-01-26",
+      "2013-11-15",
+      "2016-05-27"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0131",
+        "workshop": 14,
+        "date": "2004-07-02",
+        "title": "Superselection Sectors in Arbitrary Globally Hyperbolic Spacetimes",
+        "source": "https://web.archive.org/web/20240228095923/https://lqp2.org/lqp1/workshop-14-programm.pdf",
+        "entry_id": "w14-d0-e2"
+      },
+      {
+        "credit_id": "T0163",
+        "workshop": 17,
+        "date": "2005-12-10",
+        "title": "Generally local covariance and local charges",
+        "source": "https://web.archive.org/web/20240705105216/https://lqp2.org/lqp1/workshop-17-programm.pdf",
+        "entry_id": "w17-d1-e3"
+      },
+      {
+        "credit_id": "T0173",
+        "workshop": 18,
+        "date": "2006-05-13",
+        "title": "A cohomological description of connections and curvature over posets",
+        "source": "https://web.archive.org/web/20240705170640/https://lqp2.org/lqp1/workshop-18-programm.pdf",
+        "entry_id": "w18-d1-e5"
+      },
+      {
+        "credit_id": "T0200",
+        "workshop": 21,
+        "date": "2008-01-26",
+        "title": "Quantum charges and spacetime topology",
+        "source": "https://lqp2.org/lqp1/workshop-21-programm.pdf",
+        "entry_id": "w21-d1-e3"
+      },
+      {
+        "credit_id": "T0626",
+        "workshop": 33,
+        "date": "2013-11-15",
+        "title": "Causal nets and QED representations",
+        "source": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+        "entry_id": "w33-d1-e1"
+      },
+      {
+        "credit_id": "T0370",
+        "workshop": 38,
+        "date": "2016-05-27",
+        "title": "Non-linear facets of the electromagnetic quantum field",
+        "source": "https://wdybalski.faculty.wmi.amu.edu.pl/LQPWorkshop_cleaned-copy.html",
+        "entry_id": "w38-d0-e8"
+      }
+    ],
+    "rank": 13
   },
   {
     "name": "Klaus Fredenhagen",
@@ -1081,65 +1243,65 @@
     "rank": 10
   },
   {
-    "name": "Alexander Stottmeister",
+    "name": "Detlev Buchholz",
     "total": 5,
     "workshops": [
-      30,
-      41,
-      42,
+      3,
+      33,
+      39,
       43,
-      44
+      51
     ],
     "dates": [
-      "2012-06-22",
-      "2018-02-02",
-      "2018-06-22",
+      "1998-12-04",
+      "2013-11-15",
+      "2017-01-20",
       "2019-02-22",
-      "2019-10-25"
+      "2025-09-18"
     ],
     "talks": [
       {
-        "credit_id": "T0286",
-        "workshop": 30,
-        "date": "2012-06-22",
-        "title": "Gauge symmetry exchange and its relation to dynamics with applications to general relativity",
-        "source": "https://math.uni-paderborn.de/ag/chfl/research/lqp-30-workshop",
-        "entry_id": "w30-d0-e7"
+        "credit_id": "T0022",
+        "workshop": 3,
+        "date": "1998-12-04",
+        "title": "Algebraische Quantenfeldtheorie: Eine kleine Bestandsaufnahme",
+        "source": "https://web.archive.org/web/20230528002138/https://lqp2.org/lqp1/workshop-03-programm.pdf",
+        "entry_id": "w03-d0-e1"
       },
       {
-        "credit_id": "T0404",
-        "workshop": 41,
-        "date": "2018-02-02",
-        "title": "Hamiltonian lattice-gauge theory and Duflo-Weyl quantization",
-        "source": "https://www.lqp2.org/node/1430",
-        "entry_id": "w41-d0-e5"
+        "credit_id": "T0625",
+        "workshop": 33,
+        "date": "2013-11-15",
+        "title": "How Time Cures Infrared Problems",
+        "source": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+        "entry_id": "w33-d1-e0"
       },
       {
-        "credit_id": "T0416",
-        "workshop": 42,
-        "date": "2018-06-22",
-        "title": "An operator algebraic approach to Yang-Mills theory in two dimensions",
-        "source": "https://www.lqp2.org/lqp42",
-        "entry_id": "w42-d0-e4"
+        "credit_id": "T0380",
+        "workshop": 39,
+        "date": "2017-01-20",
+        "title": "Infrared problems. A survey of more recent progress",
+        "source": "https://web.archive.org/web/20260513112020/https://ivv5hpp.uni-muenster.de/u/raimar/workshops/lqp39/",
+        "entry_id": "w39-d0-e0"
       },
       {
-        "credit_id": "T0443",
+        "credit_id": "T0445",
         "workshop": 43,
         "date": "2019-02-22",
-        "title": "Lattice gauge theory: operator algebras and renormalization",
+        "title": "In search of a kinematical C*-algebra for interacting non-relativistic Bosons: a review",
         "source": "https://drive.google.com/file/d/1nLJkskjOiIjmD7ss_c64nrGlULIUWVi9/view",
-        "entry_id": "w43-d2-e0"
+        "entry_id": "w43-d2-e3"
       },
       {
-        "credit_id": "T0448",
-        "workshop": 44,
-        "date": "2019-10-25",
-        "title": "Real-space renormalization group, operator algebras, and wavelets",
-        "source": "https://www.lqp2.org/node/1575",
-        "entry_id": "w44-d0-e4"
+        "credit_id": "T0576",
+        "workshop": 51,
+        "date": "2025-09-18",
+        "title": "Past, Future, and the taming of infrared clouds",
+        "source": "https://www.physik.uni-leipzig.de/~lqp51/",
+        "entry_id": "w51-d1-e9"
       }
     ],
-    "rank": 13
+    "rank": 21
   },
   {
     "name": "Fabio Ciolli",
@@ -1198,67 +1360,6 @@
         "title": "On the Relative Entropy on QFT in globally hyperbolic spacetimes",
         "source": "https://en.www.math.fau.de/mathematical-physics/gandalf-lechner/events10056/workshop-lqp46/",
         "entry_id": "w46-d2-e1"
-      }
-    ],
-    "rank": 13
-  },
-  {
-    "name": "Giuseppe Ruzzi",
-    "total": 5,
-    "workshops": [
-      14,
-      17,
-      18,
-      21,
-      38
-    ],
-    "dates": [
-      "2004-07-02",
-      "2005-12-10",
-      "2006-05-13",
-      "2008-01-26",
-      "2016-05-27"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0131",
-        "workshop": 14,
-        "date": "2004-07-02",
-        "title": "Superselection Sectors in Arbitrary Globally Hyperbolic Spacetimes",
-        "source": "https://web.archive.org/web/20240228095923/https://lqp2.org/lqp1/workshop-14-programm.pdf",
-        "entry_id": "w14-d0-e2"
-      },
-      {
-        "credit_id": "T0163",
-        "workshop": 17,
-        "date": "2005-12-10",
-        "title": "Generally local covariance and local charges",
-        "source": "https://web.archive.org/web/20240705105216/https://lqp2.org/lqp1/workshop-17-programm.pdf",
-        "entry_id": "w17-d1-e3"
-      },
-      {
-        "credit_id": "T0173",
-        "workshop": 18,
-        "date": "2006-05-13",
-        "title": "A cohomological description of connections and curvature over posets",
-        "source": "https://web.archive.org/web/20240705170640/https://lqp2.org/lqp1/workshop-18-programm.pdf",
-        "entry_id": "w18-d1-e5"
-      },
-      {
-        "credit_id": "T0200",
-        "workshop": 21,
-        "date": "2008-01-26",
-        "title": "Quantum charges and spacetime topology",
-        "source": "https://lqp2.org/lqp1/workshop-21-programm.pdf",
-        "entry_id": "w21-d1-e3"
-      },
-      {
-        "credit_id": "T0370",
-        "workshop": 38,
-        "date": "2016-05-27",
-        "title": "Non-linear facets of the electromagnetic quantum field",
-        "source": "https://wdybalski.faculty.wmi.amu.edu.pl/LQPWorkshop_cleaned-copy.html",
-        "entry_id": "w38-d0-e8"
       }
     ],
     "rank": 13
@@ -1569,6 +1670,57 @@
     "rank": 13
   },
   {
+    "name": "Albert Much",
+    "total": 4,
+    "workshops": [
+      31,
+      33,
+      47,
+      49
+    ],
+    "dates": [
+      "2012-11-24",
+      "2013-11-15",
+      "2023-09-22",
+      "2024-11-07"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0305",
+        "workshop": 31,
+        "date": "2012-11-24",
+        "title": "Effective Quantum Plane from Quantum Physics",
+        "source": "https://www.lqp2.org/lqp31",
+        "entry_id": "w31-d1-e1"
+      },
+      {
+        "credit_id": "T0631",
+        "workshop": 33,
+        "date": "2013-11-15",
+        "title": "Gravity effects from Deformation theory",
+        "source": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+        "entry_id": "w33-d1-e8"
+      },
+      {
+        "credit_id": "T0498",
+        "workshop": 47,
+        "date": "2023-09-22",
+        "title": "Relative Entropy for a scalar field in a Noncommutative Minkowski Spacetime",
+        "source": "https://lqp47.wmi.amu.edu.pl/index.html",
+        "entry_id": "w47-d1-e11"
+      },
+      {
+        "credit_id": "T0538",
+        "workshop": 49,
+        "date": "2024-11-07",
+        "title": "Deformation Quantization of QFTs in curved spacetimes",
+        "source": "https://en.www.math.fau.de/wp-content/uploads/sites/3/2024/11/LQP49-Program.pdf",
+        "entry_id": "w49-d0-e5"
+      }
+    ],
+    "rank": 43
+  },
+  {
     "name": "András László",
     "total": 4,
     "workshops": [
@@ -1722,57 +1874,6 @@
     "rank": 21
   },
   {
-    "name": "Christiane Klein",
-    "total": 4,
-    "workshops": [
-      46,
-      50,
-      52,
-      53
-    ],
-    "dates": [
-      "2022-06-24",
-      "2025-04-04",
-      "2026-05-07",
-      "2026-11-07"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0479",
-        "workshop": 46,
-        "date": "2022-06-24",
-        "title": "Construction of the Unruh state on Kerr-de Sitter",
-        "source": "https://en.www.math.fau.de/mathematical-physics/gandalf-lechner/events10056/workshop-lqp46/",
-        "entry_id": "w46-d1-e4"
-      },
-      {
-        "credit_id": "T0556",
-        "workshop": 50,
-        "date": "2025-04-04",
-        "title": "Quantum fields in rotating black holes",
-        "source": "https://www.theorie.physik.uni-goettingen.de/~rehren/lqp50/lqp50-program.pdf",
-        "entry_id": "w50-d0-e3"
-      },
-      {
-        "credit_id": "T0587",
-        "workshop": 52,
-        "date": "2026-05-07",
-        "title": "Coupled Proca theories - Green-hyperbolicity and application to quantum polarization measurement",
-        "source": "https://indico.uni-paderborn.de/event/162/timetable/?view=standard",
-        "entry_id": "w52-d0-e2"
-      },
-      {
-        "credit_id": "T0618",
-        "workshop": 53,
-        "date": "2026-11-07",
-        "title": "The Quantization and Unruh state for Teukolsky scalars on Kerr spacetimes",
-        "source": "https://konferenz.uni-hannover.de/event/243/timetable/?view=standard",
-        "entry_id": "w53-d1-e3"
-      }
-    ],
-    "rank": 21
-  },
-  {
     "name": "Christian Fleischhack",
     "total": 4,
     "workshops": [
@@ -1824,6 +1925,57 @@
     "rank": 21
   },
   {
+    "name": "Christiane Klein",
+    "total": 4,
+    "workshops": [
+      46,
+      50,
+      52,
+      53
+    ],
+    "dates": [
+      "2022-06-24",
+      "2025-04-04",
+      "2026-05-07",
+      "2026-11-07"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0479",
+        "workshop": 46,
+        "date": "2022-06-24",
+        "title": "Construction of the Unruh state on Kerr-de Sitter",
+        "source": "https://en.www.math.fau.de/mathematical-physics/gandalf-lechner/events10056/workshop-lqp46/",
+        "entry_id": "w46-d1-e4"
+      },
+      {
+        "credit_id": "T0556",
+        "workshop": 50,
+        "date": "2025-04-04",
+        "title": "Quantum fields in rotating black holes",
+        "source": "https://www.theorie.physik.uni-goettingen.de/~rehren/lqp50/lqp50-program.pdf",
+        "entry_id": "w50-d0-e3"
+      },
+      {
+        "credit_id": "T0587",
+        "workshop": 52,
+        "date": "2026-05-07",
+        "title": "Coupled Proca theories - Green-hyperbolicity and application to quantum polarization measurement",
+        "source": "https://indico.uni-paderborn.de/event/162/timetable/?view=standard",
+        "entry_id": "w52-d0-e2"
+      },
+      {
+        "credit_id": "T0618",
+        "workshop": 53,
+        "date": "2026-11-07",
+        "title": "The Quantization and Unruh state for Teukolsky scalars on Kerr spacetimes",
+        "source": "https://konferenz.uni-hannover.de/event/243/timetable/?view=standard",
+        "entry_id": "w53-d1-e3"
+      }
+    ],
+    "rank": 21
+  },
+  {
     "name": "Daniel Siemssen",
     "total": 4,
     "workshops": [
@@ -1870,57 +2022,6 @@
         "title": "An Infinite Dimensional Dynamical System for the Semiclassical Einstein Equation",
         "source": "https://drive.google.com/file/d/1nLJkskjOiIjmD7ss_c64nrGlULIUWVi9/view",
         "entry_id": "w43-d1-e8"
-      }
-    ],
-    "rank": 21
-  },
-  {
-    "name": "Detlev Buchholz",
-    "total": 4,
-    "workshops": [
-      3,
-      39,
-      43,
-      51
-    ],
-    "dates": [
-      "1998-12-04",
-      "2017-01-20",
-      "2019-02-22",
-      "2025-09-18"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0022",
-        "workshop": 3,
-        "date": "1998-12-04",
-        "title": "Algebraische Quantenfeldtheorie: Eine kleine Bestandsaufnahme",
-        "source": "https://web.archive.org/web/20230528002138/https://lqp2.org/lqp1/workshop-03-programm.pdf",
-        "entry_id": "w03-d0-e1"
-      },
-      {
-        "credit_id": "T0380",
-        "workshop": 39,
-        "date": "2017-01-20",
-        "title": "Infrared problems. A survey of more recent progress",
-        "source": "https://web.archive.org/web/20260513112020/https://ivv5hpp.uni-muenster.de/u/raimar/workshops/lqp39/",
-        "entry_id": "w39-d0-e0"
-      },
-      {
-        "credit_id": "T0445",
-        "workshop": 43,
-        "date": "2019-02-22",
-        "title": "In search of a kinematical C*-algebra for interacting non-relativistic Bosons: a review",
-        "source": "https://drive.google.com/file/d/1nLJkskjOiIjmD7ss_c64nrGlULIUWVi9/view",
-        "entry_id": "w43-d2-e3"
-      },
-      {
-        "credit_id": "T0576",
-        "workshop": 51,
-        "date": "2025-09-18",
-        "title": "Past, Future, and the taming of infrared clouds",
-        "source": "https://www.physik.uni-leipzig.de/~lqp51/",
-        "entry_id": "w51-d1-e9"
       }
     ],
     "rank": 21
@@ -2077,6 +2178,57 @@
       }
     ],
     "rank": 21
+  },
+  {
+    "name": "Jan Schlemmer",
+    "total": 4,
+    "workshops": [
+      17,
+      25,
+      31,
+      33
+    ],
+    "dates": [
+      "2005-12-09",
+      "2010-01-16",
+      "2012-11-23",
+      "2013-11-16"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0159",
+        "workshop": 17,
+        "date": "2005-12-09",
+        "title": "Equilibrium states on the deSitter spacetime",
+        "source": "https://web.archive.org/web/20240705105216/https://lqp2.org/lqp1/workshop-17-programm.pdf",
+        "entry_id": "w17-d0-e3"
+      },
+      {
+        "credit_id": "T0246",
+        "workshop": 25,
+        "date": "2010-01-16",
+        "title": "Local thermal equilibrium and other states on cosmological spacetimes",
+        "source": "https://lqp2.org/lqp1/workshop-25-programm.pdf",
+        "entry_id": "w25-d1-e0"
+      },
+      {
+        "credit_id": "T0295",
+        "workshop": 31,
+        "date": "2012-11-23",
+        "title": "Thermal states of deformed Quantum Field Theories",
+        "source": "https://www.lqp2.org/lqp31",
+        "entry_id": "w31-d0-e4"
+      },
+      {
+        "credit_id": "T0637",
+        "workshop": 33,
+        "date": "2013-11-16",
+        "title": "Thermal states on Moyal-Weyl spacetime",
+        "source": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+        "entry_id": "w33-d2-e4"
+      }
+    ],
+    "rank": 43
   },
   {
     "name": "Jens Mund",
@@ -2690,45 +2842,45 @@
     "rank": 21
   },
   {
-    "name": "Albert Much",
+    "name": "Alexander Schenkel",
     "total": 3,
     "workshops": [
-      31,
-      47,
-      49
+      26,
+      30,
+      33
     ],
     "dates": [
-      "2012-11-24",
-      "2023-09-22",
-      "2024-11-07"
+      "2010-06-19",
+      "2012-06-23",
+      "2013-11-15"
     ],
     "talks": [
       {
-        "credit_id": "T0305",
-        "workshop": 31,
-        "date": "2012-11-24",
-        "title": "Effective Quantum Plane from Quantum Physics",
-        "source": "https://www.lqp2.org/lqp31",
-        "entry_id": "w31-d1-e1"
+        "credit_id": "T0257",
+        "workshop": 26,
+        "date": "2010-06-19",
+        "title": "Algebraic approach to quantum field theory on a class of noncommutative curved spacetimes",
+        "source": "https://ivv5hpp.uni-muenster.de/u/raimar/workshops/qft-26/programme.html",
+        "entry_id": "w26-d1-e3"
       },
       {
-        "credit_id": "T0498",
-        "workshop": 47,
-        "date": "2023-09-22",
-        "title": "Relative Entropy for a scalar field in a Noncommutative Minkowski Spacetime",
-        "source": "https://lqp47.wmi.amu.edu.pl/index.html",
-        "entry_id": "w47-d1-e11"
+        "credit_id": "T0290",
+        "workshop": 30,
+        "date": "2012-06-23",
+        "title": "Linear bosonic and fermionic quantum gauge theories on curved spacetimes",
+        "source": "https://math.uni-paderborn.de/ag/chfl/research/lqp-30-workshop",
+        "entry_id": "w30-d1-e4"
       },
       {
-        "credit_id": "T0538",
-        "workshop": 49,
-        "date": "2024-11-07",
-        "title": "Deformation Quantization of QFTs in curved spacetimes",
-        "source": "https://en.www.math.fau.de/wp-content/uploads/sites/3/2024/11/LQP49-Program.pdf",
-        "entry_id": "w49-d0-e5"
+        "credit_id": "T0633",
+        "workshop": 33,
+        "date": "2013-11-15",
+        "title": "Topological aspects of Abelian quantum gauge theories",
+        "source": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+        "entry_id": "w33-d1-e12"
       }
     ],
-    "rank": 43
+    "rank": 69
   },
   {
     "name": "Alexander Strohmaier",
@@ -3141,47 +3293,6 @@
     "rank": 43
   },
   {
-    "name": "Jan Schlemmer",
-    "total": 3,
-    "workshops": [
-      17,
-      25,
-      31
-    ],
-    "dates": [
-      "2005-12-09",
-      "2010-01-16",
-      "2012-11-23"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0159",
-        "workshop": 17,
-        "date": "2005-12-09",
-        "title": "Equilibrium states on the deSitter spacetime",
-        "source": "https://web.archive.org/web/20240705105216/https://lqp2.org/lqp1/workshop-17-programm.pdf",
-        "entry_id": "w17-d0-e3"
-      },
-      {
-        "credit_id": "T0246",
-        "workshop": 25,
-        "date": "2010-01-16",
-        "title": "Local thermal equilibrium and other states on cosmological spacetimes",
-        "source": "https://lqp2.org/lqp1/workshop-25-programm.pdf",
-        "entry_id": "w25-d1-e0"
-      },
-      {
-        "credit_id": "T0295",
-        "workshop": 31,
-        "date": "2012-11-23",
-        "title": "Thermal states of deformed Quantum Field Theories",
-        "source": "https://www.lqp2.org/lqp31",
-        "entry_id": "w31-d0-e4"
-      }
-    ],
-    "rank": 43
-  },
-  {
     "name": "Jörg Teschner",
     "total": 3,
     "workshops": [
@@ -3467,6 +3578,47 @@
       }
     ],
     "rank": 43
+  },
+  {
+    "name": "Nicolas Franco",
+    "total": 3,
+    "workshops": [
+      29,
+      33,
+      37
+    ],
+    "dates": [
+      "2011-11-19",
+      "2013-11-16",
+      "2016-01-15"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0277",
+        "workshop": 29,
+        "date": "2011-11-19",
+        "title": "On the Lorentzian Generalization of Noncommutative Geometry",
+        "source": "http://www.physik.uni-leipzig.de/~verch/LQP29a.html",
+        "entry_id": "w29-d1-e1"
+      },
+      {
+        "credit_id": "T0638",
+        "workshop": 33,
+        "date": "2013-11-16",
+        "title": "Causal Structure in Noncommutative Geometry",
+        "source": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+        "entry_id": "w33-d2-e6"
+      },
+      {
+        "credit_id": "T0358",
+        "workshop": 37,
+        "date": "2016-01-15",
+        "title": "Apparition of causal relations on Moyal spacetime using noncommutative geometry",
+        "source": "https://web.archive.org/web/20250508031522/https://www.uni-math.gwdg.de/bahns/lqp37/lqp37_prog.pdf",
+        "entry_id": "w37-d0-e5"
+      }
+    ],
+    "rank": 69
   },
   {
     "name": "Nikolay Nikolov",
@@ -3849,37 +4001,6 @@
     "rank": 69
   },
   {
-    "name": "Alexander Schenkel",
-    "total": 2,
-    "workshops": [
-      26,
-      30
-    ],
-    "dates": [
-      "2010-06-19",
-      "2012-06-23"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0257",
-        "workshop": 26,
-        "date": "2010-06-19",
-        "title": "Algebraic approach to quantum field theory on a class of noncommutative curved spacetimes",
-        "source": "https://ivv5hpp.uni-muenster.de/u/raimar/workshops/qft-26/programme.html",
-        "entry_id": "w26-d1-e3"
-      },
-      {
-        "credit_id": "T0290",
-        "workshop": 30,
-        "date": "2012-06-23",
-        "title": "Linear bosonic and fermionic quantum gauge theories on curved spacetimes",
-        "source": "https://math.uni-paderborn.de/ag/chfl/research/lqp-30-workshop",
-        "entry_id": "w30-d1-e4"
-      }
-    ],
-    "rank": 69
-  },
-  {
     "name": "Andreas Fring",
     "total": 2,
     "workshops": [
@@ -4128,6 +4249,68 @@
     "rank": 69
   },
   {
+    "name": "Ch. Rupp",
+    "total": 2,
+    "workshops": [
+      2,
+      6
+    ],
+    "dates": [
+      "1998-07-04",
+      "2000-05-19"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0015",
+        "workshop": 2,
+        "date": "1998-07-04",
+        "title": "Supercurrent and local Callan-Symanzik equation",
+        "source": "https://web.archive.org/web/19991009113311/http://www.lqp.uni-goettingen.de:80/events/workshop2-98.ps.gz",
+        "entry_id": "w02-d1-e0"
+      },
+      {
+        "credit_id": "T0052",
+        "workshop": 6,
+        "date": "2000-05-19",
+        "title": "Supersymmetry Transformations of Quantum Fields in the Wess-Zumino Gauge",
+        "source": "https://web.archive.org/web/20020107054540/http://www.physik.uni-leipzig.de:80/~roth/TET/program.html",
+        "entry_id": "w06-d0-e2"
+      }
+    ],
+    "rank": 69
+  },
+  {
+    "name": "Christian Gérard",
+    "total": 2,
+    "workshops": [
+      13,
+      33
+    ],
+    "dates": [
+      "2004-01-24",
+      "2013-11-14"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0124",
+        "workshop": 13,
+        "date": "2004-01-24",
+        "title": "Thermal quantum fields without cutoffs in 1+1 dimensions",
+        "source": "https://web.archive.org/web/20240706003118/https://lqp2.org/lqp1/workshop-13-programm.pdf",
+        "entry_id": "w13-d1-e0"
+      },
+      {
+        "credit_id": "T0624",
+        "workshop": 33,
+        "date": "2013-11-14",
+        "title": "Hawking effect for a toy model of interacting fermions",
+        "source": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+        "entry_id": "w33-d0-e4"
+      }
+    ],
+    "rank": 132
+  },
+  {
     "name": "Christian Köhler",
     "total": 2,
     "workshops": [
@@ -4157,6 +4340,37 @@
       }
     ],
     "rank": 69
+  },
+  {
+    "name": "Christian Pfeifer",
+    "total": 2,
+    "workshops": [
+      33,
+      37
+    ],
+    "dates": [
+      "2013-11-15",
+      "2016-01-15"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0628",
+        "workshop": 33,
+        "date": "2013-11-15",
+        "title": "The Finsler spacetime framework",
+        "source": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+        "entry_id": "w33-d1-e4"
+      },
+      {
+        "credit_id": "T0357",
+        "workshop": 37,
+        "date": "2016-01-15",
+        "title": "General linear electrodynamics: Classical and quantum theory",
+        "source": "https://web.archive.org/web/20250508031522/https://www.uni-math.gwdg.de/bahns/lqp37/lqp37_prog.pdf",
+        "entry_id": "w37-d0-e3"
+      }
+    ],
+    "rank": 132
   },
   {
     "name": "Christoph Minz",
@@ -4190,6 +4404,37 @@
     "rank": 69
   },
   {
+    "name": "Christoph Schweigert",
+    "total": 2,
+    "workshops": [
+      18,
+      33
+    ],
+    "dates": [
+      "2006-05-13",
+      "2013-11-14"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0171",
+        "workshop": 18,
+        "date": "2006-05-13",
+        "title": "Remarks on rational conformal field theories on unoriented surfaces",
+        "source": "https://web.archive.org/web/20240705170640/https://lqp2.org/lqp1/workshop-18-programm.pdf",
+        "entry_id": "w18-d1-e2"
+      },
+      {
+        "credit_id": "T0622",
+        "workshop": 33,
+        "date": "2013-11-14",
+        "title": "Surface defects in topological field theories: construction, classification and applications",
+        "source": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+        "entry_id": "w33-d0-e1"
+      }
+    ],
+    "rank": 132
+  },
+  {
     "name": "Christoph Stephan",
     "total": 2,
     "workshops": [
@@ -4216,37 +4461,6 @@
         "title": "The Spectral Action, Heat Coefficients and Loop Quantum Gravity",
         "source": "https://www.lqp2.org/node/1158",
         "entry_id": "w36-d1-e1"
-      }
-    ],
-    "rank": 69
-  },
-  {
-    "name": "Ch. Rupp",
-    "total": 2,
-    "workshops": [
-      2,
-      6
-    ],
-    "dates": [
-      "1998-07-04",
-      "2000-05-19"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0015",
-        "workshop": 2,
-        "date": "1998-07-04",
-        "title": "Supercurrent and local Callan-Symanzik equation",
-        "source": "https://web.archive.org/web/19991009113311/http://www.lqp.uni-goettingen.de:80/events/workshop2-98.ps.gz",
-        "entry_id": "w02-d1-e0"
-      },
-      {
-        "credit_id": "T0052",
-        "workshop": 6,
-        "date": "2000-05-19",
-        "title": "Supersymmetry Transformations of Quantum Fields in the Wess-Zumino Gauge",
-        "source": "https://web.archive.org/web/20020107054540/http://www.physik.uni-leipzig.de:80/~roth/TET/program.html",
-        "entry_id": "w06-d0-e2"
       }
     ],
     "rank": 69
@@ -4746,6 +4960,37 @@
     "rank": 69
   },
   {
+    "name": "Igor Khavkine",
+    "total": 2,
+    "workshops": [
+      33,
+      36
+    ],
+    "dates": [
+      "2013-11-15",
+      "2015-05-30"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0632",
+        "workshop": 33,
+        "date": "2013-11-15",
+        "title": "Covariant phase space symplectic form and Peierls inversion formula in the presence of constraints and gauge",
+        "source": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+        "entry_id": "w33-d1-e11"
+      },
+      {
+        "credit_id": "T0350",
+        "workshop": 36,
+        "date": "2015-05-30",
+        "title": "Local and gauge invariant observables in gravity",
+        "source": "https://www.lqp2.org/node/1158",
+        "entry_id": "w36-d1-e4"
+      }
+    ],
+    "rank": 132
+  },
+  {
     "name": "Jacques Bros",
     "total": 2,
     "workshops": [
@@ -5025,6 +5270,37 @@
     "rank": 69
   },
   {
+    "name": "Manuel Hohmann",
+    "total": 2,
+    "workshops": [
+      31,
+      33
+    ],
+    "dates": [
+      "2012-11-24",
+      "2013-11-15"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0302",
+        "workshop": 31,
+        "date": "2012-11-24",
+        "title": "Observer space geometry of Finsler spacetimes",
+        "source": "https://www.lqp2.org/lqp31",
+        "entry_id": "w31-d1-e7"
+      },
+      {
+        "credit_id": "T0629",
+        "workshop": 33,
+        "date": "2013-11-15",
+        "title": "Extensions of Lorentzian spacetime geometry: From Finsler to Cartan and vice versa",
+        "source": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+        "entry_id": "w33-d1-e5"
+      }
+    ],
+    "rank": 132
+  },
+  {
     "name": "Mario Paschke",
     "total": 2,
     "workshops": [
@@ -5149,35 +5425,35 @@
     "rank": 69
   },
   {
-    "name": "Nicolas Franco",
+    "name": "Michał Eckstein",
     "total": 2,
     "workshops": [
-      29,
-      37
+      31,
+      33
     ],
     "dates": [
-      "2011-11-19",
-      "2016-01-15"
+      "2012-11-23",
+      "2013-11-16"
     ],
     "talks": [
       {
-        "credit_id": "T0277",
-        "workshop": 29,
-        "date": "2011-11-19",
-        "title": "On the Lorentzian Generalization of Noncommutative Geometry",
-        "source": "http://www.physik.uni-leipzig.de/~verch/LQP29a.html",
-        "entry_id": "w29-d1-e1"
+        "credit_id": "T0298",
+        "workshop": 31,
+        "date": "2012-11-23",
+        "title": "Spectral Action on Quantum Spheres",
+        "source": "https://www.lqp2.org/lqp31",
+        "entry_id": "w31-d0-e8"
       },
       {
-        "credit_id": "T0358",
-        "workshop": 37,
-        "date": "2016-01-15",
-        "title": "Apparition of causal relations on Moyal spacetime using noncommutative geometry",
-        "source": "https://web.archive.org/web/20250508031522/https://www.uni-math.gwdg.de/bahns/lqp37/lqp37_prog.pdf",
-        "entry_id": "w37-d0-e5"
+        "credit_id": "T0634",
+        "workshop": 33,
+        "date": "2013-11-16",
+        "title": "Exact heat kernel and exact spectral action",
+        "source": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+        "entry_id": "w33-d2-e0"
       }
     ],
-    "rank": 69
+    "rank": 132
   },
   {
     "name": "Olaf Richter",
@@ -5490,37 +5766,6 @@
     "rank": 69
   },
   {
-    "name": "Sören Köster",
-    "total": 2,
-    "workshops": [
-      10,
-      11
-    ],
-    "dates": [
-      "2002-06-01",
-      "2002-12-07"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0101",
-        "workshop": 10,
-        "date": "2002-06-01",
-        "title": "Konforme Transformationen als Observable",
-        "source": "https://web.archive.org/web/20240705101358/https://lqp2.org/lqp1/workshop-10-programm.pdf",
-        "entry_id": "w10-d1-e7"
-      },
-      {
-        "credit_id": "T0109",
-        "workshop": 11,
-        "date": "2002-12-07",
-        "title": "Lokale Struktur von Coset-Theorien",
-        "source": "https://web.archive.org/web/20240705122804/https://lqp2.org/lqp1/workshop-11-programm.pdf",
-        "entry_id": "w11-d1-e6"
-      }
-    ],
-    "rank": 69
-  },
-  {
     "name": "Stefano Galanda",
     "total": 2,
     "workshops": [
@@ -5547,6 +5792,37 @@
         "title": "Non-relativistic bosonic fields interacting through non-local “two-body” potential",
         "source": "https://www.physik.uni-leipzig.de/~lqp51/",
         "entry_id": "w51-d0-e1"
+      }
+    ],
+    "rank": 69
+  },
+  {
+    "name": "Sören Köster",
+    "total": 2,
+    "workshops": [
+      10,
+      11
+    ],
+    "dates": [
+      "2002-06-01",
+      "2002-12-07"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0101",
+        "workshop": 10,
+        "date": "2002-06-01",
+        "title": "Konforme Transformationen als Observable",
+        "source": "https://web.archive.org/web/20240705101358/https://lqp2.org/lqp1/workshop-10-programm.pdf",
+        "entry_id": "w10-d1-e7"
+      },
+      {
+        "credit_id": "T0109",
+        "workshop": 11,
+        "date": "2002-12-07",
+        "title": "Lokale Struktur von Coset-Theorien",
+        "source": "https://web.archive.org/web/20240705122804/https://lqp2.org/lqp1/workshop-11-programm.pdf",
+        "entry_id": "w11-d1-e6"
       }
     ],
     "rank": 69
@@ -5894,6 +6170,26 @@
       }
     ],
     "rank": 132
+  },
+  {
+    "name": "Andreas Andersson",
+    "total": 1,
+    "workshops": [
+      33
+    ],
+    "dates": [
+      "2013-11-15"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0630",
+        "workshop": 33,
+        "date": "2013-11-15",
+        "title": "Operator deformations in quantum measurement theory",
+        "source": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+        "entry_id": "w33-d1-e7"
+      }
+    ]
   },
   {
     "name": "Andreas Degner",
@@ -6337,27 +6633,6 @@
     "rank": 132
   },
   {
-    "name": "Carolina Dias Alexiou",
-    "total": 1,
-    "workshops": [
-      45
-    ],
-    "dates": [
-      "2020-06-19"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0473",
-        "workshop": 45,
-        "date": "2020-06-19",
-        "title": "Private Capacity and Subfactors",
-        "source": "https://pieter.naaijkens.nl/events/vlqp/programme.html#DiasAlexiou",
-        "entry_id": "w45-d2-e1"
-      }
-    ],
-    "rank": 132
-  },
-  {
     "name": "C. Ford",
     "total": 1,
     "workshops": [
@@ -6400,25 +6675,45 @@
     "rank": 132
   },
   {
-    "name": "Christian Gérard",
+    "name": "Carolina Dias Alexiou",
     "total": 1,
     "workshops": [
-      13
+      45
     ],
     "dates": [
-      "2004-01-24"
+      "2020-06-19"
     ],
     "talks": [
       {
-        "credit_id": "T0124",
-        "workshop": 13,
-        "date": "2004-01-24",
-        "title": "Thermal quantum fields without cutoffs in 1+1 dimensions",
-        "source": "https://web.archive.org/web/20240706003118/https://lqp2.org/lqp1/workshop-13-programm.pdf",
-        "entry_id": "w13-d1-e0"
+        "credit_id": "T0473",
+        "workshop": 45,
+        "date": "2020-06-19",
+        "title": "Private Capacity and Subfactors",
+        "source": "https://pieter.naaijkens.nl/events/vlqp/programme.html#DiasAlexiou",
+        "entry_id": "w45-d2-e1"
       }
     ],
     "rank": 132
+  },
+  {
+    "name": "Christian Jäkel",
+    "total": 1,
+    "workshops": [
+      33
+    ],
+    "dates": [
+      "2013-11-14"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0621",
+        "workshop": 33,
+        "date": "2013-11-14",
+        "title": "On the Construction of Two-dimensional Models in Local Quantum Physics",
+        "source": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+        "entry_id": "w33-d0-e0"
+      }
+    ]
   },
   {
     "name": "Christian Korff",
@@ -6437,27 +6732,6 @@
         "title": "Affine Toda Feldtheorien",
         "source": "https://web.archive.org/web/20070621163233/http://www.lqp.uni-goettingen.de/events/workshop5-99.ps.gz",
         "entry_id": "w05-d1-e0"
-      }
-    ],
-    "rank": 132
-  },
-  {
-    "name": "Christian Pfeifer",
-    "total": 1,
-    "workshops": [
-      37
-    ],
-    "dates": [
-      "2016-01-15"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0357",
-        "workshop": 37,
-        "date": "2016-01-15",
-        "title": "General linear electrodynamics: Classical and quantum theory",
-        "source": "https://web.archive.org/web/20250508031522/https://www.uni-math.gwdg.de/bahns/lqp37/lqp37_prog.pdf",
-        "entry_id": "w37-d0-e3"
       }
     ],
     "rank": 132
@@ -6484,27 +6758,6 @@
     "rank": 132
   },
   {
-    "name": "Christoph Schweigert",
-    "total": 1,
-    "workshops": [
-      18
-    ],
-    "dates": [
-      "2006-05-13"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0171",
-        "workshop": 18,
-        "date": "2006-05-13",
-        "title": "Remarks on rational conformal field theories on unoriented surfaces",
-        "source": "https://web.archive.org/web/20240705170640/https://lqp2.org/lqp1/workshop-18-programm.pdf",
-        "entry_id": "w18-d1-e2"
-      }
-    ],
-    "rank": 132
-  },
-  {
     "name": "Claudia Pinzari",
     "total": 1,
     "workshops": [
@@ -6521,6 +6774,48 @@
         "title": "Weak quasi-Hopf algebras and Conformal Field Theory",
         "source": "https://drive.google.com/file/d/1nLJkskjOiIjmD7ss_c64nrGlULIUWVi9/view",
         "entry_id": "w43-d1-e0"
+      }
+    ],
+    "rank": 132
+  },
+  {
+    "name": "D. Hausser",
+    "total": 1,
+    "workshops": [
+      1
+    ],
+    "dates": [
+      "1997-12-06"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0005",
+        "workshop": 1,
+        "date": "1997-12-06",
+        "title": "Cross-Product-Konstruktionen mit Quasi-Hopfsymmetrie in Gitter- und Kontinuumsfeldtheorien",
+        "source": "https://web.archive.org/web/19981206203407/http://www.lqp.uni-goettingen.de:80/events/workshop1-97.ps.gz",
+        "entry_id": "w01-d1-e0"
+      }
+    ],
+    "rank": 132
+  },
+  {
+    "name": "D. Lledo",
+    "total": 1,
+    "workshops": [
+      1
+    ],
+    "dates": [
+      "1997-12-06"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0006",
+        "workshop": 1,
+        "date": "1997-12-06",
+        "title": "Strocchi-Theoreme aus der Sicht der Gruppentheorie und der abstrakten CCR-Algebra",
+        "source": "https://web.archive.org/web/19981206203407/http://www.lqp.uni-goettingen.de:80/events/workshop1-97.ps.gz",
+        "entry_id": "w01-d1-e1"
       }
     ],
     "rank": 132
@@ -6610,27 +6905,6 @@
     "rank": 132
   },
   {
-    "name": "D. Hausser",
-    "total": 1,
-    "workshops": [
-      1
-    ],
-    "dates": [
-      "1997-12-06"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0005",
-        "workshop": 1,
-        "date": "1997-12-06",
-        "title": "Cross-Product-Konstruktionen mit Quasi-Hopfsymmetrie in Gitter- und Kontinuumsfeldtheorien",
-        "source": "https://web.archive.org/web/19981206203407/http://www.lqp.uni-goettingen.de:80/events/workshop1-97.ps.gz",
-        "entry_id": "w01-d1-e0"
-      }
-    ],
-    "rank": 132
-  },
-  {
     "name": "Dirk Deckert",
     "total": 1,
     "workshops": [
@@ -6689,27 +6963,6 @@
         "title": "Euclidean field theory: A C*-algebraic approach",
         "source": "https://web.archive.org/web/20240706221155/https://lqp2.org/lqp1/workshop-08-programm.pdf",
         "entry_id": "w08-d1-e3"
-      }
-    ],
-    "rank": 132
-  },
-  {
-    "name": "D. Lledo",
-    "total": 1,
-    "workshops": [
-      1
-    ],
-    "dates": [
-      "1997-12-06"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0006",
-        "workshop": 1,
-        "date": "1997-12-06",
-        "title": "Strocchi-Theoreme aus der Sicht der Gruppentheorie und der abstrakten CCR-Algebra",
-        "source": "https://web.archive.org/web/19981206203407/http://www.lqp.uni-goettingen.de:80/events/workshop1-97.ps.gz",
-        "entry_id": "w01-d1-e1"
       }
     ],
     "rank": 132
@@ -6836,6 +7089,27 @@
         "title": "Wedge-local deformations of quantum field theories on curved spacetimes",
         "source": "https://ivv5hpp.uni-muenster.de/u/raimar/workshops/qft-26/programme.html",
         "entry_id": "w26-d1-e1"
+      }
+    ],
+    "rank": 132
+  },
+  {
+    "name": "F. Zielen",
+    "total": 1,
+    "workshops": [
+      2
+    ],
+    "dates": [
+      "1998-07-04"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0016",
+        "workshop": 2,
+        "date": "1998-07-04",
+        "title": "Computation of renormalized φ⁴₃-trajectories by means of g ln g-expansions",
+        "source": "https://web.archive.org/web/19991009113311/http://www.lqp.uni-goettingen.de:80/events/workshop2-98.ps.gz",
+        "entry_id": "w02-d1-e1"
       }
     ],
     "rank": 132
@@ -7030,22 +7304,22 @@
     "rank": 132
   },
   {
-    "name": "F. Zielen",
+    "name": "Gabriel Schmid",
     "total": 1,
     "workshops": [
-      2
+      47
     ],
     "dates": [
-      "1998-07-04"
+      "2023-09-22"
     ],
     "talks": [
       {
-        "credit_id": "T0016",
-        "workshop": 2,
-        "date": "1998-07-04",
-        "title": "Computation of renormalized φ⁴₃-trajectories by means of g ln g-expansions",
-        "source": "https://web.archive.org/web/19991009113311/http://www.lqp.uni-goettingen.de:80/events/workshop2-98.ps.gz",
-        "entry_id": "w02-d1-e1"
+        "credit_id": "T0502",
+        "workshop": 47,
+        "date": "2023-09-22",
+        "title": "Hadamard States for Maxwell Fields via Complete Gauge Fixing",
+        "source": "https://lqp47.wmi.amu.edu.pl/index.html",
+        "entry_id": "w47-d1-e3"
       }
     ],
     "rank": 132
@@ -7088,27 +7362,6 @@
         "title": "The Bivariant Cuntz Semigroup and Classification of Stably Finite C*-algebras",
         "source": "https://wdybalski.faculty.wmi.amu.edu.pl/LQPWorkshop_cleaned-copy.html",
         "entry_id": "w38-d0-e13"
-      }
-    ],
-    "rank": 132
-  },
-  {
-    "name": "Gabriel Schmid",
-    "total": 1,
-    "workshops": [
-      47
-    ],
-    "dates": [
-      "2023-09-22"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0502",
-        "workshop": 47,
-        "date": "2023-09-22",
-        "title": "Hadamard States for Maxwell Fields via Complete Gauge Fixing",
-        "source": "https://lqp47.wmi.amu.edu.pl/index.html",
-        "entry_id": "w47-d1-e3"
       }
     ],
     "rank": 132
@@ -7261,6 +7514,27 @@
     "rank": 132
   },
   {
+    "name": "H. Tuneke",
+    "total": 1,
+    "workshops": [
+      4
+    ],
+    "dates": [
+      "1999-07-03"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0038",
+        "workshop": 4,
+        "date": "1999-07-03",
+        "title": "Produkt von Sektoren des chiralen Energie-Impuls-Tensors mit c = 1",
+        "source": "https://web.archive.org/web/19991009134232/http://www.lqp.uni-goettingen.de:80/events/workshop4-99.ps.gz",
+        "entry_id": "w04-d1-e4"
+      }
+    ],
+    "rank": 132
+  },
+  {
     "name": "Hans-Jürgen Borchers",
     "total": 1,
     "workshops": [
@@ -7366,27 +7640,6 @@
     "rank": 132
   },
   {
-    "name": "H. Tuneke",
-    "total": 1,
-    "workshops": [
-      4
-    ],
-    "dates": [
-      "1999-07-03"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0038",
-        "workshop": 4,
-        "date": "1999-07-03",
-        "title": "Produkt von Sektoren des chiralen Energie-Impuls-Tensors mit c = 1",
-        "source": "https://web.archive.org/web/19991009134232/http://www.lqp.uni-goettingen.de:80/events/workshop4-99.ps.gz",
-        "entry_id": "w04-d1-e4"
-      }
-    ],
-    "rank": 132
-  },
-  {
     "name": "Huzihiro Araki",
     "total": 1,
     "workshops": [
@@ -7429,27 +7682,6 @@
     "rank": 132
   },
   {
-    "name": "Igor Khavkine",
-    "total": 1,
-    "workshops": [
-      36
-    ],
-    "dates": [
-      "2015-05-30"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0350",
-        "workshop": 36,
-        "date": "2015-05-30",
-        "title": "Local and gauge invariant observables in gravity",
-        "source": "https://www.lqp2.org/node/1158",
-        "entry_id": "w36-d1-e4"
-      }
-    ],
-    "rank": 132
-  },
-  {
     "name": "Ivan Romualdo de Oliveira",
     "total": 1,
     "workshops": [
@@ -7487,6 +7719,27 @@
         "title": "Constructing conformal field theory models",
         "source": "https://web.archive.org/web/20240705105216/https://lqp2.org/lqp1/workshop-17-programm.pdf",
         "entry_id": "w17-d0-e1"
+      }
+    ],
+    "rank": 132
+  },
+  {
+    "name": "J. Schimmel",
+    "total": 1,
+    "workshops": [
+      5
+    ],
+    "dates": [
+      "1999-12-11"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0048",
+        "workshop": 5,
+        "date": "1999-12-11",
+        "title": "Normalordnungsprodukte chiraler Felder",
+        "source": "https://web.archive.org/web/20070621163233/http://www.lqp.uni-goettingen.de/events/workshop5-99.ps.gz",
+        "entry_id": "w05-d1-e4"
       }
     ],
     "rank": 132
@@ -7744,27 +7997,6 @@
     "rank": 132
   },
   {
-    "name": "J. Schimmel",
-    "total": 1,
-    "workshops": [
-      5
-    ],
-    "dates": [
-      "1999-12-11"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0048",
-        "workshop": 5,
-        "date": "1999-12-11",
-        "title": "Normalordnungsprodukte chiraler Felder",
-        "source": "https://web.archive.org/web/20070621163233/http://www.lqp.uni-goettingen.de/events/workshop5-99.ps.gz",
-        "entry_id": "w05-d1-e4"
-      }
-    ],
-    "rank": 132
-  },
-  {
     "name": "Juan Felipe Lopez Restrepo",
     "total": 1,
     "workshops": [
@@ -7802,6 +8034,27 @@
         "title": "Local thermal equilibrium states for the free quantized electromagnetic field on curved space-time",
         "source": "https://lqp2.org/lqp1/workshop-25-programm.pdf",
         "entry_id": "w25-d1-e3"
+      }
+    ],
+    "rank": 132
+  },
+  {
+    "name": "K. Kratzert",
+    "total": 1,
+    "workshops": [
+      5
+    ],
+    "dates": [
+      "1999-12-10"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0043",
+        "workshop": 5,
+        "date": "1999-12-10",
+        "title": "Singularitätsstruktur für Diracfelder auf gekrümmten Raumzeiten",
+        "source": "https://web.archive.org/web/20070621163233/http://www.lqp.uni-goettingen.de/events/workshop5-99.ps.gz",
+        "entry_id": "w05-d0-e3"
       }
     ],
     "rank": 132
@@ -7870,25 +8123,24 @@
     "rank": 132
   },
   {
-    "name": "K. Kratzert",
+    "name": "Koen van den Dungen",
     "total": 1,
     "workshops": [
-      5
+      33
     ],
     "dates": [
-      "1999-12-10"
+      "2013-11-16"
     ],
     "talks": [
       {
-        "credit_id": "T0043",
-        "workshop": 5,
-        "date": "1999-12-10",
-        "title": "Singularitätsstruktur für Diracfelder auf gekrümmten Raumzeiten",
-        "source": "https://web.archive.org/web/20070621163233/http://www.lqp.uni-goettingen.de/events/workshop5-99.ps.gz",
-        "entry_id": "w05-d0-e3"
+        "credit_id": "T0639",
+        "workshop": 33,
+        "date": "2013-11-16",
+        "title": "Noncommutative Lorentzian manifolds",
+        "source": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+        "entry_id": "w33-d2-e7"
       }
-    ],
-    "rank": 132
+    ]
   },
   {
     "name": "Konstantin Eder",
@@ -8038,6 +8290,48 @@
     "rank": 132
   },
   {
+    "name": "M. Grott",
+    "total": 1,
+    "workshops": [
+      6
+    ],
+    "dates": [
+      "2000-05-20"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0059",
+        "workshop": 6,
+        "date": "2000-05-20",
+        "title": "S-Produkt-Zerlegung beschränkter Bosefelder in 1+1 Dimensionen",
+        "source": "https://web.archive.org/web/20020107054540/http://www.physik.uni-leipzig.de:80/~roth/TET/program.html",
+        "entry_id": "w06-d1-e10"
+      }
+    ],
+    "rank": 132
+  },
+  {
+    "name": "M. Trucks",
+    "total": 1,
+    "workshops": [
+      2
+    ],
+    "dates": [
+      "1998-07-03"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0014",
+        "workshop": 2,
+        "date": "1998-07-03",
+        "title": "On quantum statistical mechanics on Robertson-Walker spacetimes",
+        "source": "https://web.archive.org/web/19991009113311/http://www.lqp.uni-goettingen.de:80/events/workshop2-98.ps.gz",
+        "entry_id": "w02-d0-e4"
+      }
+    ],
+    "rank": 132
+  },
+  {
     "name": "Magdalena Lottner",
     "total": 1,
     "workshops": [
@@ -8075,27 +8369,6 @@
         "title": "A solution of the time of arrival problem via mathematical probability theory",
         "source": "https://indico.uni-paderborn.de/event/162/timetable/?view=standard",
         "entry_id": "w52-d1-e6"
-      }
-    ],
-    "rank": 132
-  },
-  {
-    "name": "Manuel Hohmann",
-    "total": 1,
-    "workshops": [
-      31
-    ],
-    "dates": [
-      "2012-11-24"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0302",
-        "workshop": 31,
-        "date": "2012-11-24",
-        "title": "Observer space geometry of Finsler spacetimes",
-        "source": "https://www.lqp2.org/lqp31",
-        "entry_id": "w31-d1-e7"
       }
     ],
     "rank": 132
@@ -8311,22 +8584,22 @@
     "rank": 132
   },
   {
-    "name": "Maximilian Hanusch",
+    "name": "Max Niedermaier",
     "total": 1,
     "workshops": [
-      32
+      3
     ],
     "dates": [
-      "2013-06-01"
+      "1998-12-04"
     ],
     "talks": [
       {
-        "credit_id": "T0317",
-        "workshop": 32,
-        "date": "2013-06-01",
-        "title": "Relations between Invariant and Distributional Connections in LQG",
-        "source": "https://www2.math.uni-wuppertal.de/~schenkel/LQP32/programm.pdf",
-        "entry_id": "w32-d1-e4"
+        "credit_id": "T0023",
+        "workshop": 3,
+        "date": "1998-12-04",
+        "title": "Modulare Strukturen und Formfaktor-Thermalisierung",
+        "source": "https://web.archive.org/web/20230528002138/https://lqp2.org/lqp1/workshop-03-programm.pdf",
+        "entry_id": "w03-d0-e3"
       }
     ],
     "rank": 132
@@ -8353,6 +8626,27 @@
     "rank": 132
   },
   {
+    "name": "Maximilian Hanusch",
+    "total": 1,
+    "workshops": [
+      32
+    ],
+    "dates": [
+      "2013-06-01"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0317",
+        "workshop": 32,
+        "date": "2013-06-01",
+        "title": "Relations between Invariant and Distributional Connections in LQG",
+        "source": "https://www2.math.uni-wuppertal.de/~schenkel/LQP32/programm.pdf",
+        "entry_id": "w32-d1-e4"
+      }
+    ],
+    "rank": 132
+  },
+  {
     "name": "Maximilian Kähler",
     "total": 1,
     "workshops": [
@@ -8374,27 +8668,6 @@
     "rank": 132
   },
   {
-    "name": "Max Niedermaier",
-    "total": 1,
-    "workshops": [
-      3
-    ],
-    "dates": [
-      "1998-12-04"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0023",
-        "workshop": 3,
-        "date": "1998-12-04",
-        "title": "Modulare Strukturen und Formfaktor-Thermalisierung",
-        "source": "https://web.archive.org/web/20230528002138/https://lqp2.org/lqp1/workshop-03-programm.pdf",
-        "entry_id": "w03-d0-e3"
-      }
-    ],
-    "rank": 132
-  },
-  {
     "name": "Mayuko Yamashita",
     "total": 1,
     "workshops": [
@@ -8411,27 +8684,6 @@
         "title": "A new construction of strict deformation quantization for Lagrangian fiber bundles",
         "source": "https://pieter.naaijkens.nl/events/vlqp/programme.html#Yamashita",
         "entry_id": "w45-d2-e0"
-      }
-    ],
-    "rank": 132
-  },
-  {
-    "name": "M. Grott",
-    "total": 1,
-    "workshops": [
-      6
-    ],
-    "dates": [
-      "2000-05-20"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0059",
-        "workshop": 6,
-        "date": "2000-05-20",
-        "title": "S-Produkt-Zerlegung beschränkter Bosefelder in 1+1 Dimensionen",
-        "source": "https://web.archive.org/web/20020107054540/http://www.physik.uni-leipzig.de:80/~roth/TET/program.html",
-        "entry_id": "w06-d1-e10"
       }
     ],
     "rank": 132
@@ -8521,27 +8773,6 @@
     "rank": 132
   },
   {
-    "name": "Michał Eckstein",
-    "total": 1,
-    "workshops": [
-      31
-    ],
-    "dates": [
-      "2012-11-23"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0298",
-        "workshop": 31,
-        "date": "2012-11-23",
-        "title": "Spectral Action on Quantum Spheres",
-        "source": "https://www.lqp2.org/lqp31",
-        "entry_id": "w31-d0-e8"
-      }
-    ],
-    "rank": 132
-  },
-  {
     "name": "Mojtaba Taslimitehrani",
     "total": 1,
     "workshops": [
@@ -8558,27 +8789,6 @@
         "title": "Superconformal QFT in curved spacetime",
         "source": "https://www.lqp2.org/node/1158",
         "entry_id": "w36-d0-e8"
-      }
-    ],
-    "rank": 132
-  },
-  {
-    "name": "M. Trucks",
-    "total": 1,
-    "workshops": [
-      2
-    ],
-    "dates": [
-      "1998-07-03"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0014",
-        "workshop": 2,
-        "date": "1998-07-03",
-        "title": "On quantum statistical mechanics on Robertson-Walker spacetimes",
-        "source": "https://web.archive.org/web/19991009113311/http://www.lqp.uni-goettingen.de:80/events/workshop2-98.ps.gz",
-        "entry_id": "w02-d0-e4"
       }
     ],
     "rank": 132
@@ -8899,6 +9109,27 @@
     "rank": 132
   },
   {
+    "name": "R. Sen",
+    "total": 1,
+    "workshops": [
+      7
+    ],
+    "dates": [
+      "2000-12-01"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0063",
+        "workshop": 7,
+        "date": "2000-12-01",
+        "title": "The incompleteness of microphysics and its implications",
+        "source": "https://web.archive.org/web/20070621170010/http://www.lqp.uni-goettingen.de/events/workshop7-00.prog.ps.gz",
+        "entry_id": "w07-d0-e5"
+      }
+    ],
+    "rank": 132
+  },
+  {
     "name": "Rainer Mühlhoff",
     "total": 1,
     "workshops": [
@@ -9151,22 +9382,22 @@
     "rank": 132
   },
   {
-    "name": "R. Sen",
+    "name": "Ruben Zeitoun",
     "total": 1,
     "workshops": [
-      7
+      48
     ],
     "dates": [
-      "2000-12-01"
+      "2024-06-08"
     ],
     "talks": [
       {
-        "credit_id": "T0063",
-        "workshop": 7,
-        "date": "2000-12-01",
-        "title": "The incompleteness of microphysics and its implications",
-        "source": "https://web.archive.org/web/20070621170010/http://www.lqp.uni-goettingen.de/events/workshop7-00.prog.ps.gz",
-        "entry_id": "w07-d0-e5"
+        "credit_id": "T0535",
+        "workshop": 48,
+        "date": "2024-06-08",
+        "title": "Spectral action and the wave resolvent of compact perturbations of static spacetimes",
+        "source": "https://www.physik.uni-leipzig.de/~lqp48/",
+        "entry_id": "w48-d3-e7"
       }
     ],
     "rank": 132
@@ -9193,25 +9424,24 @@
     "rank": 132
   },
   {
-    "name": "Ruben Zeitoun",
+    "name": "Ryszard Nest",
     "total": 1,
     "workshops": [
-      48
+      33
     ],
     "dates": [
-      "2024-06-08"
+      "2013-11-14"
     ],
     "talks": [
       {
-        "credit_id": "T0535",
-        "workshop": 48,
-        "date": "2024-06-08",
-        "title": "Spectral action and the wave resolvent of compact perturbations of static spacetimes",
-        "source": "https://www.physik.uni-leipzig.de/~lqp48/",
-        "entry_id": "w48-d3-e7"
+        "credit_id": "T0623",
+        "workshop": 33,
+        "date": "2013-11-14",
+        "title": "Index and determinant of n-tuples of commuting operators (joint talk with Colloquium “Mathematische Gesellschaft”)",
+        "source": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+        "entry_id": "w33-d0-e3"
       }
-    ],
-    "rank": 132
+    ]
   },
   {
     "name": "Samuel Rutili",
@@ -9382,27 +9612,6 @@
     "rank": 132
   },
   {
-    "name": "Stefano Viaggiu",
-    "total": 1,
-    "workshops": [
-      43
-    ],
-    "dates": [
-      "2019-02-21"
-    ],
-    "talks": [
-      {
-        "credit_id": "T0437",
-        "workshop": 43,
-        "date": "2019-02-21",
-        "title": "The origin of the cosmological constant: averaging Planckian fluctuations",
-        "source": "https://drive.google.com/file/d/1nLJkskjOiIjmD7ss_c64nrGlULIUWVi9/view",
-        "entry_id": "w43-d1-e5"
-      }
-    ],
-    "rank": 132
-  },
-  {
     "name": "Stefan Waldmann",
     "total": 1,
     "workshops": [
@@ -9419,6 +9628,27 @@
         "title": "Complete positivity of Rieffel's deformation quantization by actions of R^d",
         "source": "https://lqp2.org/lqp1/workshop-23-programm.pdf",
         "entry_id": "w23-d1-e1"
+      }
+    ],
+    "rank": 132
+  },
+  {
+    "name": "Stefano Viaggiu",
+    "total": 1,
+    "workshops": [
+      43
+    ],
+    "dates": [
+      "2019-02-21"
+    ],
+    "talks": [
+      {
+        "credit_id": "T0437",
+        "workshop": 43,
+        "date": "2019-02-21",
+        "title": "The origin of the cosmological constant: averaging Planckian fluctuations",
+        "source": "https://drive.google.com/file/d/1nLJkskjOiIjmD7ss_c64nrGlULIUWVi9/view",
+        "entry_id": "w43-d1-e5"
       }
     ],
     "rank": 132

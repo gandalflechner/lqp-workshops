@@ -1,17 +1,16 @@
 {
-  "archive_sha256": "87fea426c03363b5060246160cf54ab760ed3792b323f6e044e44973b9ffa8ac",
-  "ledger_sha256": "7a3be2ea57bd8546f8c4e89cd600632bef9f87688d2db09a8f8cd4f23f9bac00",
+  "archive_sha256": "ed3cfb1c1218c0cd670a1559dc8673dfebbf18b606be2a65cfe91bdb7abb06a4",
   "archive_copy_identical": true,
   "workshop_numbers_complete": true,
   "unique_entry_ids": true,
-  "talk_slots": 619,
-  "credits": 620,
-  "matched_slots": 619,
+  "talk_slots": 638,
+  "credits": 639,
+  "matched_slots": 638,
   "joint_talk_slots": 1,
   "unmatched_credits": [],
   "missing_math_fragments": [],
   "missing_programmes": [
-    27,
-    33
-  ]
+    27
+  ],
+  "speaker_ranking_sha256": "5266e02c8f87726ceae404a7bada9c90222355f1ee56e49ff62540c2684aea2d"
 }

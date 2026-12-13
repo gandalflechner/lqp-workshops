@@ -7208,21 +7208,371 @@
   {
     "number": 33,
     "source_urls": [
+      "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
       "http://www.theorie.physik.uni-goe.de/~bischoff/LQP33/",
       "https://web.archive.org/web/20150214074029/http://www.theorie.physik.uni-goe.de/~bischoff/LQP33/"
     ],
-    "programme_status": "missing",
+    "programme_status": "recovered",
     "notes": [
-      "Archived original homepage confirms 14–16 November 2013. Organiser Bahns personal list says 15–16, apparently omitting the first day. Only home/index.php/style.css were found in Wayback across the old uni-goe.de and newer uni-goettingen.de hosts; linked program.php was not recovered. The homepage contains daily hours and five invited speakers but no complete talk timetable. Both web-search engines and sampled historical Common Crawl indexes yielded no recoverable programme.",
-      "Only explicitly printed start/end times are included. Empty time fields mean no time was printed, not a missing scheduled activity."
+      "Original programme PDF supplied by Gandalf Lechner on 13 December 2026; transcribed in full. Confirms all three days, 14–16 November 2013.",
+      "19 scientific talks and one LQP2 team presentation. The website presentation is retained as an administrative session, excluded from scientific talk and speaker counts.",
+      "No abstracts are printed. Dinner has no printed end time."
     ],
-    "days": [],
+    "days": [
+      {
+        "date": "2013-11-14",
+        "label": "Thursday, 14 November 2013",
+        "venue": "University of Göttingen, Mathematics Department, Maximum, Bunsenstr. 3–5",
+        "entries": [
+          {
+            "time": "14:15 - 15:15",
+            "start": "14:15",
+            "end": "15:15",
+            "kind": "talk",
+            "speaker": "Christian Jäkel",
+            "title": "On the Construction of Two-dimensional Models in Local Quantum Physics",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d0-e0"
+          },
+          {
+            "time": "15:15 - 16:15",
+            "start": "15:15",
+            "end": "16:15",
+            "kind": "talk",
+            "speaker": "Christoph Schweigert",
+            "title": "Surface defects in topological field theories: construction, classification and applications",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d0-e1"
+          },
+          {
+            "time": "16:15 - 16:45",
+            "start": "16:15",
+            "end": "16:45",
+            "kind": "break",
+            "speaker": "",
+            "title": "Coffee break",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d0-e2"
+          },
+          {
+            "time": "16:45 - 17:45",
+            "start": "16:45",
+            "end": "17:45",
+            "kind": "talk",
+            "speaker": "Ryszard Nest",
+            "title": "Index and determinant of n-tuples of commuting operators (joint talk with Colloquium “Mathematische Gesellschaft”)",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d0-e3"
+          },
+          {
+            "time": "17:45 - 18:45",
+            "start": "17:45",
+            "end": "18:45",
+            "kind": "talk",
+            "speaker": "Christian Gérard",
+            "title": "Hawking effect for a toy model of interacting fermions",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d0-e4"
+          }
+        ]
+      },
+      {
+        "date": "2013-11-15",
+        "label": "Friday, 15 November 2013",
+        "venue": "University of Göttingen, Mathematics Department, Maximum, Bunsenstr. 3–5",
+        "entries": [
+          {
+            "time": "09:00 - 10:00",
+            "start": "09:00",
+            "end": "10:00",
+            "kind": "talk",
+            "speaker": "Detlev Buchholz",
+            "title": "How Time Cures Infrared Problems",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d1-e0"
+          },
+          {
+            "time": "10:10 - 10:50",
+            "start": "10:10",
+            "end": "10:50",
+            "kind": "talk",
+            "speaker": "Giuseppe Ruzzi",
+            "title": "Causal nets and QED representations",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d1-e1"
+          },
+          {
+            "time": "10:50 - 11:30",
+            "start": "10:50",
+            "end": "11:30",
+            "kind": "talk",
+            "speaker": "Daniela Cadamuro",
+            "title": "A Quantum Energy Inequality for the Massive Ising Model",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d1-e2"
+          },
+          {
+            "time": "11:30 - 12:00",
+            "start": "11:30",
+            "end": "12:00",
+            "kind": "break",
+            "speaker": "",
+            "title": "Coffee break",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d1-e3"
+          },
+          {
+            "time": "12:00 - 12:40",
+            "start": "12:00",
+            "end": "12:40",
+            "kind": "talk",
+            "speaker": "Christian Pfeifer",
+            "title": "The Finsler spacetime framework",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d1-e4"
+          },
+          {
+            "time": "12:40 - 13:20",
+            "start": "12:40",
+            "end": "13:20",
+            "kind": "talk",
+            "speaker": "Manuel Hohmann",
+            "title": "Extensions of Lorentzian spacetime geometry: From Finsler to Cartan and vice versa",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d1-e5"
+          },
+          {
+            "time": "13:20 - 15:00",
+            "start": "13:20",
+            "end": "15:00",
+            "kind": "social",
+            "speaker": "",
+            "title": "Lunch break",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d1-e6"
+          },
+          {
+            "time": "15:00 - 15:40",
+            "start": "15:00",
+            "end": "15:40",
+            "kind": "talk",
+            "speaker": "Andreas Andersson",
+            "title": "Operator deformations in quantum measurement theory",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d1-e7"
+          },
+          {
+            "time": "15:40 - 16:20",
+            "start": "15:40",
+            "end": "16:20",
+            "kind": "talk",
+            "speaker": "Albert Much",
+            "title": "Gravity effects from Deformation theory",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d1-e8"
+          },
+          {
+            "time": "16:20 - 16:35",
+            "start": "16:20",
+            "end": "16:35",
+            "kind": "admin",
+            "speaker": "LQP2 Team",
+            "title": "Presentation: lqp2.org",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d1-e9"
+          },
+          {
+            "time": "16:35 - 17:05",
+            "start": "16:35",
+            "end": "17:05",
+            "kind": "break",
+            "speaker": "",
+            "title": "Coffee break",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d1-e10"
+          },
+          {
+            "time": "17:05 - 17:45",
+            "start": "17:05",
+            "end": "17:45",
+            "kind": "talk",
+            "speaker": "Igor Khavkine",
+            "title": "Covariant phase space symplectic form and Peierls inversion formula in the presence of constraints and gauge",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d1-e11"
+          },
+          {
+            "time": "17:45 - 18:25",
+            "start": "17:45",
+            "end": "18:25",
+            "kind": "talk",
+            "speaker": "Alexander Schenkel",
+            "title": "Topological aspects of Abelian quantum gauge theories",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d1-e12"
+          },
+          {
+            "time": "19:00",
+            "start": "19:00",
+            "end": "",
+            "kind": "social",
+            "speaker": "",
+            "title": "Dinner: Kartoffelhaus",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d1-e13"
+          }
+        ]
+      },
+      {
+        "date": "2013-11-16",
+        "label": "Saturday, 16 November 2013",
+        "venue": "University of Göttingen, Mathematics Department, Maximum, Bunsenstr. 3–5",
+        "entries": [
+          {
+            "time": "09:00 - 09:40",
+            "start": "09:00",
+            "end": "09:40",
+            "kind": "talk",
+            "speaker": "Michal Eckstein",
+            "title": "Exact heat kernel and exact spectral action",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d2-e0"
+          },
+          {
+            "time": "09:40 - 10:20",
+            "start": "09:40",
+            "end": "10:20",
+            "kind": "talk",
+            "speaker": "Wojciech Dybalski",
+            "title": "A criterion for asymptotic completeness in local relativistic QFT",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d2-e1"
+          },
+          {
+            "time": "10:20 - 10:50",
+            "start": "10:20",
+            "end": "10:50",
+            "kind": "break",
+            "speaker": "",
+            "title": "Coffee break",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d2-e2"
+          },
+          {
+            "time": "10:50 - 11:30",
+            "start": "10:50",
+            "end": "11:30",
+            "kind": "talk",
+            "speaker": "Alexander Stottmeister",
+            "title": "Structural aspects of loop quantum gravity from an algebraic perspective",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d2-e3"
+          },
+          {
+            "time": "11:30 - 12:10",
+            "start": "11:30",
+            "end": "12:10",
+            "kind": "talk",
+            "speaker": "Jan Schlemmer",
+            "title": "Thermal states on Moyal-Weyl spacetime",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d2-e4"
+          },
+          {
+            "time": "12:10 - 14:00",
+            "start": "12:10",
+            "end": "14:00",
+            "kind": "social",
+            "speaker": "",
+            "title": "Lunch Karstadt",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d2-e5"
+          },
+          {
+            "time": "14:00 - 14:40",
+            "start": "14:00",
+            "end": "14:40",
+            "kind": "talk",
+            "speaker": "Nicolas Franco",
+            "title": "Causal Structure in Noncommutative Geometry",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d2-e6"
+          },
+          {
+            "time": "14:40 - 15:20",
+            "start": "14:40",
+            "end": "15:20",
+            "kind": "talk",
+            "speaker": "Koen van den Dungen",
+            "title": "Noncommutative Lorentzian manifolds",
+            "abstract": "",
+            "source_url": "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf",
+            "notes": "",
+            "id": "w33-d2-e7"
+          }
+        ]
+      }
+    ],
     "city": "Göttingen",
     "start": "2013-11-14",
     "end": "2013-11-16",
     "venue": "University of Göttingen, Mathematics Department, Maximum, Bunsenstr. 3–5",
     "event_url": "https://lqp2.org/node/911",
-    "programme_urls": [],
+    "programme_urls": [
+      "https://gandalflechner.github.io/lqp-workshops/downloads/originals/LQP-33-original.pdf"
+    ],
     "website_urls": [
       "http://www.theorie.physik.uni-goe.de/~bischoff/LQP33/"
     ],

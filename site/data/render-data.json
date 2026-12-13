@@ -5802,5 +5802,180 @@
     "speakers": [
       "András László"
     ]
+  },
+  "w33-d0-e0": {
+    "title_html": "On the Construction of Two-dimensional Models in Local Quantum Physics",
+    "abstract_html": "",
+    "speakers": [
+      "Christian Jäkel"
+    ]
+  },
+  "w33-d0-e1": {
+    "title_html": "Surface defects in topological field theories: construction, classification and applications",
+    "abstract_html": "",
+    "speakers": [
+      "Christoph Schweigert"
+    ]
+  },
+  "w33-d0-e2": {
+    "title_html": "Coffee break",
+    "abstract_html": "",
+    "speakers": []
+  },
+  "w33-d0-e3": {
+    "title_html": "Index and determinant of n-tuples of commuting operators (joint talk with Colloquium “Mathematische Gesellschaft”)",
+    "abstract_html": "",
+    "speakers": [
+      "Ryszard Nest"
+    ]
+  },
+  "w33-d0-e4": {
+    "title_html": "Hawking effect for a toy model of interacting fermions",
+    "abstract_html": "",
+    "speakers": [
+      "Christian Gérard"
+    ]
+  },
+  "w33-d1-e0": {
+    "title_html": "How Time Cures Infrared Problems",
+    "abstract_html": "",
+    "speakers": [
+      "Detlev Buchholz"
+    ]
+  },
+  "w33-d1-e1": {
+    "title_html": "Causal nets and QED representations",
+    "abstract_html": "",
+    "speakers": [
+      "Giuseppe Ruzzi"
+    ]
+  },
+  "w33-d1-e2": {
+    "title_html": "A Quantum Energy Inequality for the Massive Ising Model",
+    "abstract_html": "",
+    "speakers": [
+      "Daniela Cadamuro"
+    ]
+  },
+  "w33-d1-e3": {
+    "title_html": "Coffee break",
+    "abstract_html": "",
+    "speakers": []
+  },
+  "w33-d1-e4": {
+    "title_html": "The Finsler spacetime framework",
+    "abstract_html": "",
+    "speakers": [
+      "Christian Pfeifer"
+    ]
+  },
+  "w33-d1-e5": {
+    "title_html": "Extensions of Lorentzian spacetime geometry: From Finsler to Cartan and vice versa",
+    "abstract_html": "",
+    "speakers": [
+      "Manuel Hohmann"
+    ]
+  },
+  "w33-d1-e6": {
+    "title_html": "Lunch break",
+    "abstract_html": "",
+    "speakers": []
+  },
+  "w33-d1-e7": {
+    "title_html": "Operator deformations in quantum measurement theory",
+    "abstract_html": "",
+    "speakers": [
+      "Andreas Andersson"
+    ]
+  },
+  "w33-d1-e8": {
+    "title_html": "Gravity effects from Deformation theory",
+    "abstract_html": "",
+    "speakers": [
+      "Albert Much"
+    ]
+  },
+  "w33-d1-e9": {
+    "title_html": "LQP2 Team — Presentation: lqp2.org",
+    "abstract_html": "",
+    "speakers": [
+      "LQP2 Team"
+    ]
+  },
+  "w33-d1-e10": {
+    "title_html": "Coffee break",
+    "abstract_html": "",
+    "speakers": []
+  },
+  "w33-d1-e11": {
+    "title_html": "Covariant phase space symplectic form and Peierls inversion formula in the presence of constraints and gauge",
+    "abstract_html": "",
+    "speakers": [
+      "Igor Khavkine"
+    ]
+  },
+  "w33-d1-e12": {
+    "title_html": "Topological aspects of Abelian quantum gauge theories",
+    "abstract_html": "",
+    "speakers": [
+      "Alexander Schenkel"
+    ]
+  },
+  "w33-d1-e13": {
+    "title_html": "Dinner: Kartoffelhaus",
+    "abstract_html": "",
+    "speakers": []
+  },
+  "w33-d2-e0": {
+    "title_html": "Exact heat kernel and exact spectral action",
+    "abstract_html": "",
+    "speakers": [
+      "Michał Eckstein"
+    ]
+  },
+  "w33-d2-e1": {
+    "title_html": "A criterion for asymptotic completeness in local relativistic QFT",
+    "abstract_html": "",
+    "speakers": [
+      "Wojciech Dybalski"
+    ]
+  },
+  "w33-d2-e2": {
+    "title_html": "Coffee break",
+    "abstract_html": "",
+    "speakers": []
+  },
+  "w33-d2-e3": {
+    "title_html": "Structural aspects of loop quantum gravity from an algebraic perspective",
+    "abstract_html": "",
+    "speakers": [
+      "Alexander Stottmeister"
+    ]
+  },
+  "w33-d2-e4": {
+    "title_html": "Thermal states on Moyal-Weyl spacetime",
+    "abstract_html": "",
+    "speakers": [
+      "Jan Schlemmer"
+    ]
+  },
+  "w33-d2-e5": {
+    "title_html": "Lunch Karstadt",
+    "abstract_html": "",
+    "speakers": []
+  },
+  "w33-d2-e6": {
+    "title_html": "Causal Structure in Noncommutative Geometry",
+    "abstract_html": "",
+    "speakers": [
+      "Nicolas Franco"
+    ]
+  },
+  "w33-d2-e7": {
+    "title_html": "Noncommutative Lorentzian manifolds",
+    "abstract_html": "",
+    "speakers": [
+      "Koen van den Dungen"
+    ]
   }
 }

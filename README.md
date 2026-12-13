@@ -3,8 +3,8 @@
 **[Open the workshop archive](https://gandalflechner.github.io/lqp-workshops/)**
 
 A compact history of the Local Quantum Physics workshops: venues, dates and programmes.
-The archive covers 53 workshops, with 51 recovered programmes and 619 scheduled talks.
-Programmes for workshops 27 and 33 remain missing. Cardiff's online workshop is
+The archive covers 53 workshops, with 52 recovered programmes and 638 scheduled talks.
+The programme for workshop 27 remains missing. Cardiff's online workshop is
 counted as Cardiff (virtual), and associated days are included in each workshop.
 
 ## Website

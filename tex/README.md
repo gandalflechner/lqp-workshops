@@ -17,7 +17,7 @@ filenames. `cover.tex` contains the introduction and workshop announcements.
 `frontmatter.tex` contains the chronology and statistics. `venue-map.tex` and
 `assets/workshop-venues.pdf` provide the printable map and linked city index.
 
-Both history editions include all 619 documented talks in chronological
+Both history editions include all 638 documented talks in chronological
 programmes. The complete edition also includes the recovered abstracts.
 
 ## Change the look
@@ -56,9 +56,9 @@ editing those files unless you intend to regenerate them. It does not overwrite 
 `theme.tex` or `lqp-style.sty`.
 
 Each workshop is treated as one combined programme, including associated
-scientific sessions. Workshop 45 is Cardiff (virtual). The 51 recovered
-programmes contain 619 talk slots and 620 speaker credits; the joint talk in
-LQP49 has two speakers. Workshops 27 and 33 remain explicitly marked as missing.
+scientific sessions. Workshop 45 is Cardiff (virtual). The 52 recovered
+programmes contain 638 talk slots and 639 speaker credits; the joint talk in
+LQP49 has two speakers. Workshop 27 remains explicitly marked as missing.
 The optional pre-workshop dinner in LQP46 is included and labelled as such.
 
 The longest joint festival is allowed two pages; ordinary programmes fit one
