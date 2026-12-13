@@ -2,7 +2,9 @@
 
 Edit beneath the ## keys; keep these keys unchanged. For body sections use
 blank lines for paragraphs, ### for headings, - for lists, and [label](URL)
-for links. Exact dates, venue, registration and programme are not confirmed.
+for links. Under organisers-list, add one bullet per organiser, for example:
+- [Name](https://profile-url) — Affiliation
+Exact dates, venue, registration and programme are not confirmed.
 
 ## home-title
 
@@ -95,3 +97,11 @@ Part of the LQP series
 ## series-description
 
 Programmes, speakers and venues from the workshops since 1997.
+
+## organisers-title
+
+Organisers
+
+## organisers-list
+
+- To be announced.

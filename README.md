@@ -88,7 +88,9 @@ Paper, event, job and person records remain in `preview.js`. The former `front-p
 
 Published at https://gandalflechner.github.io/lqp-workshops/lqp54/. Edit
 [`site/lqp54/site-text.md`](site/lqp54/site-text.md) for the conference copy,
-programme and practical information. Commit to main to publish. The site uses
+programme and practical information. The `organisers-list` section takes one
+`- Name — affiliation` bullet per organiser, with optional `[Name](https://profile-url)`
+links. Commit to main to publish. The site uses
 the shared LQP2 fonts, logo, palette and system-default dark/light mode.
 
 Only Erlangen and spring 2027 are currently announced; do not replace the
