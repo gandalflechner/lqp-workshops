@@ -2068,6 +2068,23 @@ document.addEventListener('keydown',event=>{
   event.preventDefault();focusGlobalSearch();
  }
 });
+function navigateMainMenu(event){
+ if(!['ArrowLeft','ArrowRight'].includes(event.key)||event.defaultPrevented||event.isComposing||event.altKey||event.ctrlKey||event.metaKey||event.shiftKey)return;
+ if(document.querySelector('dialog[open]'))return;
+ const target=event.target;
+ if(target.closest('input,textarea,select,button,[contenteditable]:not([contenteditable="false"]),[role="textbox"],[role="slider"],[role="button"],.interactive-map'))return;
+ const links=[...document.querySelectorAll('.navigation nav a')];
+ const focused=target.closest('a');
+ if(focused&&!links.includes(focused))return;
+ if(!links.length)return;
+ let index=links.indexOf(document.activeElement);
+ if(index<0)index=Math.max(0,links.findIndex(link=>link.getAttribute('aria-current')==='page'));
+ const next=(index+(event.key==='ArrowRight'?1:-1)+links.length)%links.length;
+ event.preventDefault();
+ links[next].focus({preventScroll:true});
+ links[next].scrollIntoView({block:'nearest',inline:'nearest',behavior:'instant'});
+}
+document.addEventListener('keydown',navigateMainMenu);
 searchToggle.setAttribute('aria-keyshortcuts','Control+k Meta+k');
 searchToggle.title='Search (Ctrl+K / ⌘K)';
 globalSearch.title='Search (Ctrl+K / ⌘K)';
