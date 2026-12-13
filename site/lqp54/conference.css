@@ -20,3 +20,6 @@
 
 .apply-talk{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:11px 16px;background:#397f78;color:#fff;border:1px solid #397f78;border-radius:2px;font:700 16px/1.5 Plex,Arial,sans-serif;cursor:pointer}.apply-talk:hover{background:#306d67;border-color:#306d67}.workshop-navigation .apply-talk{margin-left:auto}.conference-layout .panel .apply-talk{width:100%;margin-top:5px;color:#fff;font-size:16px;text-decoration:none;padding:11px 16px}
 @media(max-width:700px){.workshop-navigation .apply-talk{margin-left:0;flex-basis:100%}}
+
+/* Optional shallow overview image: titles and controls stay outside the photo. */
+.conference-banner{margin:24px 0 0}.conference-banner img{display:block;width:100%;height:clamp(150px,22vw,280px);object-fit:cover;object-position:center;border-radius:4px}.conference-banner figcaption{margin-top:8px;color:var(--muted);font:13px/1.5 Plex,Arial,sans-serif}.conference-banner figcaption a{color:inherit}

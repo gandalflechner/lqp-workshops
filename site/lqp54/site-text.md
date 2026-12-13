@@ -6,6 +6,12 @@ for links. Under organisers-list, add one bullet per organiser, for example:
 - [Name](https://profile-url) — Affiliation
 Exact dates, venue, registration and programme are not confirmed.
 
+Optional overview banner: upload a picture into site/lqp54/images/ and enter
+its relative path under header-image (for example images/erlangen.jpg).
+Leave header-image empty to hide it. Add a description under header-image-alt;
+caption and credit are optional. Credit supports [Photographer](https://URL).
+Use a wide picture; the banner crops its centre to fit smaller screens.
+
 ## home-title
 
 LQP54
@@ -125,3 +131,11 @@ Applications to give a talk are not available yet. Please check back later for d
 ## apply-talk-close
 
 Got it
+
+## header-image
+
+## header-image-alt
+
+## header-caption
+
+## header-credit
