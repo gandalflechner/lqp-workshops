@@ -18,7 +18,9 @@ Crossroads
 
 ## subtitle
 
-LQP2 is an international platform for information exchange among scientists working on mathematical, conceptual, and constructive problems in local relativistic quantum physics.
+LQP2 is an international platform for information exchange among scientists working on mathematical, conceptual, and constructive problems in local quantum physics. Members can add content (articles, books, conference/job announcements).
+
+
 
 ## preview-label
 
@@ -30,7 +32,7 @@ Representative content from LQP2 · not a live database
 
 ## introduction
 
-This website gathers information about various LQP (local quantum physics) related items. Members can add content (articles, books, conference/job announcements).
+<!-- This website gathers information about various LQP (local quantum physics) related items. Members can add content (articles, books, conference/job announcements). -->
 
 ## contribute-button
 
