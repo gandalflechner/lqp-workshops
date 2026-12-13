@@ -80,3 +80,5 @@ aside .panel h2{font-family:Plex,Arial,sans-serif;font-size:23px;font-weight:700
 @media(max-width:700px){.people-column-labels{display:none}.person-row{grid-template-columns:minmax(0,1fr) auto;gap:3px 14px}.person-row strong,.person-affiliation{grid-column:1/-1}.person-email{grid-column:1}.person-homepage{grid-column:2}.person-email,.person-homepage{margin-top:3px}}
 
 .paper-publication{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}.paper-publication>.paper-arxiv{font-size:14px;white-space:nowrap}.profile-references>.profile-publication{white-space:normal}
+
+.person-status{display:block;font:500 12px/1.6 Plex,Arial,sans-serif;color:var(--muted);margin-top:3px}.person-status.memorial{color:var(--teal)}.person-profile>.person-status{font-size:16px}.alumni-note,.memorial-note{font:14px/1.6 Plex,Arial,sans-serif;color:var(--muted)}

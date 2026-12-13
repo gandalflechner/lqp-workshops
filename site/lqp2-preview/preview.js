@@ -777,16 +777,235 @@ const people=[
   "London",
   "King’s College London",
   "Kontou"
+ ],
+ [
+  "Orchidea Maria Lecian",
+  "Rome",
+  "Sapienza Università di Roma",
+  "Lecian"
+ ],
+ [
+  "Hansjörg Roos",
+  "Göttingen",
+  "Universität Göttingen",
+  "Roos"
+ ],
+ [
+  "Chrysovalantis Stergiou",
+  "Athens",
+  "American College of Greece",
+  "Stergiou"
+ ],
+ [
+  "Sébastien Breteaux",
+  "Metz",
+  "Université de Lorraine",
+  "Breteaux"
+ ],
+ [
+  "Helmut Reeh",
+  "Göttingen",
+  "Universität Göttingen (retired)",
+  "Reeh"
+ ],
+ [
+  "Felix Tippner",
+  "Freiburg",
+  "Universität Freiburg",
+  "Tippner"
+ ],
+ [
+  "Christoph Minz",
+  "Hannover",
+  "Leibniz Universität Hannover",
+  "Minz"
+ ],
+ [
+  "Reinhard F. Werner",
+  "Hannover",
+  "Leibniz Universität Hannover (emeritus)",
+  "Werner"
+ ],
+ [
+  "Holger Gies",
+  "Jena",
+  "Friedrich-Schiller-Universität Jena",
+  "Gies"
+ ],
+ [
+  "Andrzej Sitarz",
+  "Kraków",
+  "Jagiellonian University",
+  "Sitarz"
+ ],
+ [
+  "Robin Hillier",
+  "Lancaster",
+  "Lancaster University",
+  "Hillier"
+ ],
+ [
+  "Gerald A. Goldin",
+  "New Brunswick",
+  "Rutgers University",
+  "Goldin"
+ ],
+ [
+  "Simon Saunders",
+  "Oxford",
+  "University of Oxford",
+  "Saunders"
+ ],
+ [
+  "Florian Hanisch",
+  "Potsdam",
+  "Universität Potsdam",
+  "Hanisch"
+ ],
+ [
+  "Onirban Islam",
+  "Potsdam",
+  "Universität Potsdam",
+  "Islam"
+ ],
+ [
+  "Pedro Lauridsen Ribeiro",
+  "Santo André",
+  "Universidade Federal do ABC",
+  "Ribeiro"
+ ],
+ [
+  "Nevena Ilieva",
+  "Sofia",
+  "IICT, Bulgarian Academy of Sciences",
+  "Ilieva"
+ ],
+ [
+  "Manuel Hohmann",
+  "Tartu",
+  "University of Tartu",
+  "Hohmann"
+ ],
+ [
+  "Hanno Gottschalk",
+  "Berlin",
+  "Technische Universität Berlin",
+  "Gottschalk"
+ ],
+ [
+  "Stefan Waldmann",
+  "Würzburg",
+  "Universität Würzburg",
+  "Waldmann"
+ ],
+ [
+  "Peter Morgan",
+  "New Haven",
+  "Yale University",
+  "Morgan"
+ ],
+ [
+  "Eli Hawkins",
+  "York",
+  "University of York",
+  "Hawkins"
+ ],
+ [
+  "Atsushi Higuchi",
+  "York",
+  "University of York",
+  "Higuchi"
+ ],
+ [
+  "Jürg Fröhlich",
+  "Zurich",
+  "ETH Zürich",
+  "Fröhlich"
+ ],
+ [
+  "Zhirayr Avetisyan",
+  "Ghent",
+  "Ghent University",
+  "Avetisyan"
+ ],
+ [
+  "Michał Eckstein",
+  "Kraków",
+  "Jagiellonian University",
+  "Eckstein"
+ ],
+ [
+  "Henri Epstein",
+  "Bures-sur-Yvette",
+  "IHÉS",
+  "Epstein"
+ ],
+ [
+  "Walter Thirring",
+  "Vienna",
+  "Universität Wien",
+  "Thirring"
+ ],
+ [
+  "John E. Roberts",
+  "Rome",
+  "Università di Roma Tor Vergata",
+  "Roberts"
+ ],
+ [
+  "Robert Schrader",
+  "Berlin",
+  "Freie Universität Berlin",
+  "Schrader"
+ ],
+ [
+  "Günter Scharf",
+  "Zurich",
+  "Universität Zürich",
+  "Scharf"
+ ],
+ [
+  "Huzihiro Araki",
+  "Kyoto",
+  "RIMS, Kyoto University",
+  "Araki"
+ ],
+ [
+  "Jacques Bros",
+  "Saclay",
+  "CEA, Institut de Physique Théorique",
+  "Bros"
+ ],
+ [
+  "Sergio Doplicher",
+  "Rome",
+  "Sapienza Università di Roma",
+  "Doplicher"
+ ],
+ [
+  "Christian Köhler",
+  "Göttingen",
+  "GWDG",
+  "Köhler"
+ ],
+ [
+  "Jan Schlemmer",
+  "Weingarten",
+  "RWU Hochschule Ravensburg-Weingarten",
+  "Schlemmer"
  ]
 ].sort((a,b)=>(a[1]||'zz').localeCompare(b[1]||'zz','en')||a[3].localeCompare(b[3],'en'));
 const normaliseSearch=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+function personMetadata(name){return personProfiles[name]||Object.entries(personProfiles).find(([key])=>normaliseSearch(key)===normaliseSearch(name))?.[1]||{}}
+function isAlumnus(name){return ['former-member','in-memoriam'].includes(personMetadata(name).status)}
+function personStatus(name){const profile=personMetadata(name);return profile.status==='in-memoriam'?`<span class="person-status memorial">In memoriam${profile.lifeDates?' · '+escapeText(profile.lifeDates):''}</span>`:profile.status==='former-member'?'<span class="person-status">Former member</span>':''}
 function peopleGroups(query='',selectedCity='') {
  const terms=normaliseSearch(query).trim().split(/\s+/).filter(Boolean);
  const found=people.filter(p=>selectedCity?p[1]===selectedCity:terms.every(t=>normaliseSearch(p.slice(0,3).join(' ')).includes(t)));
- const grouped=new Map();found.forEach(p=>{const city=p[1]||'Location not listed';if(!grouped.has(city))grouped.set(city,[]);grouped.get(city).push(p)});
- document.querySelector('#people-count').textContent=`${found.length} of ${people.length} people · ${grouped.size} location groups`;
+ const grouped=new Map();found.forEach(p=>{const city=isAlumnus(p[0])?'Alumni':p[1]||'Location not listed';if(!grouped.has(city))grouped.set(city,[]);grouped.get(city).push(p)});
+ document.querySelector('#people-count').textContent=`${found.length} of ${people.length} people · ${[...grouped.keys()].filter(k=>k!=='Alumni').length} location groups`;
  document.querySelector('#people-clear').hidden=!query;
- return [...grouped].map(([city,rows])=>`<section class="people-group"><h2>${escapeText(city)}</h2><div class="people-column-labels" aria-hidden="true"><span>Name</span><span>Affiliation</span><span>Email</span><span>Homepage</span></div><ul>${rows.map(([name,,institution])=>{const homepage=personHomepage(name),email=personEmail(name);return `<li class="person-row"><strong><a href="${personURL(name)}">${escapeText(name)}</a></strong><span class="person-affiliation">${escapeText(institution)}</span><span class="person-email">${email?`<a href="mailto:${escapeText(email)}" aria-label="Email ${escapeText(name)}">${escapeText(email)}</a>`:'<span class="person-unset" aria-label="No email provided">—</span>'}</span><span class="person-homepage">${homepage?`<a href="${escapeText(homepage)}" aria-label="Homepage of ${escapeText(name)}">Homepage ↗</a>`:'<span class="person-unset" aria-label="No homepage provided">—</span>'}</span></li>`}).join('')}</ul></section>`).join('')||'<p class="empty">No people match this search. Try a name, city or institution.</p>';
+ return [...grouped].sort(([a],[b])=>a==='Alumni'?1:b==='Alumni'?-1:a.localeCompare(b,'en')).map(([city,rows])=>`<section class="people-group"><h2>${escapeText(city)}</h2>${city==='Alumni'?'<p class="alumni-note">Former community members and colleagues remembered in memoriam. Memorial affiliations are historical.</p>':''}<div class="people-column-labels" aria-hidden="true"><span>Name</span><span>Affiliation</span><span>Email</span><span>Homepage</span></div><ul>${rows.slice().sort((a,b)=>a[3].localeCompare(b[3],'en')).map(([name,,institution])=>{const homepage=personHomepage(name),email=personEmail(name);return `<li class="person-row"><strong><a href="${personURL(name)}">${escapeText(name)}</a>${personStatus(name)}</strong><span class="person-affiliation">${escapeText(institution)}</span><span class="person-email">${email?`<a href="mailto:${escapeText(email)}" aria-label="Email ${escapeText(name)}">${escapeText(email)}</a>`:'<span class="person-unset" aria-label="No email provided">—</span>'}</span><span class="person-homepage">${homepage?`<a href="${escapeText(homepage)}" target="_blank" rel="noopener noreferrer" aria-label="Homepage of ${escapeText(name)}">Homepage ↗</a>`:'<span class="person-unset" aria-label="No homepage provided">—</span>'}</span></li>`}).join('')}</ul></section>`).join('')||'<p class="empty">No people match this search. Try a name, city or institution.</p>';
 }
 
 let workshopTalks=[], workshopTalkState='loading';
@@ -844,7 +1063,7 @@ function personPage(name){
  const person=people.find(p=>normaliseSearch(p[0])===normaliseSearch(name)),homepage=personHomepage(name);
  const authored=papers.filter(p=>authorNames(p).some(a=>normaliseSearch(a)===normaliseSearch(name)));
  const spoken=workshopTalks.filter(t=>t.speakers.some(a=>normaliseSearch(a)===normaliseSearch(name))).sort((a,b)=>(b.date||'').localeCompare(a.date||''));
- return heading(escapeText(name),person?escapeText(person[2]+' · '+person[1]):copy('person-fallback-description'))+`<div class="person-profile"><div class="profile-toolbar">${homepage?`<a class="profile-homepage" href="${escapeText(homepage)}">${copy('person-homepage-label')} <span aria-hidden="true">↗</span></a>`:''}<a class="profile-directory" href="#people">${copy('person-directory-link')} →</a></div>${person?'':`<p class="muted">${copy('person-affiliation-missing')}</p>`}<section aria-labelledby="profile-papers-title"><div class="section-title profile-section-title"><h2 id="profile-papers-title">${copy('person-papers-title')} <span class="profile-count">${authored.length}</span></h2><span class="profile-section-note">${copy('person-papers-note')}</span></div>${authored.length?profilePaperRows(authored):`<p class="profile-empty">${copy('person-no-papers')}</p>`}</section><section class="profile-talks" aria-labelledby="profile-talks-title"><div class="section-title profile-section-title"><h2 id="profile-talks-title">${copy('person-talks-title')} <span class="profile-count">${spoken.length}</span></h2></div>${spoken.length?profileTalkRows(spoken):`<p class="profile-empty">${workshopTalkState==='loading'?copy('person-talks-loading'):copy('person-no-talks')}</p>`}</section></div>`;
+ return heading(escapeText(name),person?escapeText(person[2]+' · '+person[1]):copy('person-fallback-description'))+`<div class="person-profile">${personStatus(name)}${personMetadata(name).status==='in-memoriam'?`<p class="memorial-note">Historical affiliation · <a href="${escapeText(personMetadata(name).memorialUrl)}">Remembrance ↗</a></p>`:''}<div class="profile-toolbar">${homepage?`<a class="profile-homepage" href="${escapeText(homepage)}" target="_blank" rel="noopener noreferrer">${copy('person-homepage-label')} <span aria-hidden="true">↗</span></a>`:''}<a class="profile-directory" href="#people">${copy('person-directory-link')} →</a></div>${person?'':`<p class="muted">${copy('person-affiliation-missing')}</p>`}<section aria-labelledby="profile-papers-title"><div class="section-title profile-section-title"><h2 id="profile-papers-title">${copy('person-papers-title')} <span class="profile-count">${authored.length}</span></h2><span class="profile-section-note">${copy('person-papers-note')}</span></div>${authored.length?profilePaperRows(authored):`<p class="profile-empty">${copy('person-no-papers')}</p>`}</section><section class="profile-talks" aria-labelledby="profile-talks-title"><div class="section-title profile-section-title"><h2 id="profile-talks-title">${copy('person-talks-title')} <span class="profile-count">${spoken.length}</span></h2></div>${spoken.length?profileTalkRows(spoken):`<p class="profile-empty">${workshopTalkState==='loading'?copy('person-talks-loading'):copy('person-no-talks')}</p>`}</section></div>`;
 }
 function globalResults(query){
  const terms=normaliseSearch(query).trim().split(/\s+/).filter(Boolean);
@@ -883,7 +1102,7 @@ else if(route==='people')html=heading(copy('people-page-title'),copy('people-pag
 else if(route==='bibliography')html=heading(copy('bibliography-page-title'),copy('bibliography-page-description'))+`<div class="listing"><article class="entry"><span class="eyebrow">Foundations</span><h2>Local Quantum Physics</h2><p>Fields, Particles, Algebras</p><p class="authors">Rudolf Haag · second edition · Springer, 1996</p><p class="muted">${copy('bibliography-note')}</p></article></div>`;
 else if(route==='about')html=heading(copy('about-page-title'),copy('about-page-description'))+`<div class="columns about-layout"><article class="about-copy">${richCopy('about-body')}</article><aside aria-label="Website help"><section class="panel"><h2>${copy('about-documentation-title')}</h2><p>${copy('about-documentation-description')}</p>${inlineCopy(siteText['about-documentation-link'])}</section><section class="panel green"><h2>${copy('about-contact-title')}</h2><p>${copy('about-contact-description')}</p>${inlineCopy(siteText['about-contact-link'])}<p class="about-contact-note">${copy('about-contact-note')}</p></section></aside></div>`;
 else {location.hash='home';return}
-document.querySelector('#header-search-host').append(document.querySelector('#global-search-widget'));document.querySelector('main').innerHTML=html;placeGlobalSearch(route,fragment);const peopleSearch=document.querySelector('#people-search');if(peopleSearch){peopleSearch.value=new URLSearchParams(fragment.split('?')[1]||'').get('q')||'';let map,selectedCity='';const update=()=>{document.querySelector('#people-results').innerHTML=peopleGroups(peopleSearch.value,selectedCity);map?.setQuery(peopleSearch.value,selectedCity)};peopleSearch.oninput=()=>{selectedCity='';update()};document.querySelector('#people-clear').onclick=()=>{selectedCity='';peopleSearch.value='';update();peopleSearch.focus()};update();map=mountPeopleMap(document.querySelector('#people-map'),people,city=>{selectedCity=city;peopleSearch.value=city;update();document.querySelector('.people-toolbar').scrollIntoView({behavior:'smooth',block:'start'})});map.setQuery(peopleSearch.value)}document.querySelectorAll('[data-demo]').forEach(b=>b.onclick=demo);mountNewsFeed();const search=document.querySelector('#search');if(search)search.oninput=()=>{const terms=normaliseSearch(search.value).trim().split(/\s+/).filter(Boolean);document.querySelector('#results').innerHTML=paperRows(authorPapers.filter(p=>{const text=normaliseSearch(paperSearchText(p));return terms.every(term=>text.includes(term))}))};document.title=(route==='home'?'LQP2':route.startsWith('paper-')?'Paper':route[0].toUpperCase()+route.slice(1))+' · Design preview';window.scrollTo(0,0)}window.addEventListener('hashchange',render);
+document.querySelector('#header-search-host').append(document.querySelector('#global-search-widget'));document.querySelector('main').innerHTML=html;placeGlobalSearch(route,fragment);const peopleSearch=document.querySelector('#people-search');if(peopleSearch){peopleSearch.value=new URLSearchParams(fragment.split('?')[1]||'').get('q')||'';let map,selectedCity='';const update=()=>{document.querySelector('#people-results').innerHTML=peopleGroups(peopleSearch.value,selectedCity);map?.setQuery(peopleSearch.value,selectedCity)};peopleSearch.oninput=()=>{selectedCity='';update()};document.querySelector('#people-clear').onclick=()=>{selectedCity='';peopleSearch.value='';update();peopleSearch.focus()};update();map=mountPeopleMap(document.querySelector('#people-map'),people.filter(p=>!isAlumnus(p[0])),city=>{selectedCity=city;peopleSearch.value=city;update();document.querySelector('.people-toolbar').scrollIntoView({behavior:'smooth',block:'start'})});map.setQuery(peopleSearch.value)}document.querySelectorAll('[data-demo]').forEach(b=>b.onclick=demo);mountNewsFeed();const search=document.querySelector('#search');if(search)search.oninput=()=>{const terms=normaliseSearch(search.value).trim().split(/\s+/).filter(Boolean);document.querySelector('#results').innerHTML=paperRows(authorPapers.filter(p=>{const text=normaliseSearch(paperSearchText(p));return terms.every(term=>text.includes(term))}))};document.title=(route==='home'?'LQP2':route.startsWith('paper-')?'Paper':route[0].toUpperCase()+route.slice(1))+' · Design preview';window.scrollTo(0,0)}window.addEventListener('hashchange',render);
 const globalSearch=document.querySelector('#global-search'), searchWidget=document.querySelector('#global-search-widget'), searchToggle=document.querySelector('#search-toggle'), searchHost=document.querySelector('#header-search-host');
 function updateLiveSearch(){
  const query=globalSearch.value.trim(), results=document.querySelector('#live-search-results');

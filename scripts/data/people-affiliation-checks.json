@@ -262,5 +262,329 @@
     "source": "https://fma.if.usp.br/~rcsilva/",
     "checkedAt": "2026-12-13",
     "status": "verified"
+  },
+  {
+    "name": "Orchidea Maria Lecian",
+    "city": "Rome",
+    "affiliation": "Sapienza Università di Roma",
+    "source": "https://corsidilaurea.uniroma1.it/it/users/orchideamarialecianuniroma1it",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Hansjörg Roos",
+    "city": "Göttingen",
+    "affiliation": "Universität Göttingen",
+    "source": "https://uni-goettingen.de/de/mitglieder/419563.html",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Chrysovalantis Stergiou",
+    "city": "Athens",
+    "affiliation": "American College of Greece",
+    "source": "https://www.acg.edu/faculty/chryssovalantis-stergiou/",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Sébastien Breteaux",
+    "city": "Metz",
+    "affiliation": "Université de Lorraine",
+    "source": "https://iecl.univ-lorraine.fr/membre-iecl/breteaux/",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Helmut Reeh",
+    "city": "Göttingen",
+    "affiliation": "Universität Göttingen (retired)",
+    "source": "https://www.uni-goettingen.de/de/mitglieder/419563.html",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Felix Tippner",
+    "city": "Freiburg",
+    "affiliation": "Universität Freiburg",
+    "source": "https://uni-freiburg.de/math-phys/group-members/",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Christoph Minz",
+    "city": "Hannover",
+    "affiliation": "Leibniz Universität Hannover",
+    "source": "https://c-minz.github.io/",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Reinhard F. Werner",
+    "city": "Hannover",
+    "affiliation": "Leibniz Universität Hannover (emeritus)",
+    "source": "https://research.uni-hannover.de/de/persons/reinhard-werner/",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Holger Gies",
+    "city": "Jena",
+    "affiliation": "Friedrich-Schiller-Universität Jena",
+    "source": "https://www.tpi.uni-jena.de/~gies/",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Andrzej Sitarz",
+    "city": "Kraków",
+    "affiliation": "Jagiellonian University",
+    "source": "https://fais.uj.edu.pl/en-GB/wydzial/pracownicy/lista-pracownikow",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Robin Hillier",
+    "city": "Lancaster",
+    "affiliation": "Lancaster University",
+    "source": "https://www6.lancaster.ac.uk/sci-tech/about-us/people/robin-hillier",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Gerald A. Goldin",
+    "city": "New Brunswick",
+    "affiliation": "Rutgers University",
+    "source": "https://sasaccess.rutgers.edu/people/associated-faculty-list/associated-faculty-profile/goldin-gerald-a",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Simon Saunders",
+    "city": "Oxford",
+    "affiliation": "University of Oxford",
+    "source": "https://users.ox.ac.uk/~lina0174/Saunders.html",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Florian Hanisch",
+    "city": "Potsdam",
+    "affiliation": "Universität Potsdam",
+    "source": "https://www.math.uni-potsdam.de/professuren/geometrie/personen/dr-florian-hanisch",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Onirban Islam",
+    "city": "Potsdam",
+    "affiliation": "Universität Potsdam",
+    "source": "https://www.math.uni-potsdam.de/professuren/geometrie/personen/dr-onirban-islam",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Pedro Lauridsen Ribeiro",
+    "city": "Santo André",
+    "affiliation": "Universidade Federal do ABC",
+    "source": "https://www.ufabc.edu.br/ensino/docentes/pedro-lauridsen-ribeiro",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Nevena Ilieva",
+    "city": "Sofia",
+    "affiliation": "IICT, Bulgarian Academy of Sciences",
+    "source": "https://parallel.bas.bg/~nevena/index_nevena_ilieva_en.html",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Manuel Hohmann",
+    "city": "Tartu",
+    "affiliation": "University of Tartu",
+    "source": "https://ut.ee/en/employee/manuel-hohmann",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Hanno Gottschalk",
+    "city": "Berlin",
+    "affiliation": "Technische Universität Berlin",
+    "source": "https://www.tu.berlin/milz/",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Stefan Waldmann",
+    "city": "Würzburg",
+    "affiliation": "Universität Würzburg",
+    "source": "https://www.mathematik.uni-wuerzburg.de/mathematicalphysics/team/waldmann-stefan/",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Peter Morgan",
+    "city": "New Haven",
+    "affiliation": "Yale University",
+    "source": "https://physics.yale.edu/people",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Eli Hawkins",
+    "city": "York",
+    "affiliation": "University of York",
+    "source": "https://www.york.ac.uk/maths/people/eli-hawkins/",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Atsushi Higuchi",
+    "city": "York",
+    "affiliation": "University of York",
+    "source": "https://www-users.york.ac.uk/~ah28/welcome.htm",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Jürg Fröhlich",
+    "city": "Zurich",
+    "affiliation": "ETH Zürich",
+    "source": "https://people.phys.ethz.ch/~juerg/",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Zhirayr Avetisyan",
+    "city": "Ghent",
+    "affiliation": "Ghent University",
+    "source": "https://www.z-avetisyan.com/",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Michał Eckstein",
+    "city": "Kraków",
+    "affiliation": "Jagiellonian University",
+    "source": "https://fais.uj.edu.pl/en/wydzial/pracownicy/lista-pracownikow",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "member"
+  },
+  {
+    "name": "Henri Epstein",
+    "city": "Bures-sur-Yvette",
+    "affiliation": "IHÉS",
+    "source": "https://www.ihes.fr/en/henri-epstein-en/",
+    "checkedAt": "2026-12-13",
+    "status": "historical",
+    "communityStatus": "in-memoriam"
+  },
+  {
+    "name": "Walter Thirring",
+    "city": "Vienna",
+    "affiliation": "Universität Wien",
+    "source": "https://vcm2015.univie.ac.at/uniview/uni-intern/detailansicht/artikel/in-memoriam-walter-thirring-1927-2014/",
+    "checkedAt": "2026-12-13",
+    "status": "historical",
+    "communityStatus": "in-memoriam"
+  },
+  {
+    "name": "John E. Roberts",
+    "city": "Rome",
+    "affiliation": "Università di Roma Tor Vergata",
+    "source": "https://www.iamp.org/bulletins/old-bulletins/Bulletin-October2015-print.pdf",
+    "checkedAt": "2026-12-13",
+    "status": "historical",
+    "communityStatus": "in-memoriam"
+  },
+  {
+    "name": "Robert Schrader",
+    "city": "Berlin",
+    "affiliation": "Freie Universität Berlin",
+    "source": "https://www.physik.fu-berlin.de/fachbereich/nachruf/2015-robert-schrader.html",
+    "checkedAt": "2026-12-13",
+    "status": "historical",
+    "communityStatus": "in-memoriam"
+  },
+  {
+    "name": "Günter Scharf",
+    "city": "Zurich",
+    "affiliation": "Universität Zürich",
+    "source": "https://www.physik.uzh.ch/en/news/News-2020/G%C3%BCnter-Scharf.html",
+    "checkedAt": "2026-12-13",
+    "status": "historical",
+    "communityStatus": "in-memoriam"
+  },
+  {
+    "name": "Huzihiro Araki",
+    "city": "Kyoto",
+    "affiliation": "RIMS, Kyoto University",
+    "source": "https://www.kurims.kyoto-u.ac.jp/en/notice2.html",
+    "checkedAt": "2026-12-13",
+    "status": "historical",
+    "communityStatus": "in-memoriam"
+  },
+  {
+    "name": "Jacques Bros",
+    "city": "Saclay",
+    "affiliation": "CEA, Institut de Physique Théorique",
+    "source": "https://www.ipht.fr/2023/02/deces-de-jacques-bros-physicien-a-l-ipht/",
+    "checkedAt": "2026-12-13",
+    "status": "historical",
+    "communityStatus": "in-memoriam"
+  },
+  {
+    "name": "Sergio Doplicher",
+    "city": "Rome",
+    "affiliation": "Sapienza Università di Roma",
+    "source": "https://www.ihes.fr/en/tribute-doplicher/",
+    "checkedAt": "2026-12-13",
+    "status": "historical",
+    "communityStatus": "in-memoriam"
+  },
+  {
+    "name": "Christian Köhler",
+    "city": "Göttingen",
+    "affiliation": "GWDG",
+    "source": "https://password.gwdg.de/en/hpc/aboutus/team/",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "former-member"
+  },
+  {
+    "name": "Jan Schlemmer",
+    "city": "Weingarten",
+    "affiliation": "RWU Hochschule Ravensburg-Weingarten",
+    "source": "https://www.rwu.de/en/university-uas/people/schlemjan",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "communityStatus": "former-member"
   }
 ]

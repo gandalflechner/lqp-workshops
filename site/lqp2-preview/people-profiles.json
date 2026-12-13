@@ -100,5 +100,157 @@
   },
   "Ricardo Correa da Silva": {
     "homepage": "https://fma.if.usp.br/~rcsilva/"
+  },
+  "Orchidea Maria Lecian": {
+    "status": "member",
+    "homepage": "https://corsidilaurea.uniroma1.it/it/users/orchideamarialecianuniroma1it"
+  },
+  "Hansjörg Roos": {
+    "status": "member",
+    "homepage": "https://uni-goettingen.de/de/mitglieder/419563.html"
+  },
+  "Chrysovalantis Stergiou": {
+    "status": "member",
+    "homepage": "https://www.acg.edu/faculty/chryssovalantis-stergiou/"
+  },
+  "Sébastien Breteaux": {
+    "status": "member",
+    "homepage": "https://iecl.univ-lorraine.fr/membre-iecl/breteaux/"
+  },
+  "Helmut Reeh": {
+    "status": "member",
+    "homepage": "https://www.uni-goettingen.de/de/mitglieder/419563.html"
+  },
+  "Felix Tippner": {
+    "status": "member",
+    "homepage": "https://uni-freiburg.de/math-phys/group-members/"
+  },
+  "Christoph Minz": {
+    "status": "member",
+    "homepage": "https://c-minz.github.io/"
+  },
+  "Reinhard F. Werner": {
+    "status": "member",
+    "homepage": "https://research.uni-hannover.de/de/persons/reinhard-werner/"
+  },
+  "Holger Gies": {
+    "status": "member",
+    "homepage": "https://www.tpi.uni-jena.de/~gies/"
+  },
+  "Andrzej Sitarz": {
+    "status": "member",
+    "homepage": "https://fais.uj.edu.pl/en-GB/wydzial/pracownicy/lista-pracownikow"
+  },
+  "Robin Hillier": {
+    "status": "member",
+    "homepage": "https://www6.lancaster.ac.uk/sci-tech/about-us/people/robin-hillier"
+  },
+  "Gerald A. Goldin": {
+    "status": "member",
+    "homepage": "https://sasaccess.rutgers.edu/people/associated-faculty-list/associated-faculty-profile/goldin-gerald-a"
+  },
+  "Simon Saunders": {
+    "status": "member",
+    "homepage": "https://users.ox.ac.uk/~lina0174/Saunders.html"
+  },
+  "Florian Hanisch": {
+    "status": "member",
+    "homepage": "https://www.math.uni-potsdam.de/professuren/geometrie/personen/dr-florian-hanisch"
+  },
+  "Onirban Islam": {
+    "status": "member",
+    "homepage": "https://www.math.uni-potsdam.de/professuren/geometrie/personen/dr-onirban-islam"
+  },
+  "Pedro Lauridsen Ribeiro": {
+    "status": "member",
+    "homepage": "https://www.ufabc.edu.br/ensino/docentes/pedro-lauridsen-ribeiro"
+  },
+  "Nevena Ilieva": {
+    "status": "member",
+    "homepage": "https://parallel.bas.bg/~nevena/index_nevena_ilieva_en.html"
+  },
+  "Manuel Hohmann": {
+    "status": "member",
+    "homepage": "https://ut.ee/en/employee/manuel-hohmann"
+  },
+  "Hanno Gottschalk": {
+    "status": "member",
+    "homepage": "https://www.tu.berlin/milz/"
+  },
+  "Stefan Waldmann": {
+    "status": "member",
+    "homepage": "https://www.mathematik.uni-wuerzburg.de/mathematicalphysics/team/waldmann-stefan/"
+  },
+  "Peter Morgan": {
+    "status": "member",
+    "homepage": "https://physics.yale.edu/people"
+  },
+  "Eli Hawkins": {
+    "status": "member",
+    "homepage": "https://www.york.ac.uk/maths/people/eli-hawkins/"
+  },
+  "Atsushi Higuchi": {
+    "status": "member",
+    "homepage": "https://www-users.york.ac.uk/~ah28/welcome.htm"
+  },
+  "Jürg Fröhlich": {
+    "status": "member",
+    "homepage": "https://people.phys.ethz.ch/~juerg/"
+  },
+  "Zhirayr Avetisyan": {
+    "status": "member",
+    "homepage": "https://www.z-avetisyan.com/"
+  },
+  "Michał Eckstein": {
+    "status": "member",
+    "homepage": "https://fais.uj.edu.pl/en/wydzial/pracownicy/lista-pracownikow"
+  },
+  "Henri Epstein": {
+    "status": "in-memoriam",
+    "lifeDates": "1932–2024",
+    "memorialUrl": "https://www.ihes.fr/en/henri-epstein-en/"
+  },
+  "Walter Thirring": {
+    "status": "in-memoriam",
+    "lifeDates": "1927–2014",
+    "memorialUrl": "https://vcm2015.univie.ac.at/uniview/uni-intern/detailansicht/artikel/in-memoriam-walter-thirring-1927-2014/"
+  },
+  "John E. Roberts": {
+    "status": "in-memoriam",
+    "lifeDates": "1939–2015",
+    "memorialUrl": "https://www.iamp.org/bulletins/old-bulletins/Bulletin-October2015-print.pdf"
+  },
+  "Robert Schrader": {
+    "status": "in-memoriam",
+    "lifeDates": "1939–2015",
+    "memorialUrl": "https://www.physik.fu-berlin.de/fachbereich/nachruf/2015-robert-schrader.html"
+  },
+  "Günter Scharf": {
+    "status": "in-memoriam",
+    "lifeDates": "1938–2020",
+    "memorialUrl": "https://www.physik.uzh.ch/en/news/News-2020/G%C3%BCnter-Scharf.html"
+  },
+  "Huzihiro Araki": {
+    "status": "in-memoriam",
+    "lifeDates": "d. 2022",
+    "memorialUrl": "https://www.kurims.kyoto-u.ac.jp/en/notice2.html"
+  },
+  "Jacques Bros": {
+    "status": "in-memoriam",
+    "lifeDates": "d. 2023",
+    "memorialUrl": "https://www.ipht.fr/2023/02/deces-de-jacques-bros-physicien-a-l-ipht/"
+  },
+  "Sergio Doplicher": {
+    "status": "in-memoriam",
+    "lifeDates": "1940–2025",
+    "memorialUrl": "https://www.ihes.fr/en/tribute-doplicher/"
+  },
+  "Christian Köhler": {
+    "status": "former-member",
+    "homepage": "https://password.gwdg.de/en/hpc/aboutus/team/"
+  },
+  "Jan Schlemmer": {
+    "status": "former-member",
+    "homepage": "https://www.rwu.de/en/university-uas/people/schlemjan"
   }
 }
