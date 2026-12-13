@@ -9,3 +9,5 @@ Content is a small representative selection from publicly indexed lqp2.org pages
 Navigation, paper search, topic filters and theme switching work locally. The default appearance follows the device; a manual choice uses the same lqp-appearance preference as the workshop site. Fonts are loaded from ../assets/fonts/.
 
 Events preview adds two 2027 IAMP announcements and four 2026 LQP2 archived events. Sources: https://www.iamp.org/page.php?page=page_conferences_c and https://lqp2.org/events/archive. Dates were checked on 13 December 2026. Upcoming and past entries are deliberately separate.
+
+The 24-person directory uses affiliations as listed at https://lqp2.org/users (including its affiliation-sorted view), plus Leonardo Sangaletti’s Leipzig location from https://www.lqp2.org/node/1945. These are illustrative directory records, not a verification of current employment. Unconfirmed affiliations are left unlisted.
