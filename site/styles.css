@@ -118,7 +118,7 @@
 .venue-map-canvas{background:var(--canvas)}.venue-map-land{fill:var(--paper);stroke:var(--rule)}.venue-map-land.host-country{fill:var(--accent-soft);stroke:var(--muted)}
 .venue-map-city-label{stroke:var(--paper)}.venue-map-country-label{fill:var(--muted)}.venue-map-dot{stroke:var(--paper)}.venue-map-marker.is-virtual .venue-map-dot{fill:var(--paper)}
 select option{background:var(--paper);color:var(--ink)}
-[data-mode=dark] .brand img,[data-mode=dark] .programme-logo{background:white;border-radius:3px;padding:3px}
+[data-mode=dark] .brand img{background:white;border-radius:3px;padding:3px}
 [data-mode=dark] img.math-inline,[data-mode=dark] img.math{filter:invert(1) hue-rotate(180deg);mix-blend-mode:screen}
 [data-mode=dark] .match{background:#665320;color:#fff4cf}
 .cover-count{font-family:var(--body-font)}.document .cover-top h1,.programme-title h1{font-family:var(--body-font)}
@@ -184,3 +184,9 @@ select option{background:var(--paper);color:var(--ink)}
 @media(max-width:610px){.brand .brand-logo{width:44px;height:44px}}
 
 .lqp-mark .lqp-inner-cone{fill:none;stroke:var(--logo-inner,var(--gold));stroke-width:1.5;opacity:.9;stroke-linejoin:miter}
+
+/* Consistent logo placement across all main views. */
+.programme-logo.lqp-mark,.page-logo.lqp-mark{width:144px;height:144px;background:none;padding:0;border-radius:0}
+.view-heading{position:relative;padding-right:170px;min-height:144px}
+.view-heading .page-logo{position:absolute;top:0;right:0}
+@media(max-width:700px){.programme-logo.lqp-mark,.page-logo.lqp-mark{width:96px;height:96px}.view-heading{padding-right:112px;min-height:96px}}
