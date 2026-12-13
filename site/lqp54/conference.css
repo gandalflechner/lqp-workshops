@@ -21,7 +21,13 @@
 .apply-talk{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:11px 16px;background:#397f78;color:#fff;border:1px solid #397f78;border-radius:2px;font:700 16px/1.5 Plex,Arial,sans-serif;cursor:pointer}.apply-talk:hover{background:#306d67;border-color:#306d67}.workshop-navigation .apply-talk{margin-left:auto}.conference-layout .panel .apply-talk{width:100%;margin-top:5px;color:#fff;font-size:16px;text-decoration:none;padding:11px 16px}
 @media(max-width:700px){.workshop-navigation .apply-talk{margin-left:0;flex-basis:100%}}
 
-/* Optional shallow overview image: titles and controls stay outside the photo. */
-.conference-banner{margin:24px 0 0}.conference-banner img{display:block;width:100%;height:clamp(150px,22vw,280px);object-fit:cover;object-position:center;border-radius:4px}.conference-banner figcaption{margin-top:8px;color:var(--muted);font:13px/1.5 Plex,Arial,sans-serif}.conference-banner figcaption a{color:inherit}
-
-.conference-banner img{height:auto;max-height:none;aspect-ratio:3/1;object-fit:contain}
+/* The sketch sits within the workshop identity, fading beneath the typography. */
+.conference-hero.has-banner{isolation:isolate;min-height:290px;padding-top:38px;display:flex;flex-direction:column;justify-content:center}
+.conference-backdrop{position:absolute;inset:-12px -18px -8px;z-index:-1;overflow:hidden;border-radius:4px;pointer-events:none}
+.conference-backdrop img{width:100%;height:100%;object-fit:cover;object-position:center 48%;opacity:.85}
+.conference-backdrop::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--paper) 0%,color-mix(in srgb,var(--paper) 92%,transparent) 25%,color-mix(in srgb,var(--paper) 18%,transparent) 62%,color-mix(in srgb,var(--paper) 55%,transparent) 100%),linear-gradient(0deg,var(--paper),transparent 30%,transparent 85%,var(--paper))}
+.conference-hero.has-banner .logo{top:38px}
+.conference-image-credit{font:11px/1.5 Plex,Arial,sans-serif;color:var(--muted);margin:8px 0 0;text-align:right}
+.conference-image-credit a{color:inherit}
+html[data-mode=dark] .conference-backdrop img{opacity:.40;mix-blend-mode:luminosity}
+@media(max-width:700px){.conference-hero.has-banner{min-height:240px;padding-top:24px;padding-right:105px}.conference-backdrop{inset:0 -10px;}.conference-backdrop img{object-position:68% center}.conference-hero.has-banner .logo{top:24px}.conference-image-credit{text-align:left;font-size:10px}.conference-hero.has-banner p{font-size:18px}}
