@@ -1,1 +1,27 @@
-button.text-size-toggle{display:inline-flex;align-items:center;justify-content:center;gap:4px;flex-shrink:0;min-height:36px;padding:4px 6px;border:1px solid var(--line,#dce3e8);border-radius:4px;background:transparent;color:inherit;font:17px/1.2 Georgia,serif;cursor:pointer}button.text-size-toggle span{font:10px/1.2 Plex,Arial,sans-serif;color:var(--muted,#657582)}button.text-size-toggle:focus-visible{outline:2px solid var(--teal,#397f78);outline-offset:3px}html[data-text-size="1"] .navigation,html[data-text-size="2"] .navigation{flex-wrap:wrap}html[data-text-size="1"] .navigation nav,html[data-text-size="2"] .navigation nav{flex-wrap:wrap}html[data-text-size="2"] .app-header{flex-wrap:wrap}@media(max-width:700px){button.text-size-toggle{padding:4px;gap:3px}}
+button.text-size-toggle{display:inline-flex;align-items:center;justify-content:center;gap:4px;flex-shrink:0;min-height:36px;padding:4px 6px;border:1px solid var(--line,#dce3e8);border-radius:4px;background:transparent;color:inherit;font:17px/1.2 Georgia,serif;cursor:pointer}button.text-size-toggle span{font:10px/1.2 Plex,Arial,sans-serif;color:var(--muted,#657582)}button.text-size-toggle:focus-visible{outline:2px solid var(--teal,#397f78);outline-offset:3px}/* Reserve a stable toolbar column while the surrounding text grows. */
+.navigation{display:grid;grid-template-columns:auto minmax(0,1fr) auto;align-items:start}
+.navigation nav{min-width:0;flex-wrap:wrap;justify-content:center;margin-left:0}
+.navigation .controls{--text-scale:1;grid-column:3;grid-row:1;align-self:start;margin:12px 0 0;flex-wrap:nowrap}
+.navigation .brand{min-width:0;align-self:center}
+button.text-size-toggle{width:68px;height:38px}
+.app-header{display:grid;grid-template-columns:auto minmax(0,1fr) 68px 38px;height:auto;min-height:88px}
+.app-header .main-nav{min-width:0;flex-wrap:wrap;margin-left:0;justify-content:center}
+.app-header #text-size-toggle{grid-column:3;grid-row:1;align-self:start;margin-top:25px}
+.app-header #mode-toggle{grid-column:4;grid-row:1;align-self:start;margin-top:25px;--text-scale:1}
+@media(max-width:1050px){
+ .navigation{grid-template-columns:minmax(0,1fr) auto}
+ .navigation .controls{grid-column:2}
+ .navigation nav{grid-column:1/-1;grid-row:2}
+}
+@media(max-width:850px){
+ .app-header{grid-template-columns:minmax(0,1fr) 68px 38px}
+ .app-header .brand{grid-column:1;min-width:0}
+ .app-header .main-nav{grid-column:1/-1;grid-row:2;height:auto;min-height:43px}
+ .app-header #text-size-toggle{grid-column:2;margin-top:0}
+ .app-header #mode-toggle{grid-column:3;margin-top:0}
+}
+@media(max-width:700px){
+ .navigation .controls{gap:3px;margin-top:3px}
+ .navigation .brand strong{overflow-wrap:anywhere}
+ .navigation #login{font-size:13px;padding-left:8px}
+}
