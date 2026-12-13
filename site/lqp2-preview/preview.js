@@ -2038,6 +2038,20 @@ function placeGlobalSearch(route,fragment){
  updateLiveSearch();
 }
 searchToggle.onclick=()=>{const open=searchHost.hidden;searchHost.hidden=!open;searchToggle.setAttribute('aria-expanded',String(open));if(open)globalSearch.focus()};
+function focusGlobalSearch(){
+ if(!document.querySelector('#home-search-slot')){searchHost.hidden=false;searchToggle.setAttribute('aria-expanded','true')}
+ globalSearch.focus({preventScroll:true});
+ globalSearch.scrollIntoView({block:'center',behavior:'instant'});
+ globalSearch.select();
+}
+document.addEventListener('keydown',event=>{
+ if((event.ctrlKey||event.metaKey)&&!event.altKey&&!event.shiftKey&&!event.isComposing&&event.key.toLowerCase()==='k'&&!document.querySelector('dialog[open]')){
+  event.preventDefault();focusGlobalSearch();
+ }
+});
+searchToggle.setAttribute('aria-keyshortcuts','Control+k Meta+k');
+searchToggle.title='Search (Ctrl+K / ⌘K)';
+globalSearch.title='Search (Ctrl+K / ⌘K)';
 globalSearch.oninput=updateLiveSearch;
 document.querySelector('#exclude-abstracts').onchange=updateLiveSearch;
 globalSearch.onkeydown=e=>{if(e.key==='Escape'){if(!searchHost.hidden){searchHost.hidden=true;searchToggle.setAttribute('aria-expanded','false');searchToggle.focus()}else{globalSearch.value='';updateLiveSearch()}}};
