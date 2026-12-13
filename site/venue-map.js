@@ -83,9 +83,9 @@ export async function mountVenueMap(root, workshops) {
     const path = rings => rings.map(ring => ring.map((point,i) => {
       const [x,y] = project(point); return `${i ? 'L' : 'M'}${x.toFixed(1)},${y.toFixed(1)}`;
     }).join('')+'Z').join('');
-    const countries = geography.features.map(f => {
+    const land = geography.features.map(f => {
       const polygons = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates;
-      return `<path class="venue-map-land ${f.properties.name === 'Germany' ? 'host-country' : ''}" d="${polygons.map(path).join('')}"/>`;
+      return `<path class="venue-map-land" d="${polygons.map(path).join('')}"/>`;
     }).join('');
     const visibleGroups = groups.filter(g => visible(g.coordinates)).sort((a,b) => b.workshops.length-a.workshops.length);
     // Separate close neighbours (notably Berlin/Potsdam) without moving their
@@ -130,7 +130,7 @@ export async function mountVenueMap(root, workshops) {
       <title id="venue-map-title">LQP workshop locations in ${region === 'europe' ? 'Europe' : 'Germany'}</title>
       <desc id="venue-map-description">Select a city to see its workshops. Circle size indicates workshop count. The location selector also lists every host city.</desc>
       <defs><clipPath id="venue-map-clip"><rect width="${width}" height="${height}" rx="3"/></clipPath></defs>
-      <g clip-path="url(#venue-map-clip)"><g aria-hidden="true">${countries}
+      <g clip-path="url(#venue-map-clip)"><g aria-hidden="true">${land}
       ${countryLabels.filter(([,lon,lat]) => visible([lon,lat])).map(([name,lon,lat]) => {
         const [x,y]=project([lon,lat]), half=name.length*4;
         return boxes.some(box => overlaps([x-half,y-10,x+half,y+2],box)) ? '' : `<text class="venue-map-country-label" x="${x}" y="${y}">${name}</text>`;
@@ -165,7 +165,7 @@ export async function mountVenueMap(root, workshops) {
   }));
   try {
     if (!geography) {
-      const response=await fetch(new URL('./data/venue-geography.json',import.meta.url));
+      const response=await fetch(new URL('./data/venue-land.json',import.meta.url));
       if (!response.ok) throw new Error('Map unavailable');
       geography=await response.json();
     }
