@@ -225,7 +225,7 @@ The results of these combined efforts are expected to demonstrate the potential 
 
 ## papers-search-placeholder
 
-Search title, author, year or keywords…
+Search title, author, year or keywords… (combine search terms in any order)
 
 ## papers-search-hint
 
