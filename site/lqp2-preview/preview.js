@@ -282,6 +282,12 @@ else if(route==='people')html=heading('People','The researchers behind the paper
 else if(route==='bibliography')html=heading('Bibliography','Books and reference works for local quantum physics.')+`<div class="listing"><article class="entry"><span class="eyebrow">Foundations</span><h2>Local Quantum Physics</h2><p>Fields, Particles, Algebras</p><p class="authors">Rudolf Haag · second edition · Springer, 1996</p><p class="muted">A representative book entry. The full bibliography has not yet been imported.</p></article></div>`;
 else if(route==='about')html=heading('About','Local Quantum Physics Crossroads')+`<article class="about-copy">
 <p>"LQP Crossroads" is an international forum for information exchange among scientists working on mathematical, conceptual, and constructive problems in local relativistic quantum physics (LQP).</p>
+<section class="about-help" aria-label="Using LQP2">
+<h2>Using LQP2</h2>
+<p>For information about the website and its features, see the <a href="https://www.lqp2.org/documentation">LQP2 documentation</a>.</p>
+<h2>Contact</h2>
+<p>To report a bug, suggest an improvement or help with development, please contact the administrators through the <a href="https://www.lqp2.org/contact">contact form</a> (login required on LQP2).</p>
+</section>
 <h2>Aims of LQP</h2>
 <p>LQP is an approach to quantum field theory which complements other modern developments in relativistic quantum field theory. It is particularly powerful for structural analysis but has also proven to be useful in the rigorous treatment of models.</p>
 <p>Its setting is designed to describe a large variety of physical systems ranging from the constituents of elementary particles to relativistic bulk matter. It is based on the fundamental principles underlying Quantum Theory and Relativity - most prominently the statistical interpretation of QT, the spacetime localizability of physical observables, Einstein causality, and relativistic invariance.</p>
