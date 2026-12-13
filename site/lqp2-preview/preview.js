@@ -2092,7 +2092,7 @@ function navigatePageList(event){
  if(target.closest('input,textarea,select,button,[contenteditable]:not([contenteditable="false"]),[role="textbox"],[role="slider"],[role="button"],.interactive-map'))return;
  const live=document.querySelector('#live-search-results');
  const withinSearch=live.contains(target)&&!live.hidden;
- const selector=withinSearch?'#live-search-results .global-result-group article h3 a':'main #news-feed .entry h3 a, main #results .entry h3 a, main #people-results .person-row strong>a, main #people-results details>summary, main .event-row h3 a, main .profile-list h3 a';
+ const selector=withinSearch?'#live-search-results .global-result-group article h3 a':document.querySelector('main .paper-detail')?'main .listing a[href]':'main #news-feed .entry h3 a, main #results .entry h3 a, main #people-results .person-row strong>a, main #people-results details>summary, main .event-row h3 a, main .profile-list h3 a';
  const entries=[...document.querySelectorAll(selector)].filter(el=>el.getClientRects().length&&!el.closest('[hidden]'));
  if(!entries.length)return;
  let index=entries.indexOf(document.activeElement);
