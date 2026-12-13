@@ -33,3 +33,8 @@
 .conference-image-credit a{color:inherit}
 html[data-mode=dark] .conference-backdrop img{opacity:.65;filter:grayscale(1) invert(1);mix-blend-mode:screen}
 @media(max-width:700px){.conference-hero.has-banner{min-height:240px;padding-top:24px;padding-right:105px}.conference-backdrop{inset:0 -10px;}.conference-backdrop img{object-position:78% center;transform:none}.conference-hero.has-banner .logo{top:24px}.conference-image-credit{text-align:left;font-size:10px}.conference-hero.has-banner p{font-size:18px}}
+
+/* Use the standard transparent logo on the dark background. */
+html[data-mode=dark] .conference-hero.has-banner .logo{filter:none}
+html[data-mode=dark] .conference-hero.has-banner .logo .outer{fill:none;stroke:var(--accent)}
+html[data-mode=dark] .conference-hero.has-banner .logo text{fill:var(--ink)}
