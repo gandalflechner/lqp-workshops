@@ -1,0 +1,635 @@
+[
+  {
+    "i": 0,
+    "row": [
+      "The quantization of Proca fields on globally hyperbolic spacetimes: Hadamard states and Møller operators",
+      "Valter Moretti · Simone Murro · Daniele Volpe",
+      "17 October 2022",
+      [],
+      "https://arxiv.org/abs/2210.09278"
+    ],
+    "detail": {
+      "arxivId": "2210.09278",
+      "source": "https://arxiv.org/abs/2210.09278",
+      "abstract": "This paper deals with several issues concerning the algebraic quantization of the real Proca field in a globally hyperbolic spacetime and the definition and existence of Hadamard states for that field. In particular, extending previous work, we construct the so-called Møller $*$-isomorphism between the algebras of Proca observables on paracausally related spacetimes, proving that the pullback of these isomorphisms preserves the Hadamard property of corresponding quasifree states defined on the two spacetimes. Then, we pull-back a natural Hadamard state constructed on ultrastatic spacetimes of bounded geometry, along this $*$-isomorphism, to obtain a Hadamard state on a general globally hyperbolic spacetime. We conclude the paper, by comparing the definition of a Hadamard state, here given in terms of wavefront set, with the one proposed by Fewster and Pfenning, which makes use of a supplementary Klein-Gordon Hadamard form. We establish an (almost) complete equivalence of the two definitions.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Annales Henri Poincaré 24, 3055-3111 (2023)",
+        "journal": "Annales Henri Poincaré",
+        "year": 2023,
+        "doi": "10.1007/s00023-023-01326-w",
+        "url": "https://doi.org/10.1007/s00023-023-01326-w",
+        "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00023-023-01326-w",
+        "publishedTitle": "The Quantization of Proca Fields on Globally Hyperbolic Spacetimes: Hadamard States and Møller Operators"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 1,
+    "row": [
+      "Relative Cauchy evolution for linear homotopy AQFTs",
+      "Simen Bruinsma · Christopher J. Fewster · Alexander Schenkel",
+      "24 August 2021",
+      [],
+      "https://arxiv.org/abs/2108.10592"
+    ],
+    "detail": {
+      "arxivId": "2108.10592",
+      "source": "https://arxiv.org/abs/2108.10592",
+      "abstract": "This paper develops a concept of relative Cauchy evolution for the class of homotopy algebraic quantum field theories (AQFTs) that are obtained by canonical commutation relation quantization of Poisson chain complexes. The key element of the construction is a rectification theorem proving that the homotopy time-slice axiom, which is a higher categorical relaxation of the time-slice axiom of AQFT, can be strictified for theories in this class. The general concept is illustrated through a detailed study of the relative Cauchy evolution for the homotopy AQFT associated with linear Yang-Mills theory, for which the usual stress-energy tensor is recovered.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Communications in Mathematical Physics 392, 621-657 (2022)",
+        "journal": "Communications in Mathematical Physics",
+        "year": 2022,
+        "doi": "10.1007/s00220-022-04352-7",
+        "url": "https://doi.org/10.1007/s00220-022-04352-7",
+        "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00220-022-04352-7",
+        "publishedTitle": "Relative Cauchy Evolution for Linear Homotopy AQFTs"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 2,
+    "row": [
+      "Asymptotic measurement schemes for every observable of a quantum field theory",
+      "Christopher J. Fewster · Ian Jubb · Maximilian H. Ruep",
+      "17 March 2022",
+      [],
+      "https://arxiv.org/abs/2203.09529"
+    ],
+    "detail": {
+      "arxivId": "2203.09529",
+      "source": "https://arxiv.org/abs/2203.09529",
+      "abstract": "In quantum measurement theory, a measurement scheme describes how an observable of a given system can be measured indirectly using a probe. The measurement scheme involves the specification of a probe theory, an initial probe state, a probe observable and a coupling between the system and the probe, so that a measurement of the probe observable after the coupling has ceased reproduces (in expectation) the result of measuring the system observable in the system state. Recent work has shown how local and causal measurement schemes may be described in the context of model-independent quantum field theory (QFT), but has not addressed the question of whether such measurement schemes exist for all system observables. Here, we present two treatments of this question. The first is a proof of principle which provides a measurement scheme for every local observable of the quantized real linear scalar field if one relaxes one of the conditions on a QFT measurement scheme by allowing a non-compact coupling region. Secondly, restricting to compact coupling regions, we explicitly construct asymptotic measurement schemes for every local observable of the quantized theory. More precisely, we show that for every local system observable $A$ there is an associated collection of measurement schemes for system observables that converge to $A$. All the measurement schemes in this collection have the same fixed compact coupling zone and the same processing region. The convergence of the system observables holds, in particular, in GNS representations of suitable states on the field algebra or the Weyl algebra. In this way, we show that every observable can be asymptotically measured using locally coupled probe theories.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Annales Henri Poincaré 24, 1137-1184 (2023)",
+        "journal": "Annales Henri Poincaré",
+        "year": 2023,
+        "doi": "10.1007/s00023-022-01239-0",
+        "url": "https://doi.org/10.1007/s00023-022-01239-0",
+        "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00023-022-01239-0",
+        "publishedTitle": "Asymptotic Measurement Schemes for Every Observable of a Quantum Field Theory"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 3,
+    "row": [
+      "Wick rotation of linearized gravity in Gaussian time and Calderón projectors",
+      "Christian Gérard · Simone Murro · Michał Wrochna",
+      "3 April 2022",
+      [],
+      "https://arxiv.org/abs/2204.01094"
+    ],
+    "detail": {
+      "arxivId": "2204.01094",
+      "source": "https://arxiv.org/abs/2204.01094",
+      "abstract": "Motivated by the quantization of linearized gravity, we consider gauge-fixed linearized Einstein equations and their Wick rotation near a Cauchy surface. We show that Calderón projectors for the Wick-rotated equations induce Hadamard bi-solutions on the Lorentzian level. On the other hand, we find smoothing obstructions to gauge-invariance and positivity conditions needed in quantization. These obstructions are primarily due to boundary terms arising in the Wick-rotated theory and depend on the boundary conditions.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Annales Henri Poincaré 26, 4461-4528 (2025)",
+        "journal": "Annales Henri Poincaré",
+        "year": 2025,
+        "doi": "10.1007/s00023-025-01539-1",
+        "url": "https://doi.org/10.1007/s00023-025-01539-1",
+        "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00023-025-01539-1",
+        "publishedTitle": "Wick Rotation of Linearized Gravity in Gaussian Time and Calderón Projectors"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 4,
+    "row": [
+      "The Quantization of Maxwell Theory in the Cauchy Radiation Gauge: Hodge Decomposition and Hadamard States",
+      "Simone Murro · Gabriel Schmid",
+      "16 January 2024",
+      [],
+      "https://arxiv.org/abs/2401.08403"
+    ],
+    "detail": {
+      "arxivId": "2401.08403",
+      "source": "https://arxiv.org/abs/2401.08403",
+      "abstract": "The aim of this paper is to prove the existence of Hadamard states for the Maxwell equations on any globally hyperbolic spacetime. This will be achieved by introducing a new gauge fixing condition, the Cauchy radiation gauge, that will allow to suppress all the unphysical degrees of freedom. The key ingredient for achieving this gauge is a new Hodge decomposition for differential k-forms in Sobolev spaces on complete (possibly non-compact) Riemannian manifolds.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Journal of the London Mathematical Society 110, e70020 (2024)",
+        "journal": "Journal of the London Mathematical Society",
+        "year": 2024,
+        "doi": "10.1112/jlms.70020",
+        "url": "https://doi.org/10.1112/jlms.70020",
+        "metadataSource": "https://api.crossref.org/works/10.1112%2Fjlms.70020",
+        "publishedTitle": "The quantization of Maxwell theory in the Cauchy radiation gauge: Hodge decomposition and Hadamard states"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 5,
+    "row": [
+      "Global and microlocal aspects of Dirac operators: propagators and Hadamard states",
+      "Matteo Capoferri · Simone Murro",
+      "28 January 2022",
+      [],
+      "https://arxiv.org/abs/2201.12104"
+    ],
+    "detail": {
+      "arxivId": "2201.12104",
+      "source": "https://arxiv.org/abs/2201.12104",
+      "abstract": "We propose a geometric approach to construct the Cauchy evolution operator for the Lorentzian Dirac operator on Cauchy-compact globally hyperbolic 4-manifolds. We realise the Cauchy evolution operator as the sum of two invariantly defined oscillatory integrals -- the positive and negative Dirac propagators -- global in space and in time, with distinguished complex-valued geometric phase functions. As applications, we relate the Cauchy evolution operators with the Feynman propagator and construct Cauchy surfaces covariances of quasifree Hadamard states.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Mathematische Nachrichten 298, 2942-2974 (2025)",
+        "journal": "Mathematische Nachrichten",
+        "year": 2025,
+        "doi": "10.1002/mana.12032",
+        "url": "https://doi.org/10.1002/mana.12032",
+        "metadataSource": "https://api.crossref.org/works/10.1002%2Fmana.12032",
+        "publishedTitle": "Global and microlocal aspects of Dirac operators: Propagators and Hadamard states"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 6,
+    "row": [
+      "Paracausal deformations of Lorentzian metrics and Møller isomorphisms in algebraic quantum field theory",
+      "Valter Moretti · Simone Murro · Daniele Volpe",
+      "14 September 2021",
+      [],
+      "https://arxiv.org/abs/2109.06685"
+    ],
+    "detail": {
+      "arxivId": "2109.06685",
+      "source": "https://arxiv.org/abs/2109.06685",
+      "abstract": "Given a pair of normally hyperbolic operators over (possibily different) globally hyperbolic spacetimes on a given smooth manifold, the existence of a geometric isomorphism, called {\\em Møller operator}, between the space of solutions is studied. This is achieved by exploiting a new equivalence relation in the space of globally hyperbolic metrics, called {\\em paracausal relation}. In particular, it is shown that the Møller operator associated to a pair of paracausally related metrics and normally hyperbolic operators also intertwines the respective causal propagators of the normally hyperbolic operators and it preserves the natural symplectic forms on the space of (smooth) initial data. Finally, the Møller map is lifted to a $*$-isomorphism between (generally off-shell) $CCR$-algebras. It is shown that the Wave Front set of a Hadamard bidistribution (and of a Hadamard state in particular) is preserved by the pull-back action of this $*$-isomorphism.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Selecta Mathematica 29, 56 (2023)",
+        "journal": "Selecta Mathematica",
+        "year": 2023,
+        "doi": "10.1007/s00029-023-00860-z",
+        "url": "https://doi.org/10.1007/s00029-023-00860-z",
+        "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00029-023-00860-z",
+        "publishedTitle": "Paracausal deformations of Lorentzian metrics and Møller isomorphisms in algebraic quantum field theory"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 7,
+    "row": [
+      "The Unruh state for massless fermions on Kerr spacetime and its Hadamard property",
+      "Christian Gérard · Dietrich Häfner · Michał Wrochna",
+      "25 August 2020",
+      [],
+      "https://arxiv.org/abs/2008.10995"
+    ],
+    "detail": {
+      "arxivId": "2008.10995",
+      "source": "https://arxiv.org/abs/2008.10995",
+      "abstract": "We give a rigorous definition of the Unruh state in the setting of massless Dirac fields on slowly rotating Kerr spacetimes. In the black hole exterior region, we show that it is asymptotically thermal at Hawking temperature on the past event horizon. Furthermore, we demonstrate that in the union of the exterior and interior regions, the Unruh state is pure and Hadamard. The main ingredients are the Häfner-Nicolas scattering theory, new microlocal estimates for characteristic Cauchy problems and criteria on the level of square-integrable solutions.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Annales scientifiques de l'École Normale Supérieure 56, 127-196 (2023)",
+        "journal": "Annales scientifiques de l'École Normale Supérieure",
+        "year": 2023,
+        "doi": "10.24033/asens.2530",
+        "url": "https://doi.org/10.24033/asens.2530",
+        "metadataSource": "https://api.crossref.org/works/10.24033%2Fasens.2530",
+        "publishedTitle": "The Unruh state for massless fermions on Kerr spacetime and its Hadamard property"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 8,
+    "row": [
+      "The Fermionic Signature Operator in De Sitter Spacetime",
+      "Claudio Dappiaggi · Felix Finster · Simone Murro · Emanuela Radici",
+      "25 February 2019",
+      [],
+      "https://arxiv.org/abs/1902.09144"
+    ],
+    "detail": {
+      "arxivId": "1902.09144",
+      "source": "https://arxiv.org/abs/1902.09144",
+      "abstract": "The fermionic projector state is a distinguished quasi-free state for the algebra of Dirac fields in a globally hyperbolic spacetime. We construct and analyze it in the four-dimensional de Sitter spacetime, both in the closed and in the flat slicing. In the latter case we show that the mass oscillation properties do not hold due to boundary effects. This is taken into account in a so-called mass decomposition. The involved fermionic signature operator defines a fermionic projector state. In the case of a closed slicing, we construct the fermionic signature operator and show that the ensuing state is maximally symmetric and of Hadamard form, thus coinciding with the counterpart for spinors of the Bunch-Davies state.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Journal of Mathematical Analysis and Applications 485, 123808 (2020)",
+        "journal": "Journal of Mathematical Analysis and Applications",
+        "year": 2020,
+        "doi": "10.1016/j.jmaa.2019.123808",
+        "url": "https://doi.org/10.1016/j.jmaa.2019.123808",
+        "metadataSource": "https://api.crossref.org/works/10.1016%2Fj.jmaa.2019.123808",
+        "publishedTitle": "The fermionic signature operator in de Sitter spacetime"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 9,
+    "row": [
+      "Operads, homotopy theory and higher categories in algebraic quantum field theory",
+      "Marco Benini · Alexander Schenkel",
+      "5 May 2023",
+      [],
+      "https://arxiv.org/abs/2305.03372"
+    ],
+    "detail": {
+      "arxivId": "2305.03372",
+      "source": "https://arxiv.org/abs/2305.03372",
+      "abstract": "This chapter provides a non-technical overview and motivation for the recent interactions between algebraic quantum field theory (AQFT) and rather abstract mathematical disciplines such as operads, model categories and higher categories.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Encyclopedia of Mathematical Physics, 556-568 (2025)",
+        "journal": "Encyclopedia of Mathematical Physics",
+        "year": 2025,
+        "doi": "10.1016/b978-0-323-95703-8.00096-3",
+        "url": "https://doi.org/10.1016/b978-0-323-95703-8.00096-3",
+        "metadataSource": "https://api.crossref.org/works/10.1016%2Fb978-0-323-95703-8.00096-3",
+        "publishedTitle": "Operads, Homotopy Theory and Higher Categories in Algebraic Quantum Field Theory"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 10,
+    "row": [
+      "The linear CS/WZW bulk/boundary system in AQFT",
+      "Marco Benini · Alastair Grant-Stuart · Alexander Schenkel",
+      "14 February 2023",
+      [],
+      "https://arxiv.org/abs/2302.06990"
+    ],
+    "detail": {
+      "arxivId": "2302.06990",
+      "source": "https://arxiv.org/abs/2302.06990",
+      "abstract": "This paper constructs in the framework of algebraic quantum field theory (AQFT) the linear Chern-Simons/Wess-Zumino-Witten system on a class of $3$-manifolds $M$ whose boundary $\\partial M$ is endowed with a Lorentzian metric. It is proven that this AQFT is equivalent to a dimensionally reduced AQFT on a $2$-dimensional manifold $B$, whose restriction to the $1$-dimensional boundary $\\partial B$ is weakly equivalent to a chiral free boson.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Annales Henri Poincaré 25, 2251-2294 (2024)",
+        "journal": "Annales Henri Poincaré",
+        "year": 2024,
+        "doi": "10.1007/s00023-023-01346-6",
+        "url": "https://doi.org/10.1007/s00023-023-01346-6",
+        "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00023-023-01346-6",
+        "publishedTitle": "The Linear CS/WZW Bulk/Boundary System in AQFT"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 11,
+    "row": [
+      "Quantization of Lorentzian free BV theories: factorization algebra vs algebraic quantum field theory",
+      "Marco Benini · Giorgio Musante · Alexander Schenkel",
+      "5 December 2022",
+      [],
+      "https://arxiv.org/abs/2212.02546"
+    ],
+    "detail": {
+      "arxivId": "2212.02546",
+      "source": "https://arxiv.org/abs/2212.02546",
+      "abstract": "We construct and compare two alternative quantizations, as a time-orderable prefactorization algebra and as an algebraic quantum field theory valued in cochain complexes, of a natural collection of free BV theories on the category of $m$-dimensional globally hyperbolic Lorentzian manifolds. Our comparison is realized as an explicit isomorphism of time-orderable prefactorization algebras. The key ingredients of our approach are the retarded and advanced Green's homotopies associated with free BV theories, which generalize retarded and advanced Green's operators to cochain complexes of linear differential operators.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Letters in Mathematical Physics 114, 36 (2024)",
+        "journal": "Letters in Mathematical Physics",
+        "year": 2024,
+        "doi": "10.1007/s11005-024-01784-1",
+        "url": "https://doi.org/10.1007/s11005-024-01784-1",
+        "metadataSource": "https://api.crossref.org/works/10.1007%2Fs11005-024-01784-1",
+        "publishedTitle": "Quantization of Lorentzian free BV theories: factorization algebra vs algebraic quantum field theory"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 12,
+    "row": [
+      "The Sine-Gordon QFT in de Sitter spacetime",
+      "Daniela Cadamuro · Markus B. Fröb · Carolina Moreira Ferrera",
+      "18 April 2024",
+      [],
+      "https://arxiv.org/abs/2404.12324"
+    ],
+    "detail": {
+      "arxivId": "2404.12324",
+      "source": "https://arxiv.org/abs/2404.12324",
+      "abstract": "We consider the massless Sine-Gordon model in de Sitter spacetime, in the regime $β^2 < 4 π$ and using the framework of perturbative algebraic quantum field theory. We show that a Fock space representation exists for the free massless field, but that the natural one-parameter family of vacuum-like states breaks the de Sitter boost symmetries. We prove convergence of the perturbative series for the S matrix in this representation, and construct the interacting Haag-Kastler net of local algebras from the relative S matrices. We show that the net fulfills isotony, locality and de Sitter covariance (in the algebraic adiabatic limit), even though the states that we consider are not invariant. We furthermore prove convergence of the perturbative series for the interacting field and the vertex operators, and verify that the interacting equation of motion holds.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Letters in Mathematical Physics 114, 138 (2024)",
+        "journal": "Letters in Mathematical Physics",
+        "year": 2024,
+        "doi": "10.1007/s11005-024-01882-0",
+        "url": "https://doi.org/10.1007/s11005-024-01882-0",
+        "metadataSource": "https://api.crossref.org/works/10.1007%2Fs11005-024-01882-0",
+        "publishedTitle": "The Sine–Gordon QFT in de Sitter spacetime"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 13,
+    "row": [
+      "Quantum energy inequalities in integrable models with several particle species and bound states",
+      "Henning Bostelmann · Daniela Cadamuro · Jan Mandrysch",
+      "25 January 2023",
+      [],
+      "https://arxiv.org/abs/2302.00063"
+    ],
+    "detail": {
+      "arxivId": "2302.00063",
+      "source": "https://arxiv.org/abs/2302.00063",
+      "abstract": "We investigate lower bounds to the time-smeared energy density, so-called quantum energy inequalities (QEI), in the class of integrable models of quantum field theory. Our main results are a state-independent QEI for models with constant scattering function and a QEI at one-particle level for generic models. In the latter case, we classify the possible form of the stress-energy tensor from first principles and establish a link between the existence of QEIs and the large-rapidity asymptotics of the two-particle form factor of the energy density. Concrete examples include the Bullough-Dodd, the Federbush, and the $O(n)$-nonlinear sigma models.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Annales Henri Poincaré 25, 4497-4542 (2024)",
+        "journal": "Annales Henri Poincaré",
+        "year": 2024,
+        "doi": "10.1007/s00023-023-01409-8",
+        "url": "https://doi.org/10.1007/s00023-023-01409-8",
+        "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00023-023-01409-8",
+        "publishedTitle": "Quantum Energy Inequalities in Integrable Models with Several Particle Species and Bound States"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 14,
+    "row": [
+      "A quantum energy inequality in the Sine--Gordon model",
+      "Markus B. Fröb · Daniela Cadamuro",
+      "14 December 2022",
+      [],
+      "https://arxiv.org/abs/2212.07377"
+    ],
+    "detail": {
+      "arxivId": "2212.07377",
+      "source": "https://arxiv.org/abs/2212.07377",
+      "abstract": "We consider the stress tensor in the massless Sine--Gordon model in the finite regime $β^2 < 4 π$ of the theory. We prove convergence of the renormalised perturbative series for the interacting stress tensor defined using the Bogoliubov formula in an arbitrary Hadamard state, even for the case that the smearing is only along a one-dimensional time-like worldline and not in space-time. We then show that the interacting energy density, as seen by an observer following this worldline, satisfies an absolute lower bound, that is a bound independent of the quantum state. Our proof employs and generalises existing techniques developed for free theories by Flanagan, Fewster and Smith.",
+      "checkedAt": "2026-12-13"
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 15,
+    "row": [
+      "Local operators in the Sine-Gordon model: ∂μφ ∂νφ and the stress tensor",
+      "Markus B. Fröb · Daniela Cadamuro",
+      "18 May 2022",
+      [],
+      "https://arxiv.org/abs/2205.09223"
+    ],
+    "detail": {
+      "arxivId": "2205.09223",
+      "source": "https://arxiv.org/abs/2205.09223",
+      "abstract": "We consider the simplest non-trivial local composite operators in the massless Sine-Gordon model, which are $\\partial_μφ\\, \\partial_νφ$ and the stress tensor $T_{μν}$. We show that even in the finite regime $β^2 < 4 π$ of the theory, these operators need additional renormalisation (beyond the free-field normal-ordering) at each order in perturbation theory. We further prove convergence of the renormalised perturbative series for their expectation values, both in the Euclidean signature and in Minkowski space-time, and for the latter in an arbitrary Hadamard state. Lastly, we show that one must add a quantum correction (proportional to $\\hbar$) to the renormalised stress tensor to obtain a conserved quantity.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Annales Henri Poincaré 27, 1343-1405 (2026)",
+        "journal": "Annales Henri Poincaré",
+        "year": 2026,
+        "doi": "10.1007/s00023-025-01565-z",
+        "url": "https://doi.org/10.1007/s00023-025-01565-z",
+        "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00023-025-01565-z",
+        "publishedTitle": "Local Operators in the Sine-Gordon Model: $$\\partial _\\mu \\phi \\, \\partial _\\nu \\phi $$ and the Stress Tensor"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 16,
+    "row": [
+      "Weakly coupled local particle detectors cannot harvest entanglement",
+      "Maximilian H. Ruep",
+      "24 March 2021",
+      [],
+      "https://arxiv.org/abs/2103.13400"
+    ],
+    "detail": {
+      "arxivId": "2103.13400",
+      "source": "https://arxiv.org/abs/2103.13400",
+      "abstract": "Many states of linear real scalar quantum fields (in particular Reeh-Schlieder states) on flat as well as curved spacetime are entangled on spacelike separated local algebras of observables. It has been argued that this entanglement can be \"harvested\" by a pair of so-called particle detectors, for example singularly or non-locally coupled quantum mechanical harmonic oscillator Unruh detectors. In an attempt to avoid such imperfect coupling, we analyse a model-independent local and covariant entanglement harvesting protocol based on the local probes of a recently proposed measurement theory of quantum fields. We then introduce the notion of a local particle detector concretely given by a local mode of a linear real scalar probe field on possibly curved spacetime and possibly under the influence of external fields. In a non-perturbative analysis we find that local particle detectors cannot harvest entanglement below a critical coupling strength when the corresponding probe fields are initially prepared in quasi-free Reeh-Schlieder states and are coupled to a system field prepared in a quasi-free state. This is a consequence of the fact that Reeh-Schlieder states restrict to truly mixed states on any local mode.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Classical and Quantum Gravity 38, 195029 (2021)",
+        "journal": "Classical and Quantum Gravity",
+        "year": 2021,
+        "doi": "10.1088/1361-6382/ac1b08",
+        "url": "https://doi.org/10.1088/1361-6382/ac1b08",
+        "metadataSource": "https://api.crossref.org/works/10.1088%2F1361-6382%2Fac1b08",
+        "publishedTitle": "Weakly coupled local particle detectors cannot harvest entanglement"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 17,
+    "row": [
+      "Quantum general covariance",
+      "Christian Gaß · José M. Gracia-Bondía · Karl-Henning Rehren",
+      "12 April 2023",
+      [],
+      "https://arxiv.org/abs/2304.09843"
+    ],
+    "detail": {
+      "arxivId": "2304.09843",
+      "source": "https://arxiv.org/abs/2304.09843",
+      "abstract": "The structure of quantum interactions with fields of helicity two (\"gravitons\") is strongly constrained by three principles: positivity (Hilbert space), covariance, and locality of observables. To fulfil them simultaneously, some (non-observable) fields need to be non-local. We work with string-localized fields. The results then follow from the condition that entities closely related to observables, like the S-matrix, be local and string-independent. They in particular reproduce the interactions dictated by general covariance in classical field theory. Graviton-matter couplings are consistent only when the graviton self-interaction is taken into account as well.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Classical and Quantum Gravity 40, 195016 (2023)",
+        "journal": "Classical and Quantum Gravity",
+        "year": 2023,
+        "doi": "10.1088/1361-6382/aceb2b",
+        "url": "https://doi.org/10.1088/1361-6382/aceb2b",
+        "metadataSource": "https://api.crossref.org/works/10.1088%2F1361-6382%2Faceb2b",
+        "publishedTitle": "Quantum general covariance"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 18,
+    "row": [
+      "How the Higgs potential got its shape",
+      "Jens Mund · Karl-Henning Rehren · Bert Schroer",
+      "13 September 2022",
+      [],
+      "https://arxiv.org/abs/2209.06133"
+    ],
+    "detail": {
+      "arxivId": "2209.06133",
+      "source": "https://arxiv.org/abs/2209.06133",
+      "abstract": "String-localized quantum field theory allows renormalizable couplings involving massive vector bosons, without invoking negative-norm states and compensating ghosts. We analyze the most general coupling of a massive vector boson to a scalar field, and find that the scalar field necessarily comes with a quartic potential which has the precise shape of the shifted Higgs potential. In other words: the shape of the Higgs potential has not to be assumed, but arises as a consistency condition among fundamental principles of QFT: Hilbert space, causality, and covariance. The consistency can be achieved by relaxing the localization properties of auxiliary quantities, including interacting charged fields, while observable fields and the S-matrix are not affected. This is an instance of the \"L-V formalism\" - a novel model-independent scheme that can be used as a tool to \"renormalize the non-renormalizable\" by adding a total derivative to the interaction.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Nucl. Phys. B987 (2023) 116109",
+        "doi": "10.1016/j.nuclphysb.2023.116109",
+        "url": "https://doi.org/10.1016/j.nuclphysb.2023.116109",
+        "metadataSource": "https://arxiv.org/abs/2209.06133"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 19,
+    "row": [
+      "Causal Lie products of free fields and the emergence of quantum field theory",
+      "Detlev Buchholz · Roberto Longo · Karl-Henning Rehren",
+      "1 April 2022",
+      [],
+      "https://arxiv.org/abs/2204.00225"
+    ],
+    "detail": {
+      "arxivId": "2204.00225",
+      "source": "https://arxiv.org/abs/2204.00225",
+      "abstract": "All causal Lie products of solutions of the Klein-Gordon equation and the wave equation in Minkowski space are determined. The results shed light on the origin of the algebraic structures underlying quantum field theory.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Foundations of Physics 52, 108 (2022)",
+        "journal": "Foundations of Physics",
+        "year": 2022,
+        "doi": "10.1007/s10701-022-00629-y",
+        "url": "https://doi.org/10.1007/s10701-022-00629-y",
+        "metadataSource": "https://api.crossref.org/works/10.1007%2Fs10701-022-00629-y",
+        "publishedTitle": "Causal Lie Products of Free Fields and the Emergence of Quantum Field Theory"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 20,
+    "row": [
+      "Quantum Operations on Conformal Nets",
+      "Marcel Bischoff · Simone Del Vecchio · Luca Giorgetti",
+      "29 April 2022",
+      [],
+      "https://arxiv.org/abs/2204.14105"
+    ],
+    "detail": {
+      "arxivId": "2204.14105",
+      "source": "https://arxiv.org/abs/2204.14105",
+      "abstract": "On a conformal net $\\mathcal{A}$, one can consider collections of unital completely positive maps on each local algebra $\\mathcal{A}(I)$, subject to natural compatibility, vacuum preserving and conformal covariance conditions. We call \\emph{quantum operations} on $\\mathcal{A}$ the subset of extreme such maps. The usual automorphisms of $\\mathcal{A}$ (the vacuum preserving invertible unital *-algebra morphisms) are examples of quantum operations, and we show that the fixed point subnet of $\\mathcal{A}$ under all quantum operations is the Virasoro net generated by the stress-energy tensor of $\\mathcal{A}$. Furthermore, we show that every irreducible conformal subnet $\\mathcal{B}\\subset\\mathcal{A}$ is the fixed points under a subset of quantum operations. When $\\mathcal{B}\\subset\\mathcal{A}$ is discrete (or with finite Jones index), we show that the set of quantum operations on $\\mathcal{A}$ that leave $\\mathcal{B}$ elementwise fixed has naturally the structure of a compact (or finite) hypergroup, thus extending some results of [Bis17]. Under the same assumptions, we provide a Galois correspondence between intermediate conformal nets and closed subhypergroups. In particular, we show that intermediate conformal nets are in one-to-one correspondence with intermediate subfactors, extending a result of Longo in the finite index/completely rational conformal net setting [Lon03].",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Reviews in Mathematical Physics 35, 2350007 (2023)",
+        "journal": "Reviews in Mathematical Physics",
+        "year": 2023,
+        "doi": "10.1142/s0129055x23500071",
+        "url": "https://doi.org/10.1142/s0129055x23500071",
+        "metadataSource": "https://api.crossref.org/works/10.1142%2Fs0129055x23500071",
+        "publishedTitle": "Quantum operations on conformal nets"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 21,
+    "row": [
+      "Galois Correspondence and Fourier Analysis on Local Discrete Subfactors",
+      "Marcel Bischoff · Simone Del Vecchio · Luca Giorgetti",
+      "20 July 2021",
+      [],
+      "https://arxiv.org/abs/2107.09345"
+    ],
+    "detail": {
+      "arxivId": "2107.09345",
+      "source": "https://arxiv.org/abs/2107.09345",
+      "abstract": "Discrete subfactors include a particular class of infinite index subfactors and all finite index ones. A discrete subfactor is called local when it is braided and it fulfills a commutativity condition motivated by the study of inclusion of Quantum Field Theories in the algebraic Haag-Kastler setting. In [BDG21], we proved that every irreducible local discrete subfactor arises as the fixed point subfactor under the action of a canonical compact hypergroup. In this work, we prove a Galois correspondence between intermediate von Neumann algebras and closed subhypergroups, and we study the subfactor theoretical Fourier transform in this context. Along the way, we extend the main results concerning $α$-induction and $σ$-restriction for braided subfactors previously known in the finite index case.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Annales Henri Poincaré 23, 2979-3020 (2022)",
+        "journal": "Annales Henri Poincaré",
+        "year": 2022,
+        "doi": "10.1007/s00023-022-01154-4",
+        "url": "https://doi.org/10.1007/s00023-022-01154-4",
+        "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00023-022-01154-4",
+        "publishedTitle": "Galois Correspondence and Fourier Analysis on Local Discrete Subfactors"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 22,
+    "row": [
+      "Distortion for multifactor bimodules and representations of multifusion categories",
+      "Marcel Bischoff · Ian Charlesworth · Samuel Evington · Luca Giorgetti · David Penneys",
+      "2 October 2020",
+      [],
+      "https://arxiv.org/abs/2010.01067"
+    ],
+    "detail": {
+      "arxivId": "2010.01067",
+      "source": "https://arxiv.org/abs/2010.01067",
+      "abstract": "We call a von Neumann algebra with finite dimensional center a multifactor. We introduce an invariant of bimodules over $\\rm II_1$ multifactors that we call modular distortion, and use it to formulate two classification results. We first classify finite depth finite index connected hyperfinite $\\rm II_1$ multifactor inclusions $A\\subset B$ in terms of the standard invariant (a unitary planar algebra), together with the restriction to $A$ of the unique Markov trace on $B$. The latter determines the modular distortion of the associated bimodule. Three crucial ingredients are Popa's uniqueness theorem for such inclusions which are also homogeneous, for which the standard invariant is a complete invariant, a generalized version of the Ocneanu Compactness Theorem, and the notion of Morita equivalence for inclusions. Second, we classify fully faithful representations of unitary multifusion categories into bimodules over hyperfinite $\\rm II_1$ multifactors in terms of the modular distortion. Every possible distortion arises from a representation, and we characterize the proper subset of distortions that arise from connected $\\rm II_1$ multifactor inclusions.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "Documenta Mathematica 30, 497-586 (2025)",
+        "journal": "Documenta Mathematica",
+        "year": 2025,
+        "doi": "10.4171/dm/1011",
+        "url": "https://doi.org/10.4171/dm/1011",
+        "metadataSource": "https://api.crossref.org/works/10.4171%2Fdm%2F1011",
+        "publishedTitle": "Distortion for multifactor bimodules and representations of multifusion categories"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  },
+  {
+    "i": 23,
+    "row": [
+      "Compact Hypergroups from Discrete Subfactors",
+      "Marcel Bischoff · Simone Del Vecchio · Luca Giorgetti",
+      "24 July 2020",
+      [],
+      "https://arxiv.org/abs/2007.12384"
+    ],
+    "detail": {
+      "arxivId": "2007.12384",
+      "source": "https://arxiv.org/abs/2007.12384",
+      "abstract": "Conformal inclusions of chiral conformal field theories, or more generally inclusions of quantum field theories, are described in the von Neumann algebraic setting by nets of subfactors, possibly with infinite Jones index if one takes non-rational theories into account. With this situation in mind, we study in a purely subfactor theoretical context a certain class of braided discrete subfactors with an additional commutativity constraint, that we call locality, and which corresponds to the commutation relations between field operators at space-like distance in quantum field theory. Examples of subfactors of this type come from taking a minimal action of a compact group on a factor and considering the fixed point subalgebra. We show that to every irreducible local discrete subfactor $\\mathcal{N}\\subset\\mathcal{M}$ of type ${I\\!I\\!I}$ there is an associated canonical compact hypergroup (an invariant for the subfactor) which acts on $\\mathcal{M}$ by unital completely positive (ucp) maps and which gives $\\mathcal{N}$ as fixed points. To show this, we establish a duality pairing between the set of all $\\mathcal{N}$-bimodular ucp maps on $\\mathcal{M}$ and a certain commutative unital $C^*$-algebra, whose spectrum we identify with the compact hypergroup. If the subfactor has depth 2, the compact hypergroup turns out to be a compact group. This rules out the occurrence of compact \\emph{quantum} groups acting as global gauge symmetries in local conformal field theory.",
+      "checkedAt": "2026-12-13",
+      "publication": {
+        "citation": "J. Funct. Anal. 281 (2021) 109004",
+        "doi": "10.1016/j.jfa.2021.109004",
+        "url": "https://doi.org/10.1016/j.jfa.2021.109004",
+        "metadataSource": "https://arxiv.org/abs/2007.12384"
+      }
+    },
+    "lqpSource": "https://www.lqp2.org/search",
+    "lqpDiscovery": "Indexed LQP2 author/keyword listings, verified 13 December 2026"
+  }
+]
