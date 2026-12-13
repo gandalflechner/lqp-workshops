@@ -229,7 +229,7 @@ Search title, author, year or keywords…
 
 ## papers-search-hint
 
-Combine terms in any order, e.g. Buchh 2026.
+Combine terms in any order.
 
 ## people-search-placeholder
 
