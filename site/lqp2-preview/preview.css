@@ -50,3 +50,5 @@ aside .panel h2{font-family:Plex,Arial,sans-serif;font-size:23px;font-weight:700
 .feed-note{font-size:14px;color:var(--muted);margin:14px 0}.feed-controls{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:24px;flex-wrap:wrap}.feed-controls p{font-size:14px;color:var(--muted);margin:0}.feed-controls button{font-size:15px}
 
 .entry .meta{align-items:center;flex-wrap:wrap;font-size:13px;gap:14px}.item-type{display:inline-flex;align-items:center;gap:7px;letter-spacing:.07em;font-size:11px}.item-type svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}.item-type-paper{color:var(--accent)}.item-type-event{color:var(--teal)}.item-type-job{color:#95602f}html[data-mode=dark] .item-type-job{color:#d7aa7b}
+
+.item-type-person{color:var(--teal)}
