@@ -362,17 +362,19 @@
   },
   "Huzihiro Araki": {
     "status": "in-memoriam",
-    "lifeDates": "d. 2022",
+    "lifeDates": "1932–2022",
     "memorialUrl": "https://www.kurims.kyoto-u.ac.jp/en/notice2.html",
     "affiliationStatus": "historical",
-    "affiliationCheckedAt": "2026-12-13"
+    "affiliationCheckedAt": "2026-12-13",
+    "lifeDatesSource": "https://www.deutsche-biographie.de/134152417.html"
   },
   "Jacques Bros": {
     "status": "in-memoriam",
-    "lifeDates": "d. 2023",
+    "lifeDates": "1934–2023",
     "memorialUrl": "https://www.ipht.fr/2023/02/deces-de-jacques-bros-physicien-a-l-ipht/",
     "affiliationStatus": "historical",
-    "affiliationCheckedAt": "2026-12-13"
+    "affiliationCheckedAt": "2026-12-13",
+    "lifeDatesSource": "https://indico.in2p3.fr/event/30681/contributions/131282/attachments/80968/119147/photos_hommage.pdf"
   },
   "Sergio Doplicher": {
     "status": "in-memoriam",
