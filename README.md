@@ -76,10 +76,23 @@ Run `make -C tex all` to build the complete history, compact history and speaker
 index. Run `make -C tex package` for the source ZIP. Published downloads are in
 `site/downloads/`, and their website links are set in `site/data/downloads.json`.
 
-## Editing the LQP2 preview front page
+## Editing the LQP2 preview text
 
-Edit [`site/lqp2-preview/front-page.md`](site/lqp2-preview/front-page.md) for the front-page title, introduction, section headings, sidebar wording, search labels and buttons. Keep the `## section-name` headings unchanged; edit the text beneath them. Blank lines in `introduction` separate paragraphs, and links use `[label](https://address)`. Separate title lines produce line breaks. Leave `preview-label` empty to hide the preview badge. Keep `{shown}` and `{total}` in the feed-count message. This intentionally supports plain text, paragraphs and links, rather than arbitrary HTML or full Markdown.
+Edit [`site/lqp2-preview/site-text.md`](site/lqp2-preview/site-text.md) for the front-page copy, all subpage titles/subtitles, the About page, navigation and footer labels, sidebar wording, search labels and buttons. Keep the `## section-name` headings unchanged; edit the text beneath them. Blank lines in `introduction` separate paragraphs, and links use `[label](https://address)`. Separate title lines produce line breaks. Leave `preview-label` empty to hide the preview badge. Keep `{shown}` and `{total}` in the feed-count message. This intentionally supports plain text, paragraphs and links, rather than arbitrary HTML or full Markdown.
 
 Commit changes to `main`; the existing GitHub Pages workflow publishes them. No JavaScript edit or local build is needed for wording changes. Test locally using an HTTP server rather than opening index.html as a file, because the text is fetched at runtime.
 
-Paper, event, job and person records remain in `preview.js`; the About page and shared navigation/footer text have not been moved into this front-page file.
+Paper, event, job and person records remain in `preview.js`. The former `front-page.md` has been renamed to `site-text.md`; edit the new file. For example, `jobs-page-title` controls “Opportunities” and `jobs-page-description` controls its subtitle. The `about-body` section also supports `###` subheadings and `-` bullet lists.
+
+## LQP54 conference subsite
+
+Published at https://gandalflechner.github.io/lqp-workshops/lqp54/. Edit
+[`site/lqp54/site-text.md`](site/lqp54/site-text.md) for the conference copy,
+programme and practical information. Commit to main to publish. The site uses
+the shared LQP2 fonts, logo, palette and system-default dark/light mode.
+
+Only Erlangen and spring 2027 are currently announced; do not replace the
+placeholders with unconfirmed dates, speakers or venue details. This directory
+is currently part of the workshop repository. Folder-only GitHub write access
+has not been set up; a separate repository/deployment is needed before giving
+conference organisers independent write access.

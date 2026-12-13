@@ -59,7 +59,7 @@ function chronologyDateRange(w) {
 }
 function renderUpcomingWorkshops() {
   if (!UPCOMING_WORKSHOPS.length) return '';
-  return `<section class="upcoming-workshops" aria-labelledby="upcoming-title"><div class="upcoming-heading"><span class="eyebrow">NEXT IN THE SERIES</span><h2 id="upcoming-title">Upcoming workshops</h2></div><div class="upcoming-grid">${UPCOMING_WORKSHOPS.map(w => `<article class="upcoming-workshop"><span class="upcoming-number">LQP ${w.number}</span><div><h3>${esc(w.city)}</h3><p>${esc(w.season)} ${w.year}</p></div></article>`).join('')}</div><p class="upcoming-note">Exact dates and further details will be announced.</p></section>`;
+  return `<section class="upcoming-workshops" aria-labelledby="upcoming-title"><div class="upcoming-heading"><span class="eyebrow">NEXT IN THE SERIES</span><h2 id="upcoming-title">Upcoming workshops</h2></div><div class="upcoming-grid">${UPCOMING_WORKSHOPS.map(w => `<article class="upcoming-workshop"><span class="upcoming-number">LQP ${w.number}</span><div><h3>${w.number===54?'<a href="lqp54/">'+esc(w.city)+'</a>':esc(w.city)}</h3><p>${esc(w.season)} ${w.year}</p></div></article>`).join('')}</div><p class="upcoming-note">Exact dates and further details will be announced.</p></section>`;
 }
 function renderLatestWorkshops() {
   const latest = [...data].sort((a,b) => b.number-a.number).slice(0,2);
