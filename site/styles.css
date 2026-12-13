@@ -190,3 +190,5 @@ select option{background:var(--paper);color:var(--ink)}
 .view-heading{position:relative;padding-right:170px;min-height:144px}
 .view-heading .page-logo{position:absolute;top:0;right:0}
 @media(max-width:700px){.programme-logo.lqp-mark,.page-logo.lqp-mark{width:96px;height:96px}.view-heading{padding-right:112px;min-height:96px}}
+
+.venue-map-marker.is-upcoming .venue-map-dot{fill:var(--paper);fill-opacity:1;stroke:var(--gold);stroke-width:2.5}.venue-map-legend i.upcoming{background:var(--paper);border:2px solid var(--gold)}.venue-map-detail.is-empty{display:block;min-height:0;padding:17px 22px}.venue-map-marker.is-upcoming.is-selected .venue-map-dot{fill:var(--gold)}

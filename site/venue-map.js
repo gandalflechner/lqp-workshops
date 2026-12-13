@@ -7,11 +7,11 @@ const locations = {
   'Erlangen': [11.005, 49.590], 'Goslar': [10.428, 51.906],
   'Garching': [11.651, 48.249], 'Florence': [11.255, 43.770],
   'Cardiff (virtual)': [-3.179, 51.481], 'Poznań': [16.925, 52.407],
-  'Hannover': [9.732, 52.375]
+  'Hannover': [9.732, 52.375], 'Budapest': [19.040, 47.498]
 };
 const regions = {
   europe: [-6.5, 42.6, 20.5, 55.8],
-  germany: [5.5, 47.2, 18.3, 54.8]
+  germany: [5.5, 46.8, 20.5, 54.8]
 };
 const countryLabels = [
   ['FRANCE', 2, 47], ['GERMANY', 10.3, 50.1], ['POLAND', 18, 50.5],
@@ -33,24 +33,25 @@ export async function mountVenueMap(root, workshops) {
   const groups = Object.entries(locations).map(([city, coordinates]) => ({
     city, coordinates, workshops: workshops.filter(w => w.city === city)
   })).filter(group => group.workshops.length);
+  // Preview the announced venue without adding it to historical counts.
+  groups.push({city:'Budapest', coordinates:locations.Budapest, workshops:[], upcoming:true});
   const missing = workshops.filter(w => !locations[w.city]);
-  let region = 'europe', selected = 'Göttingen';
+  let region = 'europe', selected = '';
   let locationFits = () => true;
-  if (!groups.some(g => g.city === selected)) selected = groups[0]?.city;
-  if (!selected) return;
   root.innerHTML = `
     <div class="venue-map-toolbar">
       <div class="venue-map-regions" role="group" aria-label="Map area">
-        <button type="button" data-map-region="europe" aria-pressed="true">Europe</button>
-        <button type="button" data-map-region="germany" aria-pressed="false">Germany</button>
+        <button type="button" data-map-region="europe" aria-pressed="true">Wider view</button>
+        <button type="button" data-map-region="germany" aria-pressed="false">Closer view</button>
       </div>
       <label class="venue-map-select">Location <select aria-label="Select a workshop location">
+        <option value="">Choose a location</option>
         ${[...groups].sort((a,b) => a.city.localeCompare(b.city)).map(g =>
           `<option ${g.city === selected ? 'selected' : ''}>${escapeHTML(g.city)}</option>`).join('')}
       </select></label>
     </div>
     <div class="venue-map-canvas" aria-busy="true"><p class="venue-map-loading">Loading venue map…</p></div>
-    <p class="venue-map-mobile-hint">Swipe the map sideways, or choose a location above.</p><div class="venue-map-legend"><span><i></i>Host city · larger circles indicate more workshops</span><span><i class="virtual"></i>Virtual meeting</span></div>
+    <p class="venue-map-mobile-hint">Swipe the map sideways, or choose a location above.</p><div class="venue-map-legend"><span><i></i>Host city · larger circles indicate more workshops</span><span><i class="virtual"></i>Virtual meeting</span><span><i class="upcoming"></i>Upcoming venue</span></div>
     <div class="venue-map-detail" aria-live="polite" aria-atomic="true"></div>
     <p class="venue-map-credit">City-level locations; Cardiff hosted an online meeting. Map: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> (public domain).${missing.length ? ` ${missing.length} workshop(s) have no mapped location.` : ''}</p>`;
   const canvas = root.querySelector('.venue-map-canvas');
@@ -65,6 +66,15 @@ export async function mountVenueMap(root, workshops) {
       marker.classList.toggle('is-selected', active);
       marker.setAttribute('aria-pressed', String(active));
     });
+    detail.classList.toggle('is-empty', !group);
+    if (!group) {
+      detail.innerHTML = '<p>Select a city to explore its workshops.</p>';
+      return;
+    }
+    if (group.upcoming) {
+      detail.innerHTML = '<div><span class="eyebrow">UPCOMING VENUE</span><h3>Budapest</h3><p>LQP 55 · Autumn 2027</p></div><div class="venue-map-workshops"><p>Dates and programme to be announced. This preview marker is not included in the historical workshop totals.</p></div>';
+      return;
+    }
     const years = [...new Set(group.workshops.map(w => w.start.slice(0,4)))];
     detail.innerHTML = `<div><span class="eyebrow">${group.city.includes('(virtual)') ? 'ONLINE HOST' : 'HOST CITY'}</span>
       <h3>${escapeHTML(group.city)}</h3><p>${group.workshops.length} ${group.workshops.length === 1 ? 'workshop' : 'workshops'} · ${years.length === 1 ? years[0] : `${years[0]}–${years.at(-1)}`}</p></div>
@@ -87,7 +97,7 @@ export async function mountVenueMap(root, workshops) {
       return x >= pad && x <= width-pad && y >= pad && y <= height-pad;
     };
     locationFits = visible;
-    if (!visible(locations[selected])) selected = 'Göttingen';
+    if (selected && !visible(locations[selected])) selected = '';
     const path = rings => rings.map(ring => ring.map((point,i) => {
       const [x,y] = project(point); return `${i ? 'L' : 'M'}${x.toFixed(1)},${y.toFixed(1)}`;
     }).join('')+'Z').join('');
@@ -101,7 +111,7 @@ export async function mountVenueMap(root, workshops) {
     const placed = [];
     visibleGroups.forEach(group => {
       const [anchorX,anchorY] = project(group.coordinates);
-      const radius = 4+2*Math.sqrt(group.workshops.length), hit = Math.max(radius+4,12);
+      const radius = group.upcoming ? 6 : 4+2*Math.sqrt(group.workshops.length), hit = Math.max(radius+4,12);
       let x=anchorX,y=anchorY;
       const fits = (a,b) => placed.every(p => Math.hypot(a-p.x,b-p.y) > hit+p.hit+3);
       search: for (let distance=0;distance<=120;distance+=12) {
@@ -128,14 +138,15 @@ export async function mountVenueMap(root, workshops) {
         }
       }
       const count = g.workshops.length;
-      return `<g class="venue-map-marker ${g.city.includes('(virtual)') ? 'is-virtual' : ''} ${hideLabel ? 'quiet-label' : ''}" transform="translate(${x.toFixed(1)},${y.toFixed(1)})" data-map-city="${escapeHTML(g.city)}" role="button" tabindex="0" aria-pressed="false" aria-label="${escapeHTML(g.city)}: ${count} ${count === 1 ? 'workshop' : 'workshops'}. Show programmes.">
-        <title>${escapeHTML(g.city)} · ${count} ${count === 1 ? 'workshop' : 'workshops'}</title>
+      const description = g.upcoming ? 'Upcoming LQP 55 · Autumn 2027' : `${count} ${count === 1 ? 'workshop' : 'workshops'}`;
+      return `<g class="venue-map-marker ${g.city.includes('(virtual)') ? 'is-virtual' : ''} ${g.upcoming ? 'is-upcoming' : ''} ${hideLabel ? 'quiet-label' : ''}" transform="translate(${x.toFixed(1)},${y.toFixed(1)})" data-map-city="${escapeHTML(g.city)}" role="button" tabindex="0" aria-pressed="false" aria-label="${escapeHTML(g.city)}: ${description}. Show details.">
+        <title>${escapeHTML(g.city)} · ${description}</title>
         <circle class="venue-map-hit" r="${hit}"/>
         <circle class="venue-map-dot" r="${radius.toFixed(2)}"/>
         <text class="venue-map-city-label" x="${dx}" y="${dy}" text-anchor="${dx<0?'end':dx===0?'middle':'start'}">${escapeHTML(label)}</text></g>`;
     }).join('');
     canvas.innerHTML = `<svg viewBox="0 0 ${width} ${height}" role="group" aria-labelledby="venue-map-title venue-map-description">
-      <title id="venue-map-title">LQP workshop locations in ${region === 'europe' ? 'Europe' : 'Germany'}</title>
+      <title id="venue-map-title">LQP workshop locations · ${region === 'europe' ? 'wider view' : 'closer view'}</title>
       <desc id="venue-map-description">Select a city to see its workshops. Circle size indicates workshop count. The location selector also lists every host city.</desc>
       <defs><clipPath id="venue-map-clip"><rect width="${width}" height="${height}" rx="3"/></clipPath></defs>
       <g clip-path="url(#venue-map-clip)"><g aria-hidden="true">${land}
@@ -160,7 +171,7 @@ export async function mountVenueMap(root, workshops) {
   showDetails();
   select.addEventListener('change',() => {
     selected=select.value;
-    if (geography && !locationFits(locations[selected])) {region='europe';drawMap();}
+    if (selected && geography && !locationFits(locations[selected])) {region='europe';drawMap();}
     else showDetails();
   });
   root.querySelectorAll('[data-map-region]').forEach(button => button.addEventListener('click',() => {
