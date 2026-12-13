@@ -1,5 +1,5 @@
 /* Shared SVG map camera: screen-space clustering, pan, wheel/pinch zoom and keys. */
-window.clusterMapPoints=function(points,project,distance=34){
+window.clusterMapPoints=function(points,project,distance=20){
  const clusters=[];
  for(const point of points){
   const [x,y]=project(point.coordinates);let cluster=clusters.find(c=>Math.hypot(x-c.x,y-c.y)<distance);
@@ -7,11 +7,12 @@ window.clusterMapPoints=function(points,project,distance=34){
   cluster.members.push(point);const n=cluster.members.length;
   cluster.x+=(x-cluster.x)/n;cluster.y+=(y-cluster.y)/n;
  }
- return clusters.map(c=>c.members.length===1?c.members[0]:{
+ // Small groups remain separate; the map layouts offset them with leader lines.
+ return clusters.flatMap(c=>c.members.length<5?c.members:[{
   city:'cluster:'+c.members.map(m=>m.city).join('|'),isCluster:true,members:c.members,
   coordinates:c.members[0].coordinates,screen:[c.x,c.y],
   people:c.members.flatMap(m=>m.people||[]),workshops:c.members.flatMap(m=>m.workshops||[])
- });
+ }]);
 };
 window.mountMapNavigation=function(canvas,redraw){
  const state={k:1,x:0,y:0};let size=[1000,440],frame=0,moved=false,down=null,suppressUntil=0;
@@ -50,5 +51,5 @@ window.mountMapNavigation=function(canvas,redraw){
    factor=Math.max(2,Math.min((size[0]-140)/Math.max(1,right-left),(size[1]-120)/Math.max(1,bottom-top)));
   }
   state.x+=size[0]/2-at[0];state.y+=size[1]/2-at[1];zoom(factor);
- },get radius(){return 34*size[0]/Math.max(1,canvas.clientWidth)}};
+ },get radius(){return 20*size[0]/Math.max(1,canvas.clientWidth)}};
 };
