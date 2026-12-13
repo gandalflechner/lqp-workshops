@@ -1926,7 +1926,15 @@ function peopleGroups(query='',selectedCity='') {
  return [...grouped].sort(([a],[b])=>groupOrder(a)-groupOrder(b)||a.localeCompare(b,'en')).map(([city,rows])=>`${city==='Alumni'?`<details id="people-alumni" class="people-group people-alumni"${query.trim()||selectedCity?' open':''}><summary><h2>Alumni <span class="alumni-description">Some of our former members</span></h2><span class="alumni-toggle" aria-hidden="true"></span></summary><p class="alumni-note">Former community members.</p>`:`<section${city==='In memoriam'?' id="people-memorial"':''} class="people-group${city==='In memoriam'?' people-memorial':''}"><h2>${escapeText(city)}</h2>${city==='In memoriam'?'<p class="memorial-note">Remembering colleagues who have passed away. Affiliations are historical.</p>':''}`}<ul>${rows.slice().sort((a,b)=>a[3].localeCompare(b[3],'en')).map(([name,,institution])=>{const homepage=personHomepage(name),email=personEmail(name),profile=personMetadata(name);if(profile.status==='in-memoriam')return `<li class="person-row memorial-row"><strong><a href="${personURL(name)}">${escapeText(name)}</a>${profile.lifeDates?` <span class="memorial-dates">${escapeText(profile.lifeDates)}</span>`:''}</strong><span class="person-affiliation">${escapeText(institution)}</span><span class="memorial-links">${profile.memorialUrl?`<a href="${escapeText(profile.memorialUrl)}">Remembrance ↗</a>`:''}${profile.memorialSnapshot?`<a href="${escapeText(profile.memorialSnapshot)}">Saved copy</a>`:''}</span></li>`;return `<li class="person-row"><strong><a href="${personURL(name)}">${escapeText(name)}</a>${personStatus(name,true)}</strong><span class="person-affiliation">${escapeText(institution)}${affiliationNote(name)}</span><span class="person-email">${email?`<a href="mailto:${escapeText(email)}" aria-label="Email ${escapeText(name)}">${escapeText(email)}</a>`:'<span class="person-unset" aria-label="No email provided">—</span>'}</span><span class="person-homepage">${homepage?`<a href="${escapeText(homepage)}" target="_blank" rel="noopener noreferrer" aria-label="Homepage of ${escapeText(name)}">Homepage ↗</a>`:'<span class="person-unset" aria-label="No homepage provided">—</span>'}</span></li>`}).join('')}</ul>${city==='Alumni'?'</details>':'</section>'}`).join('')||'<p class="empty">No people match this search. Try a name, city or institution.</p>';
 }
 
-let workshopTalks=[], workshopTalkState='loading';
+let workshopTalks=[], workshopEditions=[], workshopTalkState='loading';
+function indexWorkshopEditions(workshops){
+ return workshops.slice().sort((a,b)=>b.number-a.number).map(w=>({
+  type:'LQP workshops',title:`LQP ${w.number} · ${w.city}`,
+  detail:[w.venue,[w.start,w.end!==w.start?w.end:''].filter(Boolean).join(' – ')].filter(Boolean).join(' · '),
+  text:[`LQP${w.number}`,`LQP ${w.number}`,'workshop',w.city,w.venue,w.start,w.end].filter(Boolean).join(' '),
+  url:`../#programme/${w.number}`
+ }));
+}
 function indexWorkshopTalks(workshops){
  return workshops.slice().sort((a,b)=>b.number-a.number).flatMap(w=>(w.days||[]).flatMap(day=>(day.entries||[]).filter(e=>e.kind==='talk').map(e=>({
   type:'LQP workshop talks', title:e.title||'Untitled talk',
@@ -1941,7 +1949,7 @@ async function loadWorkshopTalks(){
  try{
   const response=await fetch('../data/archive-data.json');
   if(!response.ok)throw new Error('Workshop archive unavailable');
-  workshopTalks=indexWorkshopTalks(await response.json());workshopTalkState='ready';
+  const workshops=await response.json();workshopTalks=indexWorkshopTalks(workshops);workshopEditions=indexWorkshopEditions(workshops);workshopTalkState='ready';
  }catch{workshopTalkState='error'}
  updateLiveSearch();
  if(location.hash.startsWith('#person?'))render();
@@ -1987,13 +1995,14 @@ function globalResults(query){
  const terms=normaliseSearch(query).trim().split(/\s+/).filter(Boolean);
  if(!terms.length)return '<p class="empty">Search by name, topic, place or year. Combine terms, for example <strong>Buchh 2026</strong>.</p>';
  const items=[
+ ...workshopEditions,
  ...workshopTalks,
  ...[...new Set(people.map(p=>p[1]).filter(Boolean))].sort((a,b)=>a.localeCompare(b)).map(city=>({type:'Places',title:city,detail:'View people in '+city,text:city,url:'#people?city='+encodeURIComponent(city)})),
  ...papers.map((p,i)=>({type:'Papers',title:p[0],abstract:paperDetails[p.id]?.abstract||'',authors:authorNames(p),date:p[2],detail:p[1]+' · '+p[2],text:paperSearchText(p),url:paperURL(p)})),
  ...people.map(p=>({type:'People',title:p[0],detail:p[1]+' · '+p[2],text:p.slice(0,3).join(' '),url:personURL(p[0])})),
  ...communityEvents.map((e,i)=>({type:'Events',title:e.title,detail:e.place+' · Event dates: '+e.date,text:[e.title,e.subtitle||'',e.place,e.date,e.kind].join(' '),url:'#event-'+i})),
- {type:'Events',title:'LQP 54 · Erlangen',detail:'Spring 2027 · dates to be announced',text:'LQP 54 workshop Erlangen spring 2027',url:'../lqp54/'},
- {type:'Events',title:'LQP 55 · Budapest',detail:'Autumn 2027 · dates to be announced',text:'LQP 55 workshop Budapest autumn 2027',url:'#events'},
+ {type:'LQP workshops',title:'LQP 54 · Erlangen',detail:'Spring 2027 · dates to be announced',text:'LQP54 LQP 54 workshop Erlangen spring 2027',url:'../lqp54/'},
+ {type:'LQP workshops',title:'LQP 55 · Budapest',detail:'Autumn 2027 · dates to be announced',text:'LQP55 LQP 55 workshop Budapest autumn 2027',url:'#events'},
  {type:'Jobs',title:'Junior Professor in Mathematical Physics / Theoretical Mathematics',detail:'FAU Erlangen · archived · deadline 20 September 2026',text:'Junior Professor Mathematical Physics Theoretical Mathematics FAU Erlangen archived 20 September 2026',url:'#jobs'},
  {type:'Jobs',title:'PhD Positions in Physics (including mathematical physics)',detail:'Pavia, Italy · archived · deadline 30 June 2026',text:'PhD positions physics mathematical Pavia Italy archived 30 June 2026',url:'#jobs'},
  {type:'Books',title:'Local Quantum Physics: Fields, Particles, Algebras',detail:'Rudolf Haag · second edition · Springer, 1996',text:'Local Quantum Physics Fields Particles Algebras Rudolf Haag second edition Springer 1996',url:'#bibliography'},
@@ -2002,7 +2011,7 @@ function globalResults(query){
  ];
  const archiveNotice=workshopTalkState==='loading'?'<p role="status">Loading workshop talks…</p>':workshopTalkState==='error'?'<p role="status">Workshop talks could not be loaded. <a href="../#talks">Browse the workshop archive</a>.</p>':'';
  const found=items.filter(item=>terms.every(t=>normaliseSearch(item.text+(document.querySelector('#exclude-abstracts').checked?'':' '+(item.abstract||''))).includes(t)));
- const categoryOrder=['People','Papers','Places','Events','Jobs','Books','Pages','LQP workshop talks'];
+ const categoryOrder=['People','Papers','Places','LQP workshops','Events','Jobs','Books','Pages','LQP workshop talks'];
  const groups=new Map();found.forEach(item=>{if(!groups.has(item.type))groups.set(item.type,[]);groups.get(item.type).push(item)});
  return archiveNotice+`<p class="global-result-count" role="status">${found.length} ${found.length===1?'result':'results'} for <strong>${escapeText(query)}</strong> · LQP2 preview and workshop archive</p>`+([...groups].sort(([a],[b])=>categoryOrder.indexOf(a)-categoryOrder.indexOf(b)).map(([type,rows])=>`<section class="global-result-group"><h2>${type} <span>${rows.length}</span></h2>${rows.map(item=>`<article><h3><a href="${escapeText(item.url)}">${escapeText(item.title)}</a></h3><p>${resultDetail(item)}</p></article>`).join('')}</section>`).join('')||'<p class="empty">No matches in this preview. Try fewer words or another name, place or topic.</p>');
 }
