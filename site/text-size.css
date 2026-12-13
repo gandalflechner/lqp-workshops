@@ -33,3 +33,9 @@ button.text-size-toggle{width:68px;height:38px}
 .navigation .controls #theme{grid-column:3;grid-row:1}
 .navigation .controls #login{grid-column:1/-1;grid-row:2;border:1px solid var(--teal);border-radius:4px;padding:7px 11px;color:var(--teal);font-size:13px;line-height:1.2;white-space:nowrap}
 .navigation .controls #login:hover{background:var(--green)}
+
+/* Align the toolbar with the menu's first row without shifting on text resize. */
+.navigation nav a{display:flex;align-items:center;min-height:64px}
+.navigation .controls{margin-top:13px;align-items:center}
+@media(max-width:850px){.navigation .controls{margin-top:5px}}
+@media(max-width:700px){.navigation .controls{margin-top:3px}.navigation nav a{min-height:44px}}
