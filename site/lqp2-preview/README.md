@@ -27,3 +27,5 @@ Affiliation corrections checked 13 December 2026:
 - Francesca Arici — Leiden University. Researcher's current homepage: https://fraarici.github.io/
 
 Spot checks also confirmed Cadamuro in Leipzig, Murro in Genoa and Giorgetti in Rome. Other original directory entries have not all been verified as current.
+
+Homepage welcome text supplied by the site owner. About text copied from https://www.lqp2.org/about (public search index, 13 December 2026), retaining its original wording including the Göttingen-group description.
