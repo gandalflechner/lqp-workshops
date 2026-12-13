@@ -233,11 +233,13 @@ function renderStatistics() {
       const year = button.dataset.year, active = years.has(year);
       button.classList.toggle('is-venue-year',active);
       const count = stats.years.find(y => String(y.year) === year).count;
-      const description = `${year}: ${plural(count,'workshop')}${active ? `; hosted by ${city}` : ''}`;
+      const venueCount = workshops.filter(w => w.start.startsWith(year)).length;
+      button.style.setProperty('--venue-share',`${count ? 100*venueCount/count : 0}%`);
+      const description = `${year}: ${plural(count,'workshop')}${active ? `; ${plural(venueCount,'workshop')} in ${city}` : ''}`;
       button.setAttribute('aria-label',description);button.title=description;
     });
     $$('[data-venue]',$('#content')).forEach(button => button.setAttribute('aria-pressed',String(button.dataset.venue === city)));
-    $('#year-chart-caption').textContent = city ? (years.size ? `${city}: ${[...years].sort().join(', ')} highlighted. Bars show all workshops per year.` : `${city}: no past workshops in this archive.`) : 'Workshops per year. Select a year to browse its programmes.';
+    $('#year-chart-caption').textContent = city ? (years.size ? `${city}: orange portions show its ${plural(workshops.length,'workshop')} (${[...years].sort().join(', ')}). Full bars show yearly totals.` : `${city}: no past workshops in this archive.`) : 'Workshops per year. Select a year to browse its programmes.';
   });
   $$('[data-year]',$('#content')).forEach(button => button.addEventListener('click',() => {navQuery = button.dataset.year;navCity = '';$('#workshop-search').value = navQuery;$('#city-filter').value = '';const first = data.find(w => w.start.startsWith(navQuery));if (first) setView('programme',first.number);else {renderWorkshopNav();flash(`No workshop is recorded for ${navQuery}.`);}}));
   $$('[data-venue]',$('#content')).forEach(button => button.addEventListener('click',() => {const select = $('#venue-map select');select.value=button.dataset.venue;select.dispatchEvent(new Event('change'));}));
