@@ -1,0 +1,134 @@
+[
+  {
+    "name": "Henri Epstein",
+    "sourceUrl": "https://www.ihes.fr/en/henri-epstein-en/",
+    "capturedAt": "2026-12-13",
+    "file": "henri-epstein.html",
+    "status": "saved",
+    "format": "readable-text-html",
+    "note": "Readable text snapshot of the linked source; navigation, scripts, photographs and original page styling are omitted.",
+    "sha256": "09b17310fa94d64274c1b155cd2ddb6708a406036ec5293e2639623d91df9419"
+  },
+  {
+    "name": "Walter Thirring",
+    "sourceUrl": "https://vcm2015.univie.ac.at/uniview/uni-intern/detailansicht/artikel/in-memoriam-walter-thirring-1927-2014/",
+    "status": "unavailable",
+    "note": "Original source redirects to maintenance; alternative sources returned HTTP 403."
+  },
+  {
+    "name": "John E. Roberts",
+    "sourceUrl": "https://www.iamp.org/bulletins/old-bulletins/Bulletin-October2015-print.pdf",
+    "capturedAt": "2026-12-13",
+    "file": "john-e-roberts.html",
+    "status": "saved",
+    "format": "readable-text-html",
+    "note": "Text snapshot of the obituary pages from the source PDF; photographs and page layout are not reproduced.",
+    "sha256": "4143cafeba3aaf77cac9ff2a001a31c0bf168de0563287e532824b879ba82fb3"
+  },
+  {
+    "name": "Robert Schrader",
+    "sourceUrl": "https://www.physik.fu-berlin.de/fachbereich/nachruf/2015-robert-schrader.html",
+    "capturedAt": "2026-12-13",
+    "file": "robert-schrader.html",
+    "status": "saved",
+    "format": "readable-text-html",
+    "note": "Readable text snapshot of the linked source; navigation, scripts, photographs and original page styling are omitted.",
+    "sha256": "97f367ef9ecf97c24ba29899803f08f69edf88a36c4eba7ab4860f7dc39ffc09"
+  },
+  {
+    "name": "Günter Scharf",
+    "sourceUrl": "https://www.physik.uzh.ch/en/news/News-2020/G%C3%BCnter-Scharf.html",
+    "capturedAt": "2026-12-13",
+    "file": "gunter-scharf.html",
+    "status": "saved",
+    "format": "readable-text-html",
+    "note": "Readable text snapshot of the linked source; navigation, scripts, photographs and original page styling are omitted.",
+    "sha256": "a1bd139b40da8c49231c0fc957ea6eee39e862d28ef83860b214fd8815d93c84"
+  },
+  {
+    "name": "Huzihiro Araki",
+    "sourceUrl": "https://www.kurims.kyoto-u.ac.jp/en/notice2.html",
+    "capturedAt": "2026-12-13",
+    "file": "huzihiro-araki.html",
+    "status": "saved",
+    "format": "readable-text-html",
+    "note": "Readable text snapshot of the linked source; navigation, scripts, photographs and original page styling are omitted.",
+    "sha256": "885fde214ddeed76c4fd7223083e1eba3b0935ab53f98974d5bf20185343fbb3"
+  },
+  {
+    "name": "Jacques Bros",
+    "sourceUrl": "https://www.ipht.fr/2023/02/deces-de-jacques-bros-physicien-a-l-ipht/",
+    "capturedAt": "2026-12-13",
+    "file": "jacques-bros.html",
+    "status": "saved",
+    "format": "readable-text-html",
+    "note": "Readable text snapshot of the linked source; navigation, scripts, photographs and original page styling are omitted.",
+    "sha256": "b322a4ec6b0268728a29e708437478bf782cc27f5a0d6af1b9372b3cad9b11ab"
+  },
+  {
+    "name": "Sergio Doplicher",
+    "sourceUrl": "https://www.ihes.fr/en/tribute-doplicher/",
+    "capturedAt": "2026-12-13",
+    "file": "sergio-doplicher.html",
+    "status": "saved",
+    "format": "readable-text-html",
+    "note": "Readable text snapshot of the linked source; navigation, scripts, photographs and original page styling are omitted.",
+    "sha256": "2c75130e7d55db8d610d7cb61c8515614ea3d8b64772119f51112b6cad3f6337"
+  },
+  {
+    "name": "Eyvind H. Wichmann",
+    "sourceUrl": "https://senate.universityofcalifornia.edu/in-memoriam/files/eyvind-wichmann.html",
+    "capturedAt": "2026-12-13",
+    "file": "eyvind-h-wichmann.html",
+    "status": "saved",
+    "format": "readable-text-html",
+    "note": "Readable text snapshot of the linked source; navigation, scripts, photographs and original page styling are omitted.",
+    "sha256": "946f1410180752d6153fced1dd4098bb49b1cb6ee0fcb02f183d2b678c4d5e80"
+  },
+  {
+    "name": "Giovanni Morchio",
+    "sourceUrl": "https://link.springer.com/book/10.1007/978-3-031-44988-8",
+    "capturedAt": "2026-12-13",
+    "file": "giovanni-morchio.html",
+    "status": "saved",
+    "format": "readable-text-html",
+    "note": "Readable text snapshot of the linked source; navigation, scripts, photographs and original page styling are omitted. This source is a tribute-volume catalogue page, not an obituary.",
+    "sha256": "bbe321869caaf8eb75eeff0895753a97f1bed331ea7285d4a94400e7564aabd4"
+  },
+  {
+    "name": "Florian Scheck",
+    "sourceUrl": "https://www.gutenberg-biographics.ub.uni-mainz.de/personen/register/eintrag/florian-scheck.html",
+    "capturedAt": "2026-12-13",
+    "file": "florian-scheck.html",
+    "status": "saved",
+    "format": "readable-text-html",
+    "note": "Readable text snapshot of the linked source; navigation, scripts, photographs and original page styling are omitted. This source is a university biographical record.",
+    "sha256": "5ae7c9c6f81b2e8ff65190adf89d9672985da35aaece999a96f8cb2ad1e38472"
+  },
+  {
+    "name": "Klaus Sibold",
+    "sourceUrl": null,
+    "status": "unavailable",
+    "note": "No obituary source found"
+  },
+  {
+    "name": "Ivan T. Todorov",
+    "sourceUrl": "https://cerncourier.com/ivan-todorov-1933-2025/",
+    "capturedAt": "2026-12-13",
+    "file": "ivan-t-todorov.html",
+    "status": "saved",
+    "format": "readable-text-html",
+    "note": "Readable text snapshot of the linked source; navigation, scripts, photographs and original page styling are omitted.",
+    "sha256": "77a22ff418ffae0b99a7a8192bda12f2c8d35c7bdc91b3f1d6d2d799a9a77af9"
+  },
+  {
+    "name": "Armin Uhlmann",
+    "sourceUrl": "https://www.saw-leipzig.de/de/personen/mitglieder/personalia",
+    "capturedAt": "2026-12-13",
+    "file": "armin-uhlmann.html",
+    "status": "saved",
+    "format": "readable-text-html",
+    "note": "Readable text snapshot of the linked source; navigation, scripts, photographs and original page styling are omitted. Only the relevant memorial notice is retained.",
+    "sha256": "0d337c800beca30ee5f9698bef64e5dd03344e3ea12e527d1ad1f64221efbf57"
+  }
+]

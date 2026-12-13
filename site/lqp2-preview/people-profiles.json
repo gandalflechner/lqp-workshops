@@ -330,7 +330,8 @@
     "lifeDates": "1932–2024",
     "memorialUrl": "https://www.ihes.fr/en/henri-epstein-en/",
     "affiliationStatus": "historical",
-    "affiliationCheckedAt": "2026-12-13"
+    "affiliationCheckedAt": "2026-12-13",
+    "memorialSnapshot": "memorials/henri-epstein.html"
   },
   "Walter Thirring": {
     "status": "in-memoriam",
@@ -344,21 +345,24 @@
     "lifeDates": "1939–2015",
     "memorialUrl": "https://www.iamp.org/bulletins/old-bulletins/Bulletin-October2015-print.pdf",
     "affiliationStatus": "historical",
-    "affiliationCheckedAt": "2026-12-13"
+    "affiliationCheckedAt": "2026-12-13",
+    "memorialSnapshot": "memorials/john-e-roberts.html"
   },
   "Robert Schrader": {
     "status": "in-memoriam",
     "lifeDates": "1939–2015",
     "memorialUrl": "https://www.physik.fu-berlin.de/fachbereich/nachruf/2015-robert-schrader.html",
     "affiliationStatus": "historical",
-    "affiliationCheckedAt": "2026-12-13"
+    "affiliationCheckedAt": "2026-12-13",
+    "memorialSnapshot": "memorials/robert-schrader.html"
   },
   "Günter Scharf": {
     "status": "in-memoriam",
     "lifeDates": "1938–2020",
     "memorialUrl": "https://www.physik.uzh.ch/en/news/News-2020/G%C3%BCnter-Scharf.html",
     "affiliationStatus": "historical",
-    "affiliationCheckedAt": "2026-12-13"
+    "affiliationCheckedAt": "2026-12-13",
+    "memorialSnapshot": "memorials/gunter-scharf.html"
   },
   "Huzihiro Araki": {
     "status": "in-memoriam",
@@ -366,7 +370,8 @@
     "memorialUrl": "https://www.kurims.kyoto-u.ac.jp/en/notice2.html",
     "affiliationStatus": "historical",
     "affiliationCheckedAt": "2026-12-13",
-    "lifeDatesSource": "https://www.deutsche-biographie.de/134152417.html"
+    "lifeDatesSource": "https://www.deutsche-biographie.de/134152417.html",
+    "memorialSnapshot": "memorials/huzihiro-araki.html"
   },
   "Jacques Bros": {
     "status": "in-memoriam",
@@ -374,14 +379,16 @@
     "memorialUrl": "https://www.ipht.fr/2023/02/deces-de-jacques-bros-physicien-a-l-ipht/",
     "affiliationStatus": "historical",
     "affiliationCheckedAt": "2026-12-13",
-    "lifeDatesSource": "https://indico.in2p3.fr/event/30681/contributions/131282/attachments/80968/119147/photos_hommage.pdf"
+    "lifeDatesSource": "https://indico.in2p3.fr/event/30681/contributions/131282/attachments/80968/119147/photos_hommage.pdf",
+    "memorialSnapshot": "memorials/jacques-bros.html"
   },
   "Sergio Doplicher": {
     "status": "in-memoriam",
     "lifeDates": "1940–2025",
     "memorialUrl": "https://www.ihes.fr/en/tribute-doplicher/",
     "affiliationStatus": "historical",
-    "affiliationCheckedAt": "2026-12-13"
+    "affiliationCheckedAt": "2026-12-13",
+    "memorialSnapshot": "memorials/sergio-doplicher.html"
   },
   "Christian Köhler": {
     "status": "former-member",
@@ -926,21 +933,24 @@
     "lifeDates": "1928–2019",
     "memorialUrl": "https://senate.universityofcalifornia.edu/in-memoriam/files/eyvind-wichmann.html",
     "affiliationStatus": "historical",
-    "affiliationCheckedAt": "2026-12-13"
+    "affiliationCheckedAt": "2026-12-13",
+    "memorialSnapshot": "memorials/eyvind-h-wichmann.html"
   },
   "Giovanni Morchio": {
     "status": "in-memoriam",
     "lifeDates": "1948–2021",
     "memorialUrl": "https://link.springer.com/book/10.1007/978-3-031-44988-8",
     "affiliationStatus": "historical",
-    "affiliationCheckedAt": "2026-12-13"
+    "affiliationCheckedAt": "2026-12-13",
+    "memorialSnapshot": "memorials/giovanni-morchio.html"
   },
   "Florian Scheck": {
     "status": "in-memoriam",
     "lifeDates": "1936–2024",
     "memorialUrl": "https://www.gutenberg-biographics.ub.uni-mainz.de/personen/register/eintrag/florian-scheck.html",
     "affiliationStatus": "historical",
-    "affiliationCheckedAt": "2026-12-13"
+    "affiliationCheckedAt": "2026-12-13",
+    "memorialSnapshot": "memorials/florian-scheck.html"
   },
   "Klaus Sibold": {
     "status": "in-memoriam",
@@ -953,14 +963,16 @@
     "lifeDates": "1933–2025",
     "memorialUrl": "https://cerncourier.com/ivan-todorov-1933-2025/",
     "affiliationStatus": "historical",
-    "affiliationCheckedAt": "2026-12-13"
+    "affiliationCheckedAt": "2026-12-13",
+    "memorialSnapshot": "memorials/ivan-t-todorov.html"
   },
   "Armin Uhlmann": {
     "status": "in-memoriam",
     "lifeDates": "1930–2026",
     "memorialUrl": "https://www.saw-leipzig.de/de/personen/mitglieder/personalia",
     "affiliationStatus": "historical",
-    "affiliationCheckedAt": "2026-12-13"
+    "affiliationCheckedAt": "2026-12-13",
+    "memorialSnapshot": "memorials/armin-uhlmann.html"
   },
   "Ernesto Esteves Prudencio": {
     "homepage": "https://www.sandia.gov/ccr/staff/ernesto-esteves-prudencio/",
