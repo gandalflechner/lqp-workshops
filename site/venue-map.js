@@ -163,7 +163,7 @@ export async function mountVenueMap(root, workshops, onSelectionChange = () => {
     canvas.setAttribute('aria-busy','false');
 
     canvas.querySelectorAll('[data-map-city]').forEach(marker => {
-      const activate = () => {const group=displayed.find(g=>g.city===marker.dataset.mapCity);if(group?.isCluster){camera.zoomTo(group.screen);return}selected=marker.dataset.mapCity;showDetails();};
+      const activate = () => {const group=displayed.find(g=>g.city===marker.dataset.mapCity);if(group?.isCluster){camera.zoomTo(group.screen,group.members.map(m=>project(m.coordinates)));return}selected=marker.dataset.mapCity;showDetails();};
       marker.addEventListener('click',activate);
       marker.addEventListener('keydown',event => {
         if (event.key === 'Enter' || event.key === ' ') {event.preventDefault();activate();}

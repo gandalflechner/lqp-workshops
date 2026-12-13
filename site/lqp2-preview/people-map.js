@@ -40,7 +40,7 @@ function mountPeopleMap(root,people,onSelect){
   }).join('');
   canvas.innerHTML=`<svg viewBox="0 0 ${width} ${height}" role="group" aria-label="People by city: ${region==='world'?'world':'Europe'} view"><defs><clipPath id="people-map-clip"><rect width="${width}" height="${height}"/></clipPath></defs><g clip-path="url(#people-map-clip)"><g class="people-map-land" aria-hidden="true">${landPaths}</g><g class="people-map-leaders" aria-hidden="true">${placed.filter(g=>Math.hypot(g.x-g.ax,g.y-g.ay)>1).map(g=>`<path d="M${g.ax},${g.ay}L${g.x},${g.y}"/><circle cx="${g.ax}" cy="${g.ay}" r="1.7"/>`).join('')}</g>${markers}</g></svg>`;
   canvas.setAttribute('aria-busy','false');
-  root.querySelectorAll('[data-city]').forEach(m=>{const activate=()=>{const group=displayed.find(g=>g.city===m.dataset.city);if(group?.isCluster)camera.zoomTo(group.screen);else onSelect(m.dataset.city)};m.onclick=activate;m.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();activate()}}});
+  root.querySelectorAll('[data-city]').forEach(m=>{const activate=()=>{const group=displayed.find(g=>g.city===m.dataset.city);if(group?.isCluster)camera.zoomTo(group.screen,group.members.map(m=>project(m.coordinates)));else onSelect(m.dataset.city)};m.onclick=activate;m.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();activate()}}});
   root.querySelectorAll('[data-region]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.region===region)));sync();
 
  }
