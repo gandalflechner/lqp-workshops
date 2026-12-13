@@ -1,5 +1,5 @@
 import {mountVenueMap} from './venue-map.js?v=1';
-import {SITE_FEATURES, DEFAULT_THEME, UPCOMING_WORKSHOPS} from './site-config.js?v=studio-1';
+import {SITE_FEATURES, DEFAULT_THEME, UPCOMING_WORKSHOPS} from './site-config.js?v=final-style-1';
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 const esc = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -18,7 +18,12 @@ const PALETTES = {
 };
 const systemTheme = matchMedia('(prefers-color-scheme: dark)');
 let theme = {...DEFAULT_THEME};
-if (SITE_FEATURES.designOptions) try {const saved = JSON.parse(localStorage.getItem('lqp-design-studio-theme') || '{}'); theme = {...theme,...saved}; if (theme.accent?.toUpperCase() === '#B72E2B') theme.accent = DEFAULT_THEME.accent;} catch {}
+try {
+  const saved = JSON.parse(localStorage.getItem('lqp-design-studio-theme') || '{}');
+  if (SITE_FEATURES.designOptions) theme = {...theme,...saved};
+  const appearance = localStorage.getItem('lqp-appearance');
+  if (['light','dark','system'].includes(appearance)) theme.mode = appearance;
+} catch {}
 let data = [], renderData = {}, ranking = [], stats = {}, themes = {}, downloads = {}, talks = [];
 let activeWorkshop = 53, view = 'overview', navAscending = false, navQuery = '', navCity = '';
 let talkQuery = '', talkYear = '', talkCity = '', abstractsOnly = false, speakerFilter = '';
@@ -295,7 +300,7 @@ function bindStaticControls() {
   $('#palette-choices').innerHTML = Object.entries(PALETTES).map(([id,p]) => `<button data-palette="${id}" aria-pressed="false"><span class="palette-preview" aria-hidden="true">${[p.cover,...p.light.slice(0,3)].map(c=>`<i style="background:${c}"></i>`).join('')}</span><strong>${p.name}</strong><small>${p.description}</small></button>`).join('');
   $$('[data-palette]').forEach(button => button.addEventListener('click',() => {theme.palette = button.dataset.palette;applyTheme();}));
   $$('[data-mode]').forEach(button => button.addEventListener('click',() => {theme.mode = button.dataset.mode;applyTheme();}));
-  $('#mode-toggle').addEventListener('click',() => {theme.mode = document.documentElement.dataset.mode === 'dark' ? 'light':'dark';applyTheme();});
+  $('#mode-toggle').addEventListener('click',() => {theme.mode = document.documentElement.dataset.mode === 'dark' ? 'light':'dark';try {localStorage.setItem('lqp-appearance',theme.mode);} catch {}applyTheme();});
   systemTheme.addEventListener('change',() => {if (theme.mode === 'system') applyTheme({persist:false});});
   $('#font-size').addEventListener('input',event => {theme.fontSize = Number(event.target.value);applyTheme();});
   $('#line-height').addEventListener('input',event => {theme.lineHeight = Number(event.target.value);applyTheme();});
