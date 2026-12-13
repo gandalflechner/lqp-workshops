@@ -24,7 +24,7 @@ function render(){if(!text)return;let route=location.hash.slice(1)||'home';if(![
  document.title=(route==='home'?'LQP54':text[route+'-title']+' · LQP54')+' · Erlangen 2027';window.scrollTo(0,0);
 }
 window.addEventListener('hashchange',render);
-async function load(){try{const response=await fetch('site-text.md',{cache:'no-cache'});if(!response.ok)throw Error('HTTP '+response.status);text={};let key;for(const line of (await response.text()).replace(/\r/g,'').split('\n')){const m=line.match(/^## ([a-z][a-z0-9-]*)\s*$/);if(m){key=m[1];if(Object.hasOwn(text,key))throw Error('Duplicate text key: '+key);text[key]=''}else if(key)text[key]+=line+'\n'}for(const key of Object.keys(text))text[key]=text[key].trim();for(const key of ['home-title','home-subtitle','home-kicker','home-body','programme-title','programme-subtitle','programme-body','practical-title','practical-subtitle','practical-body','announcement','facts-title','location','season','dates','series-title','series-description','organisers-title','organisers-list','overview-label','apply-talk-label','apply-talk-message','apply-talk-close'])if(!Object.hasOwn(text,key))throw Error('Missing text key: '+key);render()}catch(error){document.querySelector('main').innerHTML='<p role="alert">Workshop information could not be loaded. Please reload the page.</p>';console.error(error)}}load();
+async function load(){try{const response=await fetch('site-text.md',{cache:'no-cache'});if(!response.ok)throw Error('HTTP '+response.status);text={};let key;for(const line of (await response.text()).replace(/<!--[\s\S]*?-->/g,'').replace(/\r/g,'').split('\n')){const m=line.match(/^## ([a-z][a-z0-9-]*)\s*$/);if(m){key=m[1];if(Object.hasOwn(text,key))throw Error('Duplicate text key: '+key);text[key]=''}else if(key)text[key]+=line+'\n'}for(const key of Object.keys(text))text[key]=text[key].trim();for(const key of ['home-title','home-subtitle','home-kicker','home-body','programme-title','programme-subtitle','programme-body','practical-title','practical-subtitle','practical-body','announcement','facts-title','location','season','dates','series-title','series-description','organisers-title','organisers-list','overview-label','apply-talk-label','apply-talk-message','apply-talk-close'])if(!Object.hasOwn(text,key))throw Error('Missing text key: '+key);render()}catch(error){document.querySelector('main').innerHTML='<p role="alert">Workshop information could not be loaded. Please reload the page.</p>';console.error(error)}}load();
 
 // Shared navigation and preview dialog retain the Crossroads wording.
 document.querySelector('#login').onclick=()=>document.querySelector('#demo').showModal();
@@ -33,7 +33,7 @@ async function loadCrossroadsCopy(){
   const response=await fetch('../lqp2-preview/site-text.md',{cache:'no-cache'});
   if(!response.ok)return;
   const markdown=await response.text(), shared={};let key;
-  for(const line of markdown.replace(/\r/g,'').split('\n')){const match=line.match(/^## ([a-z][a-z0-9-]*)\s*$/);if(match){key=match[1];shared[key]=''}else if(key)shared[key]+=line+'\n'}
+  for(const line of markdown.replace(/<!--[\s\S]*?-->/g,'').replace(/\r/g,'').split('\n')){const match=line.match(/^## ([a-z][a-z0-9-]*)\s*$/);if(match){key=match[1];shared[key]=''}else if(key)shared[key]+=line+'\n'}
   document.querySelectorAll('[data-copy]').forEach(node=>{if(Object.hasOwn(shared,node.dataset.copy))node.textContent=shared[node.dataset.copy].trim()});
  }catch(error){console.warn('Using default Crossroads header labels',error)}
 }

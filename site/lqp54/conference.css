@@ -1,24 +1,24 @@
-.conference-hero{padding-block:26px 18px;min-height:210px}.conference-hero h1{font-size:clamp(54px,7vw,80px);margin-bottom:14px}.conference-hero .logo{width:170px;height:170px;top:20px}.conference-hero p{font-size:23px}
-.conference-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:64px;margin-top:38px}.conference-copy{font:18px/1.8 Georgia,serif;max-width:70ch}.conference-copy h2{font:700 23px/1.35 Plex,Arial,sans-serif;margin:32px 0 16px}.conference-copy h2:first-child{margin-top:0}.conference-copy p{margin-bottom:22px}.conference-copy ul{padding-left:24px}.conference-copy li{margin-bottom:9px}.conference-facts{margin:0}.conference-facts dt{font-size:13px;font-weight:700;color:var(--teal);margin-top:16px}.conference-facts dd{margin:3px 0 16px;font-size:17px}.conference-actions{font-family:Plex,Arial,sans-serif;display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.conference-actions .primary{font-size:16px}.conference-actions>a:not(.primary){padding:10px 0}.notice{border-left:3px solid var(--orange);padding:4px 0 4px 18px;font:16px/1.65 Plex,Arial,sans-serif;color:var(--muted);margin:26px 0}.conference-layout .panel p{font-size:15px}.conference-layout .panel>a{font-size:16px}.conference-layout aside h2{font-size:23px}
-@media(max-width:700px){.conference-hero{padding-top:10px;min-height:160px}.conference-hero h1{font-size:36px;overflow-wrap:anywhere}.conference-hero p{font-size:20px}.conference-hero .logo{width:100px;height:100px;top:10px}.conference-layout{grid-template-columns:1fr;gap:28px;margin-top:28px}.conference-copy{font-size:17px}}
+.conference-hero{padding-block:26px 18px;min-height:210px}.conference-hero h1{font-size:clamp(calc(54px * var(--text-scale, 1)),calc(7vw * var(--text-scale, 1)),calc(80px * var(--text-scale, 1)));margin-bottom:14px}.conference-hero .logo{width:170px;height:170px;top:20px}.conference-hero p{font-size:calc(23px * var(--text-scale, 1))}
+.conference-layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:64px;margin-top:38px}.conference-copy{font:calc(18px * var(--text-scale, 1))/1.8 Georgia,serif;max-width:70ch}.conference-copy h2{font:700 calc(23px * var(--text-scale, 1))/1.35 Plex,Arial,sans-serif;margin:32px 0 16px}.conference-copy h2:first-child{margin-top:0}.conference-copy p{margin-bottom:22px}.conference-copy ul{padding-left:24px}.conference-copy li{margin-bottom:9px}.conference-facts{margin:0}.conference-facts dt{font-size:calc(13px * var(--text-scale, 1));font-weight:700;color:var(--teal);margin-top:16px}.conference-facts dd{margin:3px 0 16px;font-size:calc(17px * var(--text-scale, 1))}.conference-actions{font-family:Plex,Arial,sans-serif;display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.conference-actions .primary{font-size:calc(16px * var(--text-scale, 1))}.conference-actions>a:not(.primary){padding:10px 0}.notice{border-left:3px solid var(--orange);padding:4px 0 4px 18px;font:calc(16px * var(--text-scale, 1))/1.65 Plex,Arial,sans-serif;color:var(--muted);margin:26px 0}.conference-layout .panel p{font-size:calc(15px * var(--text-scale, 1))}.conference-layout .panel>a{font-size:calc(16px * var(--text-scale, 1))}.conference-layout aside h2{font-size:calc(23px * var(--text-scale, 1))}
+@media(max-width:700px){.conference-hero{padding-top:10px;min-height:160px}.conference-hero h1{font-size:calc(36px * var(--text-scale, 1));overflow-wrap:anywhere}.conference-hero p{font-size:calc(20px * var(--text-scale, 1))}.conference-hero .logo{width:100px;height:100px;top:10px}.conference-layout{grid-template-columns:1fr;gap:28px;margin-top:28px}.conference-copy{font-size:calc(17px * var(--text-scale, 1))}}
 
 /* Local navigation below the workshop identity; global navigation stays above. */
 .workshop-navigation{display:flex;flex-wrap:wrap;gap:6px;padding:8px;margin:20px 0 0;background:var(--canvas);border:1px solid var(--line);border-radius:4px}
-.workshop-navigation a{display:block;font:500 16px/1.5 Plex,Arial,sans-serif;padding:11px 20px;color:var(--accent);border-radius:2px}
+.workshop-navigation a{display:block;font:500 calc(16px * var(--text-scale, 1))/1.5 Plex,Arial,sans-serif;padding:11px 20px;color:var(--accent);border-radius:2px}
 .workshop-navigation a:hover{background:var(--soft);text-decoration:none}
 .workshop-navigation a[aria-current=page]{background:var(--accent);color:var(--paper);font-weight:700}
 .workshop-navigation a[aria-current=page]:after{display:none}
 .conference-layout{margin-top:32px}
-@media(max-width:700px){.workshop-navigation{gap:4px;padding:6px;margin-top:18px}.workshop-navigation a{font-size:14px;padding:9px 12px}.conference-layout{margin-top:26px}}
+@media(max-width:700px){.workshop-navigation{gap:4px;padding:6px;margin-top:18px}.workshop-navigation a{font-size:calc(14px * var(--text-scale, 1));padding:9px 12px}.conference-layout{margin-top:26px}}
 
 /* Compact organiser credits with a quiet echo of the LQP diamond. */
 .conference-copy .organisers h2{margin-bottom:12px}
-.conference-copy .organisers ul{margin:0;padding-left:19px;font:17px/1.5 Plex,Arial,sans-serif}
+.conference-copy .organisers ul{margin:0;padding-left:19px;font:calc(17px * var(--text-scale, 1))/1.5 Plex,Arial,sans-serif}
 .conference-copy .organisers li{position:relative;margin:3px 0;padding-left:5px}
 .conference-copy .organisers li::marker{content:""}
 .conference-copy .organisers li::before{content:"";position:absolute;left:-14px;top:.45em;width:10px;height:10px;background:var(--teal);transform:rotate(45deg);outline:3px solid color-mix(in srgb,var(--paper) 55%,var(--teal));outline-offset:-4px}
 
-.apply-talk{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:11px 16px;background:#397f78;color:#fff;border:1px solid #397f78;border-radius:2px;font:700 16px/1.5 Plex,Arial,sans-serif;cursor:pointer}.apply-talk:hover{background:#306d67;border-color:#306d67}.workshop-navigation .apply-talk{margin-left:auto}.conference-layout .panel .apply-talk{width:100%;margin-top:5px;color:#fff;font-size:16px;text-decoration:none;padding:11px 16px}
+.apply-talk{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:11px 16px;background:#397f78;color:#fff;border:1px solid #397f78;border-radius:2px;font:700 calc(16px * var(--text-scale, 1))/1.5 Plex,Arial,sans-serif;cursor:pointer}.apply-talk:hover{background:#306d67;border-color:#306d67}.workshop-navigation .apply-talk{margin-left:auto}.conference-layout .panel .apply-talk{width:100%;margin-top:5px;color:#fff;font-size:calc(16px * var(--text-scale, 1));text-decoration:none;padding:11px 16px}
 @media(max-width:700px){.workshop-navigation .apply-talk{margin-left:0;flex-basis:100%}}
 
 /* The sketch sits within the workshop identity, fading beneath the typography. */
@@ -29,10 +29,10 @@
 .conference-hero.has-banner .logo{top:38px;filter:drop-shadow(0 2px 6px #10203015)}
 .conference-hero.has-banner .logo .outer{fill:#fff;stroke:#42647d}
 .conference-hero.has-banner .logo text{fill:#283340}
-.conference-image-credit{font:11px/1.5 Plex,Arial,sans-serif;color:var(--muted);margin:8px 0 0;text-align:right}
+.conference-image-credit{font:calc(11px * var(--text-scale, 1))/1.5 Plex,Arial,sans-serif;color:var(--muted);margin:8px 0 0;text-align:right}
 .conference-image-credit a{color:inherit}
 html[data-mode=dark] .conference-backdrop img{opacity:.65;filter:grayscale(1) invert(1);mix-blend-mode:screen}
-@media(max-width:700px){.conference-hero.has-banner{min-height:240px;padding-top:24px;padding-right:105px}.conference-backdrop{inset:0 -10px;}.conference-backdrop img{object-position:78% center;transform:none}.conference-hero.has-banner .logo{top:24px}.conference-image-credit{text-align:left;font-size:10px}.conference-hero.has-banner p{font-size:18px}}
+@media(max-width:700px){.conference-hero.has-banner{min-height:240px;padding-top:24px;padding-right:105px}.conference-backdrop{inset:0 -10px;}.conference-backdrop img{object-position:78% center;transform:none}.conference-hero.has-banner .logo{top:24px}.conference-image-credit{text-align:left;font-size:calc(10px * var(--text-scale, 1))}.conference-hero.has-banner p{font-size:calc(18px * var(--text-scale, 1))}}
 
 /* Use the standard transparent logo on the dark background. */
 html[data-mode=dark] .conference-hero.has-banner .logo{filter:none}
