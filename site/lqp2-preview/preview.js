@@ -2023,10 +2023,28 @@ else if(route==='about')html=heading(copy('about-page-title'),copy('about-page-d
 else {location.hash='home';return}
 document.querySelector('#header-search-host').append(document.querySelector('#global-search-widget'));window.MathJax?.typesetClear?.();document.querySelector('main').innerHTML=html;window.renderAbstractMath?.();placeGlobalSearch(route,fragment);const peopleSearch=document.querySelector('#people-search');if(peopleSearch){document.querySelector('#people-map-jump').onclick=()=>{const title=document.querySelector('#directory-map-title');title.tabIndex=-1;title.focus({preventScroll:true});title.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'})};const peopleParams=new URLSearchParams(fragment.split('?')[1]||'');let map,selectedCity=peopleParams.get('city')||'';peopleSearch.value=selectedCity||peopleParams.get('q')||'';const update=()=>{document.querySelector('#people-results').innerHTML=peopleGroups(peopleSearch.value,selectedCity);map?.setQuery(peopleSearch.value,selectedCity)};document.querySelectorAll('[data-people-jump]').forEach(link=>link.onclick=event=>{event.preventDefault();let section=document.getElementById(link.dataset.peopleJump);if(!section){selectedCity='';peopleSearch.value='';update();section=document.getElementById(link.dataset.peopleJump)}if(section){if(section.tagName==='DETAILS')section.open=true;const focus=section.querySelector('summary,h2');focus.tabIndex=-1;focus.focus({preventScroll:true});section.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'})}});peopleSearch.oninput=()=>{selectedCity='';update()};document.querySelector('#people-clear').onclick=()=>{selectedCity='';peopleSearch.value='';update();peopleSearch.focus()};update();map=mountPeopleMap(document.querySelector('#people-map'),people.filter(p=>!isAlumnus(p[0])&&personMetadata(p[0]).affiliationStatus==='verified'),city=>{const mapElement=document.querySelector('#people-map'),mapTop=mapElement.getBoundingClientRect().top,doc=document.documentElement,anchor=doc.style.overflowAnchor;if(!city)doc.style.overflowAnchor='none';selectedCity=city;peopleSearch.value=city;update();if(city){document.querySelector('.people-toolbar').scrollIntoView({behavior:'smooth',block:'start'})}else{const keepMapPosition=()=>window.scrollBy({top:mapElement.getBoundingClientRect().top-mapTop,behavior:'instant'});keepMapPosition();mapElement.querySelector('.interactive-map')?.focus({preventScroll:true});requestAnimationFrame(()=>{keepMapPosition();requestAnimationFrame(()=>{doc.style.overflowAnchor=anchor})})}});map.setQuery(peopleSearch.value,selectedCity)}document.querySelectorAll('[data-demo]').forEach(b=>b.onclick=demo);mountNewsFeed();const search=document.querySelector('#search');if(search)search.oninput=()=>{const terms=normaliseSearch(search.value).trim().split(/\s+/).filter(Boolean);document.querySelector('#results').innerHTML=paperRows(authorPapers.filter(p=>{const text=normaliseSearch(paperSearchText(p));return terms.every(term=>text.includes(term))}))};document.title=(route==='home'?'LQP2':route.startsWith('paper-')?'Paper':route[0].toUpperCase()+route.slice(1))+' · Design preview';window.scrollTo(0,0)}window.addEventListener('hashchange',render);
 const globalSearch=document.querySelector('#global-search'), searchWidget=document.querySelector('#global-search-widget'), searchToggle=document.querySelector('#search-toggle'), searchHost=document.querySelector('#header-search-host');
+let activeSearchIndex=-1;
+function searchResultLinks(){return [...document.querySelectorAll('#live-search-results .global-result-group article h3 a')]}
+function clearSearchSelection(){
+ activeSearchIndex=-1;
+ document.querySelectorAll('#live-search-results .keyboard-selected').forEach(row=>row.classList.remove('keyboard-selected'));
+ document.querySelector('#search-keyboard-status').textContent='';
+}
+function moveSearchSelection(step){
+ const results=document.querySelector('#live-search-results');
+ if(results.hidden&&globalSearch.value.trim())updateLiveSearch();
+ const links=searchResultLinks();if(!links.length)return;
+ activeSearchIndex=activeSearchIndex<0?(step>0?0:links.length-1):Math.max(0,Math.min(links.length-1,activeSearchIndex+step));
+ links.forEach((link,i)=>link.closest('article').classList.toggle('keyboard-selected',i===activeSearchIndex));
+ const link=links[activeSearchIndex];
+ link.closest('article').scrollIntoView({block:'nearest',behavior:'instant'});
+ document.querySelector('#search-keyboard-status').textContent=`${link.textContent}, result ${activeSearchIndex+1} of ${links.length}. Press Enter to open.`;
+}
 function updateLiveSearch(){
  const query=globalSearch.value.trim(), results=document.querySelector('#live-search-results');
  results.hidden=!query;
  results.innerHTML=query?globalResults(query):'';
+ clearSearchSelection();
 }
 function placeGlobalSearch(route,fragment){
  const slot=document.querySelector('#home-search-slot');
@@ -2040,6 +2058,7 @@ function placeGlobalSearch(route,fragment){
 searchToggle.onclick=()=>{const open=searchHost.hidden;searchHost.hidden=!open;searchToggle.setAttribute('aria-expanded',String(open));if(open)globalSearch.focus()};
 function focusGlobalSearch(){
  if(!document.querySelector('#home-search-slot')){searchHost.hidden=false;searchToggle.setAttribute('aria-expanded','true')}
+ updateLiveSearch();
  globalSearch.focus({preventScroll:true});
  globalSearch.scrollIntoView({block:'center',behavior:'instant'});
  globalSearch.select();
@@ -2054,7 +2073,12 @@ searchToggle.title='Search (Ctrl+K / ⌘K)';
 globalSearch.title='Search (Ctrl+K / ⌘K)';
 globalSearch.oninput=updateLiveSearch;
 document.querySelector('#exclude-abstracts').onchange=updateLiveSearch;
-globalSearch.onkeydown=e=>{if(e.key==='Escape'){if(!searchHost.hidden){searchHost.hidden=true;searchToggle.setAttribute('aria-expanded','false');searchToggle.focus()}else{globalSearch.value='';updateLiveSearch()}}};
+globalSearch.onkeydown=e=>{
+ if(e.isComposing||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey)return;
+ if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();moveSearchSelection(e.key==='ArrowDown'?1:-1)}
+ else if(e.key==='Enter'&&activeSearchIndex>=0&&!document.querySelector('#live-search-results').hidden){const link=searchResultLinks()[activeSearchIndex];if(link){e.preventDefault();link.click()}}
+ else if(e.key==='Escape'){e.preventDefault();clearSearchSelection();document.querySelector('#live-search-results').hidden=true;if(!searchHost.hidden){searchHost.hidden=true;searchToggle.setAttribute('aria-expanded','false');searchToggle.focus()}}
+};
 document.querySelector('#global-search-form').onsubmit=e=>{e.preventDefault();const hash='#search?q='+encodeURIComponent(globalSearch.value.trim());if(location.hash===hash)render();else location.hash=hash};
 loadSiteText();
 
