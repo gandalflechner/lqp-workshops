@@ -413,7 +413,7 @@ Affiliation details are not yet included in this preview.
 
 ## person-papers-title
 
-Papers
+Papers on LQP2
 
 ## person-papers-note
 

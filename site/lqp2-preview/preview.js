@@ -242,7 +242,7 @@ function peopleGroups(query='',selectedCity='') {
  const grouped=new Map();found.forEach(p=>{const city=p[1]||'Location not listed';if(!grouped.has(city))grouped.set(city,[]);grouped.get(city).push(p)});
  document.querySelector('#people-count').textContent=`${found.length} of ${people.length} people · ${grouped.size} location groups`;
  document.querySelector('#people-clear').hidden=!query;
- return [...grouped].map(([city,rows])=>`<section class="people-group"><h2>${escapeText(city)} <span>${rows.length}</span></h2><ul>${rows.map(([name,,institution])=>{const count=papers.filter(p=>authorNames(p).includes(name)).length;return `<li class="person-row"><strong>${escapeText(name)}</strong><span class="person-affiliation">${escapeText(institution)}</span>${count?`<a href="${authorURL(name)}">${count} ${count===1?'paper':'papers'} in preview →</a>`:'<span class="person-no-papers">No papers in this sample</span>'}</li>`}).join('')}</ul></section>`).join('')||'<p class="empty">No people match this search. Try a name, city or institution.</p>';
+ return [...grouped].map(([city,rows])=>`<section class="people-group"><h2>${escapeText(city)} <span>${rows.length}</span></h2><div class="people-column-labels" aria-hidden="true"><span>Name</span><span>Affiliation</span><span>Email</span><span>Homepage</span></div><ul>${rows.map(([name,,institution])=>{const homepage=personHomepage(name),email=personEmail(name);return `<li class="person-row"><strong><a href="${personURL(name)}">${escapeText(name)}</a></strong><span class="person-affiliation">${escapeText(institution)}</span><span class="person-email">${email?`<a href="mailto:${escapeText(email)}" aria-label="Email ${escapeText(name)}">${escapeText(email)}</a>`:'<span class="person-unset" aria-label="No email provided">—</span>'}</span><span class="person-homepage">${homepage?`<a href="${escapeText(homepage)}" aria-label="Homepage of ${escapeText(name)}">Homepage ↗</a>`:'<span class="person-unset" aria-label="No homepage provided">—</span>'}</span></li>`}).join('')}</ul></section>`).join('')||'<p class="empty">No people match this search. Try a name, city or institution.</p>';
 }
 
 let workshopTalks=[], workshopTalkState='loading';
@@ -280,6 +280,11 @@ async function loadPersonProfiles(){
   if(!records||typeof records!=='object'||Array.isArray(records))throw new Error('Expected profiles keyed by name');
   personProfiles=records;
  }catch(error){personProfiles={};console.warn('Optional profile details unavailable',error)}
+}
+function personEmail(name){
+ const profile=Object.entries(personProfiles).find(([key])=>normaliseSearch(key)===normaliseSearch(name))?.[1];
+ const email=typeof profile?.email==='string'?profile.email.trim():'';
+ return /^[^\s@<>?&#]+@[^\s@<>?&#]+\.[^\s@<>?&#]+$/.test(email)?email:'';
 }
 function personHomepage(name){
  const profile=Object.entries(personProfiles).find(([key])=>normaliseSearch(key)===normaliseSearch(name))?.[1];
