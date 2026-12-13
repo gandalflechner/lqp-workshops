@@ -694,7 +694,7 @@ const people=[
  [
   "Rainald Flume",
   "Bonn",
-  "Universität Bonn",
+  "Universität Bonn (emeritus)",
   "Flume"
  ],
  [
@@ -712,13 +712,13 @@ const people=[
  [
   "Igor Khavkine",
   "Prague",
-  "Czech Academy of Sciences",
+  "Institute of Mathematics, Czech Academy of Sciences",
   "Khavkine"
  ],
  [
   "Franco Strocchi",
   "Pisa",
-  "Scuola Normale Superiore",
+  "INFN, Pisa (associate member)",
   "Strocchi"
  ],
  [
@@ -856,7 +856,7 @@ const people=[
  [
   "Klaus Fredenhagen",
   "Hamburg",
-  "Universität Hamburg",
+  "Universität Hamburg (emeritus)",
   "Fredenhagen"
  ],
  [
@@ -892,13 +892,13 @@ const people=[
  [
   "Michael Müger",
   "Nijmegen",
-  "Radboud University Nijmegen",
+  "Radboud University",
   "Müger"
  ],
  [
   "Wojciech Dybalski",
   "Poznań",
-  "AMU Poznań",
+  "Adam Mickiewicz University",
   "Dybalski"
  ],
  [
@@ -916,7 +916,7 @@ const people=[
  [
   "Kornél Szlachanyi",
   "Budapest",
-  "Wigner Research Centre for Physics",
+  "Wigner Research Centre for Physics (retired)",
   "Szlachanyi"
  ],
  [
@@ -1078,7 +1078,7 @@ const people=[
  [
   "Roberto Longo",
   "Rome",
-  "Università di Roma Tor Vergata",
+  "Università di Roma Tor Vergata (emeritus)",
   "Longo"
  ],
  [
@@ -1590,6 +1590,54 @@ const people=[
   "San José",
   "Universidad de Costa Rica",
   "Zuniga-Rojas"
+ ],
+ [
+  "Benjamin Bahr",
+  "Hamburg",
+  "Universität Hamburg",
+  "Bahr"
+ ],
+ [
+  "Volker Schomerus",
+  "Hamburg",
+  "DESY",
+  "Schomerus"
+ ],
+ [
+  "Maximilian Duell",
+  "Munich",
+  "Ludwig-Maximilians-Universität München",
+  "Duell"
+ ],
+ [
+  "Alexander Hock",
+  "Geneva",
+  "Université de Genève",
+  "Hock"
+ ],
+ [
+  "Simen Bruinsma",
+  "York",
+  "University of York",
+  "Bruinsma"
+ ],
+ [
+  "Jean-Christophe Wallet",
+  "Orsay",
+  "IJCLab, CNRS / Université Paris-Saclay",
+  "Wallet"
+ ],
+ [
+  "Hellmut Baumgärtel",
+  "Potsdam",
+  "Universität Potsdam (emeritus)",
+  "Baumgärtel"
+ ],
+ [
+  "Marcel Bischoff",
+  "Columbus, OH",
+  "Mimecast",
+  "Bischoff"
  ]
 ].sort((a,b)=>(a[1]||'zz').localeCompare(b[1]||'zz','en')||a[3].localeCompare(b[3],'en'));
 const normaliseSearch=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
