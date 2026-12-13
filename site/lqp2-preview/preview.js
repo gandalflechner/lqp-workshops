@@ -2085,6 +2085,25 @@ function navigateMainMenu(event){
  links[next].scrollIntoView({block:'nearest',inline:'nearest',behavior:'instant'});
 }
 document.addEventListener('keydown',navigateMainMenu);
+function navigatePageList(event){
+ if(!['ArrowUp','ArrowDown'].includes(event.key)||event.defaultPrevented||event.isComposing||event.altKey||event.ctrlKey||event.metaKey||event.shiftKey)return;
+ if(document.querySelector('dialog[open]'))return;
+ const target=event.target;
+ if(target.closest('input,textarea,select,button,[contenteditable]:not([contenteditable="false"]),[role="textbox"],[role="slider"],[role="button"],.interactive-map'))return;
+ const live=document.querySelector('#live-search-results');
+ const withinSearch=live.contains(target)&&!live.hidden;
+ const selector=withinSearch?'#live-search-results .global-result-group article h3 a':'main #news-feed .entry h3 a, main #results .entry h3 a, main #people-results .person-row strong>a, main #people-results details>summary, main .event-row h3 a, main .profile-list h3 a';
+ const entries=[...document.querySelectorAll(selector)].filter(el=>el.getClientRects().length&&!el.closest('[hidden]'));
+ if(!entries.length)return;
+ let index=entries.indexOf(document.activeElement);
+ if(index<0){const row=target.closest('article,li');if(row)index=entries.findIndex(el=>row.contains(el))}
+ const next=index<0?(event.key==='ArrowDown'?0:entries.length-1):Math.max(0,Math.min(entries.length-1,index+(event.key==='ArrowDown'?1:-1)));
+ event.preventDefault();
+ entries[next].focus({preventScroll:true});
+ entries[next].scrollIntoView({block:'nearest',behavior:'instant'});
+}
+document.addEventListener('keydown',navigatePageList);
+
 searchToggle.setAttribute('aria-keyshortcuts','Control+k Meta+k');
 searchToggle.title='Search (Ctrl+K / ⌘K)';
 globalSearch.title='Search (Ctrl+K / ⌘K)';
