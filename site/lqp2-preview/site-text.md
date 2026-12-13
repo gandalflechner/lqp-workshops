@@ -114,7 +114,7 @@ Academic opportunities
 
 ## search-placeholder
 
-Search papers, people, events, workshop talks…
+Search LQP2… Ctrl+K / ⌘K · ↑↓ choose · Enter open
 
 ## search-button
 
