@@ -176,7 +176,7 @@ People
 
 ## people-page-description
 
-The researchers behind the papers and conversations.
+The LQP community.
 
 ## bibliography-page-title
 
