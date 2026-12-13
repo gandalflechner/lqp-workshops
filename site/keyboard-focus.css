@@ -1,0 +1,26 @@
+/* One keyboard-focus language across Crossroads and the workshop sites. */
+:root{--focus-fill:#edf4f2;--focus-accent:#397f78}
+html[data-mode=dark]{--focus-fill:#273b3b;--focus-accent:#94c9bc}
+:root :is(a,button,summary,[tabindex]):focus-visible{
+ outline:none;background-color:var(--focus-fill);color:var(--ink);
+ box-shadow:inset 0 -3px var(--focus-accent);
+ border-radius:2px;
+}
+:root a:focus-visible{text-decoration:underline;text-decoration-color:var(--focus-accent);text-underline-offset:4px}
+/* Highlight the whole selected item, leaving the marker outside its text. */
+main :is(.entry,.event-row,.person-row,.profile-list li):has(a:focus-visible){
+ position:relative;background:var(--focus-fill);
+}
+main :is(.entry,.event-row,.person-row,.profile-list li):has(a:focus-visible)::before{
+ content:'';position:absolute;left:-10px;top:6px;bottom:6px;width:3px;
+ background:var(--focus-accent);border-radius:2px;pointer-events:none;
+}
+:root :is(.global-result-group article h3,.entry h3,.event-row h3,.person-row strong,.profile-list h3)>a:focus-visible{
+ background:transparent;box-shadow:none;text-decoration:none;
+}
+:root .navigation nav a:focus-visible{outline:none;background:var(--focus-fill);box-shadow:inset 0 -3px var(--focus-accent)}
+/* Text-entry fields retain a clear, quiet focus border. */
+:root :is(input,textarea,select):focus-visible{outline:none;border-color:var(--focus-accent);box-shadow:inset 0 -2px var(--focus-accent)}
+:root #global-search:focus-visible{box-shadow:none}
+/* Keep an explicit system-colour indicator in forced-colour accessibility modes. */
+@media(forced-colors:active){:root :is(a,button,summary,input,textarea,select,[tabindex]):focus-visible{outline:2px solid Highlight;outline-offset:3px}}
