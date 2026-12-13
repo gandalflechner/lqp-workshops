@@ -1,8 +1,8 @@
 % EDIT THIS FILE TO CHANGE THE ENTIRE DESIGN.
 % Fonts: plex, inter, brill, or custom. Brill must be installed locally.
-\providecommand{\LQPFont}{plex}
+\providecommand{\LQPFont}{gelasio}
 % Palettes: lagoon, blue, plum. Or edit the HTML colour values below.
-\providecommand{\LQPPalette}{lagoon}
+\providecommand{\LQPPalette}{oxygen}
 \newcommand{\LQPCustomFont}{Libertinus Sans}
 \newcommand{\LQPCustomHeadingFont}{Libertinus Sans}
 \newcommand{\LQPBodySize}{11}
@@ -14,24 +14,30 @@
 \newcommand{\LQPRowGap}{1.35mm}
 \newcommand{\LQPColumnGap}{7mm}
 \newcommand{\LQPPageMargin}{16mm}
-\newcommand{\LQPLogoWidth}{17mm}
-% The current logo is rendered white on the cover by PDF colour decoding.
-% The cover PNG is a byte-identical copy so XeTeX caches the two colours separately.
-\newcommand{\LQPCoverLogoWidth}{45mm}
-\newcommand{\LQPCoverLogo}{\includegraphics[width=\LQPCoverLogoWidth,trim={32bp 31bp 34bp 35bp},clip,decodearray={1 1 1 1 1 1}]{assets/lqp-logo-cover.png}}
-% The original-style black mark is repeated on programme pages.
-% Change this definition to replace the black logo on programme pages.
-\newcommand{\LQPLogoAsset}{\includegraphics[width=\LQPLogoWidth,trim={32bp 31bp 34bp 35bp},clip]{assets/lqp-logo-black.png}}
+\newcommand{\LQPLogoWidth}{25mm}
+\newcommand{\LQPCoverLogoWidth}{36mm}
+\newfontfamily\logofont{Gelasio-Regular.ttf}[Path=assets/fonts/]
+\newfontfamily\uifont{IBMPlexSans_400Regular.ttf}[Path=assets/fonts/,BoldFont=IBMPlexSans_700Bold.ttf,ItalicFont=IBMPlexSans_400Regular_Italic.ttf]
+\newcommand{\LQPVectorMark}{\begingroup\setlength{\unitlength}{1pt}%
+\begin{picture}(180,180)
+\color{LQPTeal}\linethickness{1.6pt}
+\put(90,8){\line(1,1){82}}\put(172,90){\line(-1,1){82}}\put(90,172){\line(-1,-1){82}}\put(8,90){\line(1,-1){82}}
+\color{LQPGold}\linethickness{1.5pt}
+\put(90,22){\line(1,1){68}}\put(158,90){\line(-1,1){68}}\put(90,158){\line(-1,-1){68}}\put(22,90){\line(1,-1){68}}
+\put(90,90){\makebox(0,0){\color{LQPNavy}\logofont\fontsize{43}{43}\selectfont LQP}}
+\end{picture}\endgroup}
+\newcommand{\LQPCoverLogo}{\resizebox{\LQPCoverLogoWidth}{!}{\LQPVectorMark}}
+\newcommand{\LQPLogoAsset}{\resizebox{\LQPLogoWidth}{!}{\LQPVectorMark}}
 \AtBeginDocument{\xsbox{LQPMark}{\LQPLogoAsset}}
 \newcommand{\LQPLogo}{\xusebox{LQPMark}}
-\definecolor{LQPNavy}{HTML}{142E40}
-\definecolor{LQPTeal}{HTML}{007C78}
-\definecolor{LQPBlue}{HTML}{456D91}
-\definecolor{LQPGold}{HTML}{B78C4B}
-\definecolor{LQPMuted}{HTML}{5C6E77}
-\definecolor{LQPPale}{HTML}{E8F2F1}
-\definecolor{LQPBluePale}{HTML}{EAF0F5}
-\definecolor{LQPLine}{HTML}{C8D9DD}
+\definecolor{LQPNavy}{HTML}{26313D}
+\definecolor{LQPTeal}{HTML}{42647D}
+\definecolor{LQPBlue}{HTML}{397F78}
+\definecolor{LQPGold}{HTML}{C88D58}
+\definecolor{LQPMuted}{HTML}{5E6B78}
+\definecolor{LQPPale}{HTML}{E8ECF0}
+\definecolor{LQPBluePale}{HTML}{E7F0EF}
+\definecolor{LQPLine}{HTML}{D4D8DC}
 \ifdefstring{\LQPPalette}{blue}{
  \definecolor{LQPTeal}{HTML}{365D8D}\definecolor{LQPBlue}{HTML}{548D9B}
  \definecolor{LQPPale}{HTML}{EBF0F7}\definecolor{LQPBluePale}{HTML}{EAF4F4}
@@ -52,3 +58,9 @@
 \ifdefstring{\LQPFont}{brill}{\setmainfont{Brill}\newfontfamily\headingfont{Brill}}{}
 \ifdefstring{\LQPFont}{custom}{\setmainfont{\LQPCustomFont}\newfontfamily\headingfont{\LQPCustomHeadingFont}}{}
 \setmathfont{latinmodern-math.otf}[Path=assets/fonts/]
+
+% Gelasio is an OFL-licensed serif designed to be metrically compatible with Georgia.
+\ifdefstring{\LQPFont}{gelasio}{
+ \setmainfont{Gelasio-Regular.ttf}[Path=assets/fonts/,BoldFont=Gelasio-Bold.ttf,ItalicFont=Gelasio-Italic.ttf,BoldItalicFont=Gelasio-BoldItalic.ttf]
+ \newfontfamily\headingfont{Gelasio-Regular.ttf}[Path=assets/fonts/,BoldFont=Gelasio-Bold.ttf]
+}{}

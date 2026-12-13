@@ -25,20 +25,20 @@ for ax,region,title in zip(axes,[(-7,21,42,56.5),(5.5,16.3,47,55)],['Europe','Ge
    for ring in polygon:
     vertices.extend(project(*point) for point in ring)
     codes.extend([PlotPath.MOVETO]+[PlotPath.LINETO]*(len(ring)-2)+[PlotPath.CLOSEPOLY])
-  ax.add_patch(PathPatch(PlotPath(vertices,codes),facecolor='#e2eeea' if feature['properties']['name']=='Germany' else '#fafcfb',edgecolor='#b6c8ce',linewidth=.35))
+  ax.add_patch(PathPatch(PlotPath(vertices,codes),facecolor='#e7f0ef' if feature['properties']['name']=='Germany' else '#fafcfb',edgecolor='#b6c8ce',linewidth=.35))
  ax.set_xlim(region[:2]);ax.set_ylim(project(0,region[2])[1],project(0,region[3])[1]);ax.set_aspect('equal');ax.set_xticks([]);ax.set_yticks([])
  for spine in ax.spines.values():spine.set_color('#c8d9dd');spine.set_linewidth(.5)
- ax.set_title(title,loc='left',fontsize=11,color='#007c78',pad=8)
+ ax.set_title(title,loc='left',fontsize=11,color='#42647d',pad=8)
  for city,(lon,lat) in coords.items():
   if not(region[0]<lon<region[1] and region[2]<lat<region[3]):continue
   x,y=project(lon,lat);virtual=city=='Cardiff (virtual)'
-  ax.scatter([x],[y],s=12+counts[city]*5,facecolor='white' if virtual else '#007c78',edgecolor='#456d91' if virtual else 'white',linewidth=.8,zorder=3)
+  ax.scatter([x],[y],s=12+counts[city]*5,facecolor='white' if virtual else '#42647d',edgecolor='#397f78' if virtual else 'white',linewidth=.8,zorder=3)
   if title=='Europe':
    if city not in ['Cardiff (virtual)','Florence','Poznań']:continue
    offset={'Cardiff (virtual)':(3,-13),'Florence':(4,-3),'Poznań':(-4,8)}[city]
   else:
    offset={'Göttingen':(-3,-22),'Potsdam':(-27,-9),'Berlin':(6,7),'Leipzig':(9,-9),'Hamburg':(6,7),'Münster':(-8,8),'Paderborn':(-9,-12),'Wuppertal':(-4,-12),'Erlangen':(7,5),'Goslar':(14,3),'Garching':(7,1),'Hannover':(-4,12)}[city]
-  ax.annotate(city.replace(' (virtual)','*'),(x,y),xytext=offset,textcoords='offset points',ha='right' if offset[0]<0 else 'left',va='center',fontsize=7,color='#142e40',bbox={'boxstyle':'square,pad=.12','fc':'#fafcfb','ec':'none','alpha':.88},arrowprops={'arrowstyle':'-','color':'#6d9093','lw':.5},zorder=4)
+  ax.annotate(city.replace(' (virtual)','*'),(x,y),xytext=offset,textcoords='offset points',ha='right' if offset[0]<0 else 'left',va='center',fontsize=7,color='#26313d',bbox={'boxstyle':'square,pad=.12','fc':'#fafcfb','ec':'none','alpha':.88},arrowprops={'arrowstyle':'-','color':'#6d9093','lw':.5},zorder=4)
 fig.savefig(R/'assets/workshop-venues.pdf',metadata={'Title':'LQP workshop locations','Author':'LQP workshop archive','Subject':'Natural Earth public-domain country outlines; approximate host-city coordinates'})
 print('Built assets/workshop-venues.pdf')
 # The table gives precise counts and links to every workshop at each host city.

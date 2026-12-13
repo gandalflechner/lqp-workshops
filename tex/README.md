@@ -25,11 +25,11 @@ programmes. The complete edition also includes the recovered abstracts.
 At the top of `theme.tex`, change:
 
 ```tex
-\providecommand{\LQPFont}{plex}       % plex, inter, brill, custom
-\providecommand{\LQPPalette}{lagoon} % lagoon, blue, plum
+\providecommand{\LQPFont}{gelasio}       % plex, inter, brill, custom
+\providecommand{\LQPPalette}{oxygen} % lagoon, blue, plum
 ```
 
-Plex and Inter font files are included, with their SIL Open Font Licences.
+Gelasio, Plex and Inter font files are included, with their SIL Open Font Licences.
 Brill uses a locally installed copy and is not redistributed. For another font,
 choose `custom` and edit `\LQPCustomFont` and `\LQPCustomHeadingFont`.
 The included Latin Modern Math font has the GUST Font Licence.

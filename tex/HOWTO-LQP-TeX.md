@@ -67,3 +67,11 @@ speaker index. `make package` creates the source ZIP after building the PDFs.
 The documentary PDF preserves original programmes and website snapshots; it
 is separate from these newly typeset histories. Its historical pages remain
 unchanged.
+
+## Current reading style
+
+The published histories use Gelasio (an OFL-licensed Georgia-compatible serif)
+with IBM Plex Sans for dates, labels and navigation. The Oxygen-derived colours
+are slate blue `42647D`, teal `397F78`, and warm orange `C88D58`.
+The serif double-diamond logo is drawn as vectors in `theme.tex`.
+The open cover and workshop announcements are in `cover.tex`.
