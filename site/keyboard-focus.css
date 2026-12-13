@@ -12,6 +12,8 @@ main :is(.entry,.event-row,.person-row,.profile-list li):has(a:focus-visible){
  background:var(--focus-fill);box-shadow:inset 3px 0 var(--focus-accent);
  margin-left:-12px;margin-right:-12px;padding-left:12px;padding-right:12px;
 }
+/* The compact news item has ID-scoped padding; preserve its text alignment. */
+#news-feed .person-entry:has(a:focus-visible){padding-left:12px;padding-right:12px}
 :root :is(.global-result-group article h3,.entry h3,.event-row h3,.person-row strong,.profile-list h3)>a:focus-visible{
  background:transparent;box-shadow:none;text-decoration:none;
 }
