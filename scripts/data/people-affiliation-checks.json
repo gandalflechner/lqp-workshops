@@ -586,5 +586,118 @@
     "checkedAt": "2026-12-13",
     "status": "verified",
     "communityStatus": "former-member"
+  },
+  {
+    "name": "Jason Crann",
+    "affiliation": "Carleton University",
+    "city": "Ottawa",
+    "source": "https://carleton.ca/quantum/people/jason-crann/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Fabio Ciolli",
+    "affiliation": "Università della Calabria",
+    "city": "Rende",
+    "source": "https://orcid.org/0000-0002-4364-3829",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Antonio Michele Miti",
+    "affiliation": "Institut Camille Jordan (research visitor)",
+    "city": "Lyon",
+    "source": "https://www.antoniomiti.it/",
+    "checkedAt": "2026-12-13",
+    "status": "verified",
+    "note": "Antonio Miti and Antonio Michele Miti are treated as the same person; personal CV matches both former institutions. Current research visit in Lyon."
+  },
+  {
+    "name": "Edoardo D'Angelo",
+    "affiliation": "Leibniz Universität Hannover",
+    "city": "Hannover",
+    "source": "https://www.humboldt-foundation.de/vernetzen/recherche-im-humboldt-netzwerk/einzelansicht/1242750/%7B%7Bhref%7D%7D",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Marc P. Bellon",
+    "affiliation": "LPTHE, CNRS / Sorbonne Université",
+    "city": "Paris",
+    "source": "https://www.lpthe.jussieu.fr/static/fr/annuaire.html",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Maja Buric",
+    "affiliation": "University of Belgrade, Faculty of Physics",
+    "city": "Belgrade",
+    "source": "https://ff.bg.ac.rs/osoblje/maja-buric/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Teun DH van Nuland",
+    "affiliation": "TU Delft",
+    "city": "Delft",
+    "source": "https://teunvannuland.nl/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Christiaan van de Ven",
+    "affiliation": "Radboud University",
+    "city": "Nijmegen",
+    "source": "https://www.christiaanvandeven.org/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Gerhard Grensing",
+    "affiliation": "Christian-Albrechts-Universität zu Kiel (retired)",
+    "city": "Kiel",
+    "source": "https://univis.uni-kiel.de/formbot/dsc_3Danew_2Fpande_26dir_3Dmathe_2Finstit_1_2Faminst_26ref_3Dpande_26lang_3Den",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Sukratu Barve",
+    "affiliation": "Savitribai Phule Pune University",
+    "city": "Pune",
+    "source": "https://eclm.unipune.ac.in/view.aspx?vid=135",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Lucas Tavares Cardoso",
+    "affiliation": "Universidade Federal de Santa Maria, Cachoeira do Sul campus",
+    "city": "Cachoeira do Sul",
+    "source": "https://ufsmpublica.ufsm.br/docente/19208",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Lech Jakobczyk",
+    "affiliation": "University of Wrocław",
+    "city": "Wrocław",
+    "source": "https://ift.uwr.edu.pl/1?sp=89",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Jorge Devoto",
+    "affiliation": "Universidad de Buenos Aires",
+    "city": "Buenos Aires",
+    "source": "https://web.dm.uba.ar/ensenanza/materias/horarios?ano=2026&cuatrimestre=1",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Ronald A. Zuniga-Rojas",
+    "affiliation": "Universidad de Costa Rica",
+    "city": "San José",
+    "source": "https://emate.ucr.ac.cr/node/129",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
   }
 ]

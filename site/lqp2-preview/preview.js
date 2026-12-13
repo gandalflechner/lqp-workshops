@@ -131,7 +131,7 @@ const feedDate=iso=>new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'long',
 function publicationLine(p){const metadata=paperDetails[p[0]]||{},publication=metadata.publication;return publication||metadata.arxivId?`<p class="paper-publication">${publication?`<a class="journal-reference" href="${escapeText(publication.url)}">${escapeText(publication.citation)}</a>`:''}${metadata.arxivId?`<a class="paper-arxiv" href="${escapeText(metadata.source)}">arXiv ↗</a>`:''}</p>`:''}
 function paperVersionLinks(p,detail=false){const metadata=paperDetails[p[0]]||{};return detail&&metadata.arxivId?`<div class="paper-actions"><a href="https://arxiv.org/pdf/${escapeText(metadata.arxivId)}">${copy('paper-arxiv-pdf')} ↗</a><span class="muted">arXiv:${escapeText(metadata.arxivId)}</span></div>`:''}
 function paperSearchText(p){const metadata=paperDetails[p[0]]||{};return p.slice(0,4).flat().join(' ')+' '+(metadata.publication?.citation||'')+' '+(metadata.publication?.doi||'')+' '+(metadata.arxivId||'')}
-function paperRows(list,feed=false){return list.map((p)=>`<article class="entry"><div class="meta">${itemType('Paper')}<time class="${feed?'feed-posted':''}" datetime="${new Date(p[2]+' 12:00:00 GMT').toISOString().slice(0,10)}">${feed?'<span class="date-label">Posted</span> ':''}${p[2]}</time></div><h3><a href="#paper-${papers.indexOf(p)}">${escapeText(p[0])}</a></h3><p class="authors">${authorLinks(p)}</p>${publicationLine(p)}${paperVersionLinks(p)}<div class="tags">${p[3].map(t=>`<span class="tag">${t}</span>`).join('')}</div></article>`).join('')||'<p class="empty">No papers match this search.</p>'}
+function paperRows(list,feed=false){return list.map((p)=>`<article class="entry"><div class="meta">${itemType('Paper')}<time class="${feed?'feed-posted':''}" datetime="${new Date(p[2]+' 12:00:00 GMT').toISOString().slice(0,10)}">${feed?'<span class="date-label">Posted</span> ':''}${p[2]}</time></div><h3><a href="#paper-${papers.indexOf(p)}">${escapeText(p[0])}</a></h3><p class="authors">${authorLinks(p)}</p>${publicationLine(p)}${paperVersionLinks(p)}</article>`).join('')||'<p class="empty">No papers match this search.</p>'}
 // Sample posting dates illustrate the feed; original submission timestamps are not migrated.
 const feedPageSize=4;
 const newsFeed=[
@@ -993,6 +993,90 @@ const people=[
   "Weingarten",
   "RWU Hochschule Ravensburg-Weingarten",
   "Schlemmer"
+ ],
+ [
+  "Jason Crann",
+  "Ottawa",
+  "Carleton University",
+  "Crann"
+ ],
+ [
+  "Fabio Ciolli",
+  "Rende",
+  "Università della Calabria",
+  "Ciolli"
+ ],
+ [
+  "Antonio Michele Miti",
+  "Lyon",
+  "Institut Camille Jordan (research visitor)",
+  "Miti"
+ ],
+ [
+  "Edoardo D'Angelo",
+  "Hannover",
+  "Leibniz Universität Hannover",
+  "D’Angelo"
+ ],
+ [
+  "Marc P. Bellon",
+  "Paris",
+  "LPTHE, CNRS / Sorbonne Université",
+  "Bellon"
+ ],
+ [
+  "Maja Buric",
+  "Belgrade",
+  "University of Belgrade, Faculty of Physics",
+  "Buric"
+ ],
+ [
+  "Teun DH van Nuland",
+  "Delft",
+  "TU Delft",
+  "Nuland"
+ ],
+ [
+  "Christiaan van de Ven",
+  "Nijmegen",
+  "Radboud University",
+  "Ven"
+ ],
+ [
+  "Gerhard Grensing",
+  "Kiel",
+  "Christian-Albrechts-Universität zu Kiel (retired)",
+  "Grensing"
+ ],
+ [
+  "Sukratu Barve",
+  "Pune",
+  "Savitribai Phule Pune University",
+  "Barve"
+ ],
+ [
+  "Lucas Tavares Cardoso",
+  "Cachoeira do Sul",
+  "Universidade Federal de Santa Maria, Cachoeira do Sul campus",
+  "Cardoso"
+ ],
+ [
+  "Lech Jakobczyk",
+  "Wrocław",
+  "University of Wrocław",
+  "Jakobczyk"
+ ],
+ [
+  "Jorge Devoto",
+  "Buenos Aires",
+  "Universidad de Buenos Aires",
+  "Devoto"
+ ],
+ [
+  "Ronald A. Zuniga-Rojas",
+  "San José",
+  "Universidad de Costa Rica",
+  "Zuniga-Rojas"
  ]
 ].sort((a,b)=>(a[1]||'zz').localeCompare(b[1]||'zz','en')||a[3].localeCompare(b[3],'en'));
 const normaliseSearch=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
@@ -1098,11 +1182,11 @@ else if(route.startsWith('paper-')&&papers[Number(route.slice(6))]){const p=pape
 
 else if(route==='events')html=heading(copy('events-page-title'),copy('events-page-description'))+`<div class="columns events-layout"><section><div class="section-title"><h2>${copy('events-upcoming-title')}</h2><span class="muted">2027</span></div>${eventRows(communityEvents.filter(e=>e.future))}<div class="section-title past-heading"><h2>${copy('events-past-title')}</h2><span class="muted">2026</span></div>${eventRows(communityEvents.filter(e=>!e.future))}<p class="event-credit">Selected announcements from <a href="https://www.iamp.org/page.php?page=page_conferences_c">IAMP</a> and the <a href="https://lqp2.org/events/archive">LQP2 event archive</a>. A design sample, not a complete calendar.</p></section><aside>${eventPanel.replace('<a href="#events">Explore events <span aria-hidden="true">→</span></a>','<p>Explore past editions, programmes and talks.</p><a class="workshop-archive-link" href="../"><span>LQP workshop series archive</span><span aria-hidden="true">→</span></a>')}<section class="panel"><span class="eyebrow">${copy('events-share-kicker')}</span><h2>${copy('events-share-title')}</h2><p>${copy('events-share-description')}</p><button data-demo>${copy('events-share-button')} →</button></section><div class="quick-links"><a href="../#programme/53">LQP 53 · Hannover archive <span>→</span></a></div></aside></div>`;
 else if(route==='jobs')html=heading(copy('jobs-page-title'),copy('jobs-page-description'))+`<div class="listing"><p class="muted">${copy('jobs-archive-note')}</p><article class="entry"><div class="meta"><span class="type">Archived position</span><span>Deadline: 20 September 2026</span></div><h3>Junior Professor in Mathematical Physics / Theoretical Mathematics</h3><p class="authors">FAU Erlangen</p><a href="https://lqp2.org">Original LQP2 website ↗</a></article><article class="entry"><div class="meta"><span class="type">Archived position</span><span>Deadline: 30 June 2026</span></div><h3>PhD Positions in Physics (including mathematical physics)</h3><p class="authors">Pavia, Italy</p><a href="https://lqp2.org">Original LQP2 website ↗</a></article></div>`;
-else if(route==='people')html=heading(copy('people-page-title'),copy('people-page-description'))+`<div class="people-toolbar"><label class="search-row"><input id="people-search" type="search" aria-label="Search people" placeholder="${copy('people-search-placeholder')}"></label><button id="people-clear" hidden>${copy('people-clear-search')}</button></div><p id="people-count" class="muted" role="status" aria-live="polite"></p><div id="people-results"></div><p class="directory-note">${inlineCopy(siteText['people-directory-note'])}</p><section class="directory-map-section" aria-labelledby="directory-map-title"><div class="section-title"><h2 id="directory-map-title">${copy('people-map-title')}</h2></div><div id="people-map" class="people-map" aria-label="Directory locations"></div></section>`;
+else if(route==='people')html=heading(copy('people-page-title'),copy('people-page-description'))+`<div class="people-toolbar"><label class="search-row"><input id="people-search" type="search" aria-label="Search people" placeholder="${copy('people-search-placeholder')}"></label><button id="people-map-jump" type="button">View locations on the map ↓</button><button id="people-clear" hidden>${copy('people-clear-search')}</button></div><p id="people-count" class="muted" role="status" aria-live="polite"></p><div id="people-results"></div><p class="directory-note">${inlineCopy(siteText['people-directory-note'])}</p><section class="directory-map-section" aria-labelledby="directory-map-title"><div class="section-title"><h2 id="directory-map-title">${copy('people-map-title')}</h2></div><div id="people-map" class="people-map" aria-label="Directory locations"></div></section>`;
 else if(route==='bibliography')html=heading(copy('bibliography-page-title'),copy('bibliography-page-description'))+`<div class="listing"><article class="entry"><span class="eyebrow">Foundations</span><h2>Local Quantum Physics</h2><p>Fields, Particles, Algebras</p><p class="authors">Rudolf Haag · second edition · Springer, 1996</p><p class="muted">${copy('bibliography-note')}</p></article></div>`;
 else if(route==='about')html=heading(copy('about-page-title'),copy('about-page-description'))+`<div class="columns about-layout"><article class="about-copy">${richCopy('about-body')}</article><aside aria-label="Website help"><section class="panel"><h2>${copy('about-documentation-title')}</h2><p>${copy('about-documentation-description')}</p>${inlineCopy(siteText['about-documentation-link'])}</section><section class="panel green"><h2>${copy('about-contact-title')}</h2><p>${copy('about-contact-description')}</p>${inlineCopy(siteText['about-contact-link'])}<p class="about-contact-note">${copy('about-contact-note')}</p></section></aside></div>`;
 else {location.hash='home';return}
-document.querySelector('#header-search-host').append(document.querySelector('#global-search-widget'));document.querySelector('main').innerHTML=html;placeGlobalSearch(route,fragment);const peopleSearch=document.querySelector('#people-search');if(peopleSearch){peopleSearch.value=new URLSearchParams(fragment.split('?')[1]||'').get('q')||'';let map,selectedCity='';const update=()=>{document.querySelector('#people-results').innerHTML=peopleGroups(peopleSearch.value,selectedCity);map?.setQuery(peopleSearch.value,selectedCity)};peopleSearch.oninput=()=>{selectedCity='';update()};document.querySelector('#people-clear').onclick=()=>{selectedCity='';peopleSearch.value='';update();peopleSearch.focus()};update();map=mountPeopleMap(document.querySelector('#people-map'),people.filter(p=>!isAlumnus(p[0])),city=>{selectedCity=city;peopleSearch.value=city;update();document.querySelector('.people-toolbar').scrollIntoView({behavior:'smooth',block:'start'})});map.setQuery(peopleSearch.value)}document.querySelectorAll('[data-demo]').forEach(b=>b.onclick=demo);mountNewsFeed();const search=document.querySelector('#search');if(search)search.oninput=()=>{const terms=normaliseSearch(search.value).trim().split(/\s+/).filter(Boolean);document.querySelector('#results').innerHTML=paperRows(authorPapers.filter(p=>{const text=normaliseSearch(paperSearchText(p));return terms.every(term=>text.includes(term))}))};document.title=(route==='home'?'LQP2':route.startsWith('paper-')?'Paper':route[0].toUpperCase()+route.slice(1))+' · Design preview';window.scrollTo(0,0)}window.addEventListener('hashchange',render);
+document.querySelector('#header-search-host').append(document.querySelector('#global-search-widget'));window.MathJax?.typesetClear?.();document.querySelector('main').innerHTML=html;window.renderAbstractMath?.();placeGlobalSearch(route,fragment);const peopleSearch=document.querySelector('#people-search');if(peopleSearch){document.querySelector('#people-map-jump').onclick=()=>{const title=document.querySelector('#directory-map-title');title.tabIndex=-1;title.focus({preventScroll:true});title.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'})};peopleSearch.value=new URLSearchParams(fragment.split('?')[1]||'').get('q')||'';let map,selectedCity='';const update=()=>{document.querySelector('#people-results').innerHTML=peopleGroups(peopleSearch.value,selectedCity);map?.setQuery(peopleSearch.value,selectedCity)};peopleSearch.oninput=()=>{selectedCity='';update()};document.querySelector('#people-clear').onclick=()=>{selectedCity='';peopleSearch.value='';update();peopleSearch.focus()};update();map=mountPeopleMap(document.querySelector('#people-map'),people.filter(p=>!isAlumnus(p[0])),city=>{selectedCity=city;peopleSearch.value=city;update();document.querySelector('.people-toolbar').scrollIntoView({behavior:'smooth',block:'start'})});map.setQuery(peopleSearch.value)}document.querySelectorAll('[data-demo]').forEach(b=>b.onclick=demo);mountNewsFeed();const search=document.querySelector('#search');if(search)search.oninput=()=>{const terms=normaliseSearch(search.value).trim().split(/\s+/).filter(Boolean);document.querySelector('#results').innerHTML=paperRows(authorPapers.filter(p=>{const text=normaliseSearch(paperSearchText(p));return terms.every(term=>text.includes(term))}))};document.title=(route==='home'?'LQP2':route.startsWith('paper-')?'Paper':route[0].toUpperCase()+route.slice(1))+' · Design preview';window.scrollTo(0,0)}window.addEventListener('hashchange',render);
 const globalSearch=document.querySelector('#global-search'), searchWidget=document.querySelector('#global-search-widget'), searchToggle=document.querySelector('#search-toggle'), searchHost=document.querySelector('#header-search-host');
 function updateLiveSearch(){
  const query=globalSearch.value.trim(), results=document.querySelector('#live-search-results');
