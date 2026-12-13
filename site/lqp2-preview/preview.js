@@ -1647,8 +1647,8 @@ const people=[
  ],
  [
   "Maria Stella Adamo",
-  "Erlangen",
-  "FAU Erlangen–Nürnberg",
+  "Kyoto",
+  "Kyoto University",
   "Adamo"
  ],
  [

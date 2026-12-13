@@ -9,6 +9,7 @@ function mountPeopleMap(root,people,onSelect){
  Object.assign(coords,{"Riverside":[-117.396,33.953],"Leganés":[-3.764,40.327],"Como":[9.085,45.808],"Juiz de Fora":[-43.35,-21.76],"Namur":[4.867,50.467]});
  Object.assign(coords,{"Troy":[-85.970,31.809],"Wuhan":[114.305,30.593],"São Carlos":[-47.891,-22.018],"Palaiseau":[2.246,48.714]});
  Object.assign(coords,{"Lawrence, KS":[-95.235,38.972],"Tübingen":[9.058,48.521],"Edinburgh":[-3.188,55.953]});
+ Object.assign(coords,{"Kyoto":[135.769,35.011]});
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
  const groups=Object.entries(coords).map(([city,coordinates])=>({city,coordinates,people:people.filter(p=>p[1]===city)})).filter(g=>g.people.length);

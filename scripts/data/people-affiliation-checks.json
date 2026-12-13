@@ -991,11 +991,13 @@
   },
   {
     "name": "Maria Stella Adamo",
-    "affiliation": "FAU Erlangen–Nürnberg",
-    "city": "Erlangen",
-    "source": "https://www.mariastella-adamo.com/",
+    "affiliation": "Kyoto University",
+    "city": "Kyoto",
+    "source": "https://www.math.kyoto-u.ac.jp/en/people/profile/adamoms",
     "checkedAt": "2026-12-13",
-    "status": "verified"
+    "status": "verified",
+    "note": "Kyoto faculty directory confirms assistant professorship. University research database updated August 2026 records the Erlangen fellowship ending April 2026; personal homepage was outdated.",
+    "additionalSource": "https://kdb.iimc.kyoto-u.ac.jp/profile/en.52bf435133b478f4.html"
   },
   {
     "name": "Yasuyuki Kawahigashi",
