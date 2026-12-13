@@ -52,3 +52,5 @@ aside .panel h2{font-family:Plex,Arial,sans-serif;font-size:23px;font-weight:700
 .entry .meta{align-items:center;flex-wrap:wrap;font-size:13px;gap:14px}.item-type{display:inline-flex;align-items:center;gap:7px;letter-spacing:.07em;font-size:11px}.item-type svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round;flex:none}.item-type-paper{color:var(--accent)}.item-type-event{color:var(--teal)}.item-type-job{color:#95602f}html[data-mode=dark] .item-type-job{color:#d7aa7b}
 
 .item-type-person{color:var(--teal)}
+
+#news-feed .feed-posted{margin-left:auto;text-align:right;font-variant-numeric:tabular-nums}.date-label{font-size:12px;margin-right:4px}#news-feed .meta{column-gap:18px;row-gap:6px}

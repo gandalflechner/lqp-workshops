@@ -83,17 +83,17 @@ const itemIcons={
 };
 function itemType(type){return `<span class="type item-type item-type-${type.toLowerCase()}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${itemIcons[type]||''}</svg><span>${escapeText(type)}</span></span>`}
 const feedDate=iso=>new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(iso+'T12:00:00Z'));
-function paperRows(list){return list.map((p)=>`<article class="entry"><div class="meta">${itemType('Paper')}<time datetime="${new Date(p[2]+' 12:00:00 GMT').toISOString().slice(0,10)}">${p[2]}</time></div><h3><a href="#paper-${papers.indexOf(p)}">${escapeText(p[0])}</a></h3><p class="authors">${authorLinks(p)}</p><div class="tags">${p[3].map(t=>`<span class="tag">${t}</span>`).join('')}</div></article>`).join('')||'<p class="empty">No papers match this search.</p>'}
+function paperRows(list,feed=false){return list.map((p)=>`<article class="entry"><div class="meta">${itemType('Paper')}<time class="${feed?'feed-posted':''}" datetime="${new Date(p[2]+' 12:00:00 GMT').toISOString().slice(0,10)}">${feed?'<span class="date-label">Posted</span> ':''}${p[2]}</time></div><h3><a href="#paper-${papers.indexOf(p)}">${escapeText(p[0])}</a></h3><p class="authors">${authorLinks(p)}</p><div class="tags">${p[3].map(t=>`<span class="tag">${t}</span>`).join('')}</div></article>`).join('')||'<p class="empty">No papers match this search.</p>'}
 // Sample posting dates illustrate the feed; original submission timestamps are not migrated.
 const feedPageSize=4;
 const newsFeed=[
  {type:'Person',postedAt:'2026-12-13',title:'Gandalf Lechner joined the community',url:'#people?q=Gandalf%20Lechner',detail:'FAU Erlangen–Nürnberg · Erlangen · Sample sign-up for this design preview'},
  ...papers.map(p=>({type:'Paper',postedAt:new Date(p[2]+' 12:00:00 GMT').toISOString().slice(0,10),paper:p})),
- ...communityEvents.map((e,i)=>({type:'Event',postedAt:['2026-12-10','2026-10-20','2026-09-10','2026-07-20','2026-06-20','2026-06-10'][i],title:e.title,url:e.url,detail:e.place+' · '+e.date})),
+ ...communityEvents.map((e,i)=>({type:'Event',postedAt:['2026-12-10','2026-10-20','2026-09-10','2026-07-20','2026-06-20','2026-06-10'][i],title:e.title,url:e.url,detail:e.place+' · Event dates: '+e.date})),
  {type:'Job',postedAt:'2026-09-01',title:'Junior Professor in Mathematical Physics / Theoretical Mathematics',url:'#jobs',detail:'FAU Erlangen · archived opportunity · deadline 20 September 2026'},
  {type:'Job',postedAt:'2026-06-01',title:'PhD Positions in Physics (including mathematical physics)',url:'#jobs',detail:'Pavia, Italy · archived opportunity · deadline 30 June 2026'}
 ].sort((a,b)=>b.postedAt.localeCompare(a.postedAt));
-function newsRows(items){return items.map(item=>item.paper?paperRows([item.paper]):`<article class="entry"><div class="meta">${itemType(item.type)}<time datetime="${item.postedAt}" title="Illustrative posting date">${feedDate(item.postedAt)}</time></div><h3><a href="${escapeText(item.url)}">${escapeText(item.title)}</a></h3><p class="authors">${escapeText(item.detail)}</p></article>`).join('')}
+function newsRows(items){return items.map(item=>item.paper?paperRows([item.paper],true):`<article class="entry"><div class="meta">${itemType(item.type)}<time class="feed-posted" datetime="${item.postedAt}" title="Illustrative posting date"><span class="date-label">Posted</span> ${feedDate(item.postedAt)}</time></div><h3><a href="${escapeText(item.url)}">${escapeText(item.title)}</a></h3><p class="authors">${escapeText(item.detail)}</p></article>`).join('')}
 function mountNewsFeed(){
  const host=document.querySelector('#news-feed');if(!host)return;
  let limit=feedPageSize,filter='all';
@@ -221,7 +221,7 @@ function globalResults(query){
  ...workshopTalks,
  ...papers.map((p,i)=>({type:'Papers',title:p[0],detail:p[1]+' · '+p[2],text:p.slice(0,4).flat().join(' '),url:'#paper-'+i})),
  ...people.map(p=>({type:'People',title:p[0],detail:p[1]+' · '+p[2],text:p.slice(0,3).join(' '),url:'#people?q='+encodeURIComponent(p[0])})),
- ...communityEvents.map(e=>({type:'Events',title:e.title,detail:e.place+' · '+e.date,text:[e.title,e.subtitle||'',e.place,e.date,e.kind].join(' '),url:e.url})),
+ ...communityEvents.map(e=>({type:'Events',title:e.title,detail:e.place+' · Event dates: '+e.date,text:[e.title,e.subtitle||'',e.place,e.date,e.kind].join(' '),url:e.url})),
  {type:'Events',title:'LQP 54 · Erlangen',detail:'Spring 2027 · dates to be announced',text:'LQP 54 workshop Erlangen spring 2027',url:'#events'},
  {type:'Events',title:'LQP 55 · Budapest',detail:'Autumn 2027 · dates to be announced',text:'LQP 55 workshop Budapest autumn 2027',url:'#events'},
  {type:'Jobs',title:'Junior Professor in Mathematical Physics / Theoretical Mathematics',detail:'FAU Erlangen · archived · deadline 20 September 2026',text:'Junior Professor Mathematical Physics Theoretical Mathematics FAU Erlangen archived 20 September 2026',url:'#jobs'},
