@@ -1,4 +1,4 @@
-import {mountVenueMap} from './venue-map.js?v=timeline-5';
+import {mountVenueMap} from './venue-map.js?v=zoom-6';
 import {SITE_FEATURES, DEFAULT_THEME, UPCOMING_WORKSHOPS} from './site-config.js?v=final-style-1';
 const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];

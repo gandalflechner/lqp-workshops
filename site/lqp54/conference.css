@@ -23,3 +23,5 @@
 
 /* Optional shallow overview image: titles and controls stay outside the photo. */
 .conference-banner{margin:24px 0 0}.conference-banner img{display:block;width:100%;height:clamp(150px,22vw,280px);object-fit:cover;object-position:center;border-radius:4px}.conference-banner figcaption{margin-top:8px;color:var(--muted);font:13px/1.5 Plex,Arial,sans-serif}.conference-banner figcaption a{color:inherit}
+
+.conference-banner img{height:auto;max-height:none;aspect-ratio:3/1;object-fit:contain}

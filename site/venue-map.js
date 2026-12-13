@@ -37,7 +37,7 @@ export async function mountVenueMap(root, workshops, onSelectionChange = () => {
   groups.push({city:'Budapest', coordinates:locations.Budapest, workshops:[], upcoming:true});
   const missing = workshops.filter(w => !locations[w.city]);
   let region = 'europe', selected = '';
-  let locationFits = () => true;
+  let locationFits = () => true, displayed = [];
   root.innerHTML = `
     <div class="venue-map-toolbar">
       <div class="venue-map-regions" role="group" aria-label="Map area">
@@ -51,10 +51,11 @@ export async function mountVenueMap(root, workshops, onSelectionChange = () => {
       </select></label>
     </div>
     <div class="venue-map-canvas" aria-busy="true"><p class="venue-map-loading">Loading venue map…</p></div>
-    <p class="venue-map-mobile-hint">Swipe the map sideways, or choose a location above.</p><div class="venue-map-legend"><span><i></i>Host city · larger circles indicate more workshops</span><span><i class="virtual"></i>Virtual meeting</span><span><i class="upcoming"></i>Upcoming venue</span></div>
+    <p class="venue-map-mobile-hint">Drag to pan · scroll or pinch to zoom · click a cluster to expand.</p><div class="venue-map-legend"><span><i></i>Host city · larger circles indicate more workshops</span><span><i class="virtual"></i>Virtual meeting</span><span><i class="upcoming"></i>Upcoming venue</span></div>
     <div class="venue-map-detail" aria-live="polite" aria-atomic="true"></div>
     <p class="venue-map-credit">City-level locations; Cardiff hosted an online meeting. Map: <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener">Natural Earth</a> (public domain).${missing.length ? ` ${missing.length} workshop(s) have no mapped location.` : ''}</p>`;
   const canvas = root.querySelector('.venue-map-canvas');
+  const camera = mountMapNavigation(canvas,drawMap);
   const select = root.querySelector('select');
   const detail = root.querySelector('.venue-map-detail');
 
@@ -84,13 +85,14 @@ export async function mountVenueMap(root, workshops, onSelectionChange = () => {
   }
 
   function drawMap() {
-    const bounds = regions[region], width = Math.max(680, Math.round(canvas.clientWidth));
-    const height = Math.min(560, width * .65), pad = 26;
+    const bounds = regions[region], width = Math.max(320, Math.round(canvas.clientWidth));
+    const height = Math.max(300, Math.min(560, width * .65)), pad = 26;
     const west = bounds[0] * Math.PI / 180, east = bounds[2] * Math.PI / 180;
     const north = mercator(bounds[3]), south = mercator(bounds[1]);
     const scale = Math.min((width-2*pad)/(east-west), (height-2*pad)/(north-south));
     const x0 = (width-scale*(east-west))/2, y0 = (height-scale*(north-south))/2;
-    const project = ([lon,lat]) => [x0 + (lon*Math.PI/180-west)*scale, y0 + (north-mercator(lat))*scale];
+    camera.setSize(width,height);
+    const project = ([lon,lat]) => camera.project([x0 + (lon*Math.PI/180-west)*scale, y0 + (north-mercator(lat))*scale]);
     // The fitted map can show land beyond the nominal zoom bounds. Include
     // every venue inside the actual frame, with room for its marker.
     const visible = coordinates => {
@@ -98,7 +100,7 @@ export async function mountVenueMap(root, workshops, onSelectionChange = () => {
       return x >= pad && x <= width-pad && y >= pad && y <= height-pad;
     };
     locationFits = visible;
-    if (selected && !visible(locations[selected])) selected = '';
+
     const path = rings => rings.map(ring => ring.map((point,i) => {
       const [x,y] = project(point); return `${i ? 'L' : 'M'}${x.toFixed(1)},${y.toFixed(1)}`;
     }).join('')+'Z').join('');
@@ -106,12 +108,13 @@ export async function mountVenueMap(root, workshops, onSelectionChange = () => {
       const polygons = f.geometry.type === 'Polygon' ? [f.geometry.coordinates] : f.geometry.coordinates;
       return `<path class="venue-map-land" d="${polygons.map(path).join('')}"/>`;
     }).join('');
-    const visibleGroups = groups.filter(g => visible(g.coordinates)).sort((a,b) => b.workshops.length-a.workshops.length);
+    const visibleGroups = clusterMapPoints(groups,project,camera.radius).filter(g => g.screen ? g.screen[0]>pad && g.screen[0]<width-pad && g.screen[1]>pad && g.screen[1]<height-pad : visible(g.coordinates)).sort((a,b) => b.workshops.length-a.workshops.length);
+    displayed=visibleGroups;
     // Separate close neighbours (notably Berlin/Potsdam) without moving their
     // geographic anchors. Short leader lines show displaced marker positions.
     const placed = [];
     visibleGroups.forEach(group => {
-      const [anchorX,anchorY] = project(group.coordinates);
+      const [anchorX,anchorY] = group.screen || project(group.coordinates);
       const radius = group.upcoming ? 6 : 4+2*Math.sqrt(group.workshops.length), hit = Math.max(radius+4,12);
       let x=anchorX,y=anchorY;
       const fits = (a,b) => placed.every(p => Math.hypot(a-p.x,b-p.y) > hit+p.hit+3);
@@ -128,7 +131,7 @@ export async function mountVenueMap(root, workshops, onSelectionChange = () => {
     const overlaps = (a,b) => a[0]<b[2] && a[2]>b[0] && a[1]<b[3] && a[3]>b[1];
     const markers = placed.map(g => {
       const {x,y,radius,hit} = g;
-      const label = g.city.replace(' (virtual)',''), textWidth = label.length*7.2;
+      const label = g.isCluster ? `${g.members.length} cities` : g.city.replace(' (virtual)',''), textWidth = label.length*7.2;
       const gap=Math.ceil(hit+5);
       const candidates=[labelOffsets[g.city] || [gap,-9],[gap,-9],[-gap,-9],[gap,22],[-gap,22],[0,-gap-4],[0,gap+14]];
       let [dx,dy]=candidates[0], hideLabel=true;
@@ -139,9 +142,9 @@ export async function mountVenueMap(root, workshops, onSelectionChange = () => {
         }
       }
       const count = g.workshops.length;
-      const description = g.upcoming ? 'Upcoming LQP 55 · Autumn 2027' : `${count} ${count === 1 ? 'workshop' : 'workshops'}`;
-      return `<g class="venue-map-marker ${g.city.includes('(virtual)') ? 'is-virtual' : ''} ${g.upcoming ? 'is-upcoming' : ''} ${hideLabel ? 'quiet-label' : ''}" transform="translate(${x.toFixed(1)},${y.toFixed(1)})" data-map-city="${escapeHTML(g.city)}" role="button" tabindex="0" aria-pressed="false" aria-label="${escapeHTML(g.city)}: ${description}. Show details.">
-        <title>${escapeHTML(g.city)} · ${description}</title>
+      const description = g.isCluster ? `${g.members.length} cities · click to zoom in` : g.upcoming ? 'Upcoming LQP 55 · Autumn 2027' : `${count} ${count === 1 ? 'workshop' : 'workshops'}`;
+      return `<g class="venue-map-marker ${g.isCluster ? 'is-cluster' : ''} ${g.city.includes('(virtual)') ? 'is-virtual' : ''} ${g.upcoming ? 'is-upcoming' : ''} ${hideLabel ? 'quiet-label' : ''}" transform="translate(${x.toFixed(1)},${y.toFixed(1)})" data-map-city="${escapeHTML(g.city)}" role="button" tabindex="0" aria-pressed="false" aria-label="${escapeHTML(label)}: ${description}. Show details.">
+        <title>${escapeHTML(label)} · ${description}</title>
         <circle class="venue-map-hit" r="${hit}"/>
         <circle class="venue-map-dot" r="${radius.toFixed(2)}"/>
         <text class="venue-map-city-label" x="${dx}" y="${dy}" text-anchor="${dx<0?'end':dx===0?'middle':'start'}">${escapeHTML(label)}</text></g>`;
@@ -158,9 +161,9 @@ export async function mountVenueMap(root, workshops, onSelectionChange = () => {
       ${placed.filter(g => Math.hypot(g.x-g.anchorX,g.y-g.anchorY)>1).map(g => `<path class="venue-map-leader" d="M${g.anchorX},${g.anchorY}L${g.x},${g.y}"/><circle class="venue-map-anchor" cx="${g.anchorX}" cy="${g.anchorY}" r="2"/>`).join('')}</g>
       ${markers}</g></svg>`;
     canvas.setAttribute('aria-busy','false');
-    if (canvas.clientWidth < 680) canvas.scrollLeft = (width-canvas.clientWidth)*.7;
+
     canvas.querySelectorAll('[data-map-city]').forEach(marker => {
-      const activate = () => {selected=marker.dataset.mapCity;showDetails();};
+      const activate = () => {const group=displayed.find(g=>g.city===marker.dataset.mapCity);if(group?.isCluster){camera.zoomTo(group.screen);return}selected=marker.dataset.mapCity;showDetails();};
       marker.addEventListener('click',activate);
       marker.addEventListener('keydown',event => {
         if (event.key === 'Enter' || event.key === ' ') {event.preventDefault();activate();}
@@ -172,12 +175,12 @@ export async function mountVenueMap(root, workshops, onSelectionChange = () => {
   showDetails();
   select.addEventListener('change',() => {
     selected=select.value;
-    if (selected && geography && !locationFits(locations[selected])) {region='europe';drawMap();}
+    if (selected && geography && !locationFits(locations[selected])) {region='europe';camera.reset(false);drawMap();}
     else showDetails();
   });
   root.querySelectorAll('[data-map-region]').forEach(button => button.addEventListener('click',() => {
     if (!geography) return;
-    region=button.dataset.mapRegion;
+    region=button.dataset.mapRegion;camera.reset(false);
     drawMap();
   }));
   try {

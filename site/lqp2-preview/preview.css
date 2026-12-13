@@ -82,3 +82,6 @@ aside .panel h2{font-family:Plex,Arial,sans-serif;font-size:23px;font-weight:700
 .paper-publication{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}.paper-publication>.paper-arxiv{font-size:14px;white-space:nowrap}.profile-references>.profile-publication{white-space:normal}
 
 .person-status{display:block;font:500 12px/1.6 Plex,Arial,sans-serif;color:var(--muted);margin-top:3px}.person-status.memorial{color:var(--teal)}.person-profile>.person-status{font-size:16px}.alumni-note,.memorial-note{font:14px/1.6 Plex,Arial,sans-serif;color:var(--muted)}
+
+/* Shared interactive map controls. */
+.map-zoom-controls{display:flex;gap:4px;padding:8px 12px}.map-zoom-controls button{min-width:36px;min-height:36px;border:1px solid var(--muted);border-radius:3px;background:var(--paper);color:var(--ink);font:20px/1 sans-serif;cursor:pointer}.map-zoom-controls button:disabled{opacity:.35;cursor:default}.interactive-map{touch-action:none;cursor:grab;overflow:hidden}.interactive-map:active{cursor:grabbing}.interactive-map svg{min-width:0;width:100%;max-height:none}.interactive-map:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.is-cluster .map-dot,.is-cluster .venue-map-dot{fill:var(--teal,var(--accent));stroke-width:3}.venue-map-mobile-hint{display:block}.map-swipe{display:inline}

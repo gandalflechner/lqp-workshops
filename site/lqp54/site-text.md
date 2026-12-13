@@ -134,8 +134,14 @@ Got it
 
 ## header-image
 
+images/erlangen-pencil.webp
+
 ## header-image-alt
+
+Pencil-style aerial illustration of Erlangen’s palace, Orangerie and Schlossgarten, with muted green trees.
 
 ## header-caption
 
 ## header-credit
+
+AI-assisted sketch adapted from [Reinhold Möller’s photograph](https://commons.wikimedia.org/wiki/File:Erlangen_Schlossgarten_Luftbild-20230422-RM-165329.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
