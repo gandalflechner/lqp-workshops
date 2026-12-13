@@ -24,10 +24,12 @@
 /* The sketch sits within the workshop identity, fading beneath the typography. */
 .conference-hero.has-banner{isolation:isolate;min-height:290px;padding-top:38px;display:flex;flex-direction:column;justify-content:center}
 .conference-backdrop{position:absolute;inset:-12px -18px -8px;z-index:-1;overflow:hidden;border-radius:4px;pointer-events:none}
-.conference-backdrop img{width:100%;height:100%;object-fit:cover;object-position:center 48%;opacity:.85}
+.conference-backdrop img{width:100%;height:100%;object-fit:cover;object-position:center 48%;transform:translateX(-13%);mask-image:linear-gradient(90deg,transparent,#000 6%,#000 85%,transparent);opacity:.85}
 .conference-backdrop::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--paper) 0%,color-mix(in srgb,var(--paper) 92%,transparent) 25%,color-mix(in srgb,var(--paper) 18%,transparent) 62%,color-mix(in srgb,var(--paper) 55%,transparent) 100%),linear-gradient(0deg,var(--paper),transparent 30%,transparent 85%,var(--paper))}
-.conference-hero.has-banner .logo{top:38px}
+.conference-hero.has-banner .logo{top:38px;filter:drop-shadow(0 2px 6px #10203015)}
+.conference-hero.has-banner .logo .outer{fill:#fff;stroke:#42647d}
+.conference-hero.has-banner .logo text{fill:#283340}
 .conference-image-credit{font:11px/1.5 Plex,Arial,sans-serif;color:var(--muted);margin:8px 0 0;text-align:right}
 .conference-image-credit a{color:inherit}
-html[data-mode=dark] .conference-backdrop img{opacity:.40;mix-blend-mode:luminosity}
-@media(max-width:700px){.conference-hero.has-banner{min-height:240px;padding-top:24px;padding-right:105px}.conference-backdrop{inset:0 -10px;}.conference-backdrop img{object-position:68% center}.conference-hero.has-banner .logo{top:24px}.conference-image-credit{text-align:left;font-size:10px}.conference-hero.has-banner p{font-size:18px}}
+html[data-mode=dark] .conference-backdrop img{opacity:.65;filter:grayscale(1) invert(1);mix-blend-mode:screen}
+@media(max-width:700px){.conference-hero.has-banner{min-height:240px;padding-top:24px;padding-right:105px}.conference-backdrop{inset:0 -10px;}.conference-backdrop img{object-position:78% center;transform:none}.conference-hero.has-banner .logo{top:24px}.conference-image-credit{text-align:left;font-size:10px}.conference-hero.has-banner p{font-size:18px}}
