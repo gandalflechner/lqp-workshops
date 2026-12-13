@@ -12,8 +12,9 @@ Events preview adds two 2027 IAMP announcements and four 2026 LQP2 archived even
 
 The directory contains 74 people, including 30 further records copied from the LQP2 users directory on 13 December 2026. All have a mapped city. This is a sample, not a fully audited current membership directory.
 
-The map shows approximate city centres, not individual addresses. It uses Natural Earth 1:110m land polygons (public domain), with world/Europe views and search-linked city markers. The world view groups European locations into a clickable Europe marker; the detailed Europe view reuses the workshop map’s higher-resolution dissolved land geometry.
-Source geometry: https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson
+The map shows approximate city centres, not individual addresses. It uses Natural Earth 1:110m land polygons (public domain), with world/Europe views and search-linked city markers. The world view groups European locations into a clickable Europe marker; the Europe view uses Natural Earth 1:50m physical land geometry, so surrounding land is not cut off at national or continental boundaries.
+Europe geometry: https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_50m_land.geojson (simplified 0.015 degrees and cropped well outside the viewport).
+World source geometry: https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson
 
 Affiliation corrections checked 13 December 2026:
 - Leonardo Sangaletti — Università di Genova, Genoa. The Leipzig listing is outdated. https://rubrica.unige.it/personale/UUBPU1lg

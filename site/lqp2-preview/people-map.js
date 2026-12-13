@@ -43,6 +43,6 @@ function mountPeopleMap(root,people,onSelect){
   if(canvas.clientWidth<680)canvas.scrollLeft=region==='world'?135:95;
  }
  root.querySelectorAll('[data-region]').forEach(b=>b.onclick=()=>{region=b.dataset.region;draw()});root.querySelector('.map-reset').onclick=()=>onSelect('');
- Promise.all(['people-land.json','../data/venue-land.json'].map(url=>fetch(url).then(r=>{if(!r.ok)throw Error('map');return r.json()}))).then(([world,europe])=>{land=world;europeLand=europe;draw()}).catch(()=>{if(root.isConnected){canvas.innerHTML='<p>The map is unavailable. You can still search the directory below.</p>';canvas.setAttribute('aria-busy','false')}});
+ Promise.all(['people-land.json','people-europe-land.json'].map(url=>fetch(url).then(r=>{if(!r.ok)throw Error('map');return r.json()}))).then(([world,europe])=>{land=world;europeLand=europe;draw()}).catch(()=>{if(root.isConnected){canvas.innerHTML='<p>The map is unavailable. You can still search the directory below.</p>';canvas.setAttribute('aria-busy','false')}});
  return {setQuery(value,city=''){query=value;selectedCity=city;sync()}};
 }
