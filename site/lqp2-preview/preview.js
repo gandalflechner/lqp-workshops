@@ -26,6 +26,7 @@ async function loadFrontPageText(){
   globalSearch.placeholder=frontPageText['search-placeholder'];
   document.querySelector('#global-search-form button').innerHTML=copy('search-button')+' <span aria-hidden="true">→</span>';
   document.querySelector('.live-search-hint').textContent=frontPageText['search-hint'];
+  document.querySelector('#exclude-abstracts-label').textContent=frontPageText['search-exclude-abstracts']||'Exclude abstracts';
   render();
  }catch(error){
   document.querySelector('main').innerHTML='<p role="alert">The page text could not be loaded. Please reload, or check front-page.md.</p>';console.error(error);
@@ -236,7 +237,8 @@ function indexWorkshopTalks(workshops){
  return workshops.slice().sort((a,b)=>b.number-a.number).flatMap(w=>(w.days||[]).flatMap(day=>(day.entries||[]).filter(e=>e.kind==='talk').map(e=>({
   type:'LQP workshop talks', title:e.title||'Untitled talk',
   detail:[e.speaker,`LQP ${w.number}`,w.city,day.date].filter(Boolean).join(' · '),
-  text:[e.title,e.speaker,e.abstract,`LQP ${w.number}`,`LQP${w.number}`,'workshop talks',w.city,day.date].filter(Boolean).join(' '),
+  abstract:e.abstract||'',
+  text:[e.title,e.speaker,`LQP ${w.number}`,`LQP${w.number}`,'workshop talks',w.city,day.date].filter(Boolean).join(' '),
   url:`../#programme/${w.number}/${encodeURIComponent(e.id)}`
  }))));
 }
@@ -265,7 +267,7 @@ function globalResults(query){
  {type:'Pages',title:'LQP workshop series archive',detail:'Past editions, programmes and talks · since 1997',text:'LQP workshop series archive history programmes talks statistics venues since 1997',url:'../'}
  ];
  const archiveNotice=workshopTalkState==='loading'?'<p role="status">Loading workshop talks…</p>':workshopTalkState==='error'?'<p role="status">Workshop talks could not be loaded. <a href="../#talks">Browse the workshop archive</a>.</p>':'';
- const found=items.filter(item=>terms.every(t=>normaliseSearch(item.text).includes(t)));
+ const found=items.filter(item=>terms.every(t=>normaliseSearch(item.text+(document.querySelector('#exclude-abstracts').checked?'':' '+(item.abstract||''))).includes(t)));
  const categoryOrder=['People','Papers','Events','Jobs','Books','Pages','LQP workshop talks'];
  const groups=new Map();found.forEach(item=>{if(!groups.has(item.type))groups.set(item.type,[]);groups.get(item.type).push(item)});
  return archiveNotice+`<p class="global-result-count" role="status">${found.length} ${found.length===1?'result':'results'} for <strong>${escapeText(query)}</strong> · LQP2 preview and workshop archive</p>`+([...groups].sort(([a],[b])=>categoryOrder.indexOf(a)-categoryOrder.indexOf(b)).map(([type,rows])=>`<section class="global-result-group"><h2>${type} <span>${rows.length}</span></h2>${rows.map(item=>`<article><h3><a href="${escapeText(item.url)}">${escapeText(item.title)}</a></h3><p>${escapeText(item.detail)}</p></article>`).join('')}</section>`).join('')||'<p class="empty">No matches in this preview. Try fewer words or another name, place or topic.</p>');
@@ -323,6 +325,7 @@ function placeGlobalSearch(route,fragment){
 }
 searchToggle.onclick=()=>{const open=searchHost.hidden;searchHost.hidden=!open;searchToggle.setAttribute('aria-expanded',String(open));if(open)globalSearch.focus()};
 globalSearch.oninput=updateLiveSearch;
+document.querySelector('#exclude-abstracts').onchange=updateLiveSearch;
 globalSearch.onkeydown=e=>{if(e.key==='Escape'){if(!searchHost.hidden){searchHost.hidden=true;searchToggle.setAttribute('aria-expanded','false');searchToggle.focus()}else{globalSearch.value='';updateLiveSearch()}}};
 document.querySelector('#global-search-form').onsubmit=e=>{e.preventDefault();const hash='#search?q='+encodeURIComponent(globalSearch.value.trim());if(location.hash===hash)render();else location.hash=hash};
 loadFrontPageText();
