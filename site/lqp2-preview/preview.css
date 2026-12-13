@@ -95,3 +95,5 @@ aside .panel h2{font-family:Plex,Arial,sans-serif;font-size:23px;font-weight:700
 
 /* Keep the seven navigation links inside narrow phone viewports. */
 @media(max-width:700px){.navigation nav{min-width:0;max-width:100%;flex-wrap:wrap;justify-content:center;column-gap:0;row-gap:0;overflow:visible}.navigation nav a{font-size:12px;padding:12px 5px;min-height:44px;white-space:nowrap}.navigation nav a[aria-current=page]:after{left:5px;right:5px}}
+
+.affiliation-note{display:block;color:var(--muted);font:12px/1.5 Plex,Arial,sans-serif;margin-top:3px}.person-profile>.affiliation-note{font-size:14px}

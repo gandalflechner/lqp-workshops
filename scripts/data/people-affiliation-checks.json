@@ -982,14 +982,6 @@
     "status": "verified"
   },
   {
-    "name": "stefano demichelis",
-    "affiliation": "Università di Pavia",
-    "city": "Pavia",
-    "source": "https://unipv.unifind.cineca.it/v1/dataservice/files/ugovcv/DEMICHELIS_STEFANO_en_34106.pdf#page=1",
-    "checkedAt": "2026-12-13",
-    "status": "verified"
-  },
-  {
     "name": "Hendrik Grundling",
     "affiliation": "University of New South Wales (honorary)",
     "city": "Sydney",
@@ -1478,5 +1470,1074 @@
     "checkedAt": "2026-12-13",
     "status": "historical",
     "note": "Historical affiliation; memorial record, not a current position."
+  },
+  {
+    "name": "Ernesto Esteves Prudencio",
+    "affiliation": "Sandia National Laboratories",
+    "city": "",
+    "source": "https://www.sandia.gov/ccr/staff/ernesto-esteves-prudencio/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Yafet Sanchez Sanchez",
+    "affiliation": "Troy University",
+    "city": "Troy",
+    "source": "https://spectrum.troy.edu/crc/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Xingjun Lin",
+    "affiliation": "Wuhan University",
+    "city": "Wuhan",
+    "source": "https://jszy.whu.edu.cn/linxingjun/en/index/464554/list/index.htm",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Paulo A. Faria da Veiga",
+    "affiliation": "ICMC, University of São Paulo",
+    "city": "São Carlos",
+    "source": "https://uspaberta.ime.usp.br/docentes/6201588765780775",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Vincent Rivasseau",
+    "affiliation": "IJCLab, Université Paris-Saclay",
+    "city": "Orsay",
+    "source": "https://indico.ijclab.in2p3.fr/event/11673/contributions/37539/attachments/25270/37237/JNE25_Phys_Maths.pdf",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Michel Dubois-Violette",
+    "affiliation": "IJCLab, CNRS / Université Paris-Saclay (emeritus)",
+    "city": "Orsay",
+    "source": "https://indico.ijclab.in2p3.fr/event/10262/contributions/33860/attachments/23256/33529/jne-muphy-f1.pdf",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Christoph Kopper",
+    "affiliation": "CPHT, École Polytechnique",
+    "city": "Palaiseau",
+    "source": "https://portail.polytechnique.edu/cpht/en/research/mathematical-physics",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Jacques Magnen",
+    "affiliation": "CPHT, École Polytechnique",
+    "city": "Palaiseau",
+    "source": "https://portail.polytechnique.edu/cpht/en/research/mathematical-physics",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Christian Gaß",
+    "affiliation": "Universität Wien",
+    "city": "Vienna",
+    "source": "https://homepage.univie.ac.at/harold.Steinacker/project364679.html",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Daniel Siemssen",
+    "affiliation": "CARIAD",
+    "city": "",
+    "source": "https://dr-siemssen.de/",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Stefano Demichelis",
+    "affiliation": "Università di Pavia",
+    "city": "Pavia",
+    "source": "https://unipv.unifind.cineca.it/v1/dataservice/files/ugovcv/DEMICHELIS_STEFANO_en_34106.pdf#page=1",
+    "checkedAt": "2026-12-13",
+    "status": "verified"
+  },
+  {
+    "name": "Ulrich Armbrüster",
+    "affiliation": "Independent",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Anwesha Chakraborty",
+    "affiliation": "S N Bose National Centre for Basic Sciences",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Search results include namesakes or unrelated subjects. No matching current affiliation safely established; original directory entry retained."
+  },
+  {
+    "name": "Hironobu Fujishima",
+    "affiliation": "Canon Inc.",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Arne Hofmann",
+    "affiliation": "\"Georg-August-Universität Göttingen, Mathematisches Institut\"",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Search results include namesakes or unrelated subjects. No matching current affiliation safely established; original directory entry retained."
+  },
+  {
+    "name": "V John",
+    "affiliation": "independent researcher",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Incomplete name: identity cannot be safely resolved. Original directory entry retained without inferring an affiliation or merging with a similarly named person."
+  },
+  {
+    "name": "Juan Leon",
+    "affiliation": "Instituto de Fisica Fundamental (CSIC)",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Fabio Marques",
+    "affiliation": "UFSC",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Doug McLellan",
+    "affiliation": "Now working in private sector",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Jan Novák",
+    "affiliation": "Czech Technical University",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Nicolai Rothe",
+    "affiliation": "Technische Universität Berlin",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Vasily Sazonov",
+    "affiliation": "University of Graz",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Carlos I. Pérez Sánchez",
+    "affiliation": "University of Heidelberg",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Diego Vidal-Cruzprieto",
+    "affiliation": "The University of York",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Vigen",
+    "affiliation": "Yerevan State University",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Incomplete name: identity cannot be safely resolved. Original directory entry retained without inferring an affiliation or merging with a similarly named person."
+  },
+  {
+    "name": "Joseph C Várilly",
+    "affiliation": "Universidad de Costa Rica",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Yafet",
+    "affiliation": "Leibniz University Hannover",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Incomplete name: identity cannot be safely resolved. Original directory entry retained without inferring an affiliation or merging with a similarly named person."
+  },
+  {
+    "name": "Gaurab Sedhain",
+    "affiliation": "leipzig univeristy",
+    "city": "Leipzig",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Michael Karowski",
+    "affiliation": "FU Berlin",
+    "city": "Berlin",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Bert Schroer",
+    "affiliation": "FU Berlin",
+    "city": "Berlin",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Bertfried Fauser",
+    "affiliation": "University of Birmingham",
+    "city": "Birmingham",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Florin Constantinescu",
+    "affiliation": "Universität Frankfurt",
+    "city": "Cambridge, MA",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Taku Matsui",
+    "affiliation": "Kyushu University",
+    "city": "Fukuoka",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Susumu Osawa",
+    "affiliation": "Kyushu University",
+    "city": "Fukuoka",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Adam Wladyslaw Majewski",
+    "affiliation": "Gdansk University",
+    "city": "Gdansk",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Federico Faldino",
+    "affiliation": "Università di Genova",
+    "city": "Genoa",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "João Braga Vasconcellos",
+    "affiliation": "Università di Genova",
+    "city": "Genoa",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Gabriele N. Tornetta",
+    "affiliation": "University of Glasgow",
+    "city": "Glasgow",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "David Bücher",
+    "affiliation": "Universität Göttingen",
+    "city": "Göttingen",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Michael Dütsch",
+    "affiliation": "Universität Göttingen",
+    "city": "Göttingen",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Manfred Requardt",
+    "affiliation": "Universität Göttingen",
+    "city": "Göttingen",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Leon Rückert",
+    "affiliation": "Universität Göttingen",
+    "city": "Göttingen",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Francisco Figueiredo",
+    "affiliation": "Universidade Federal de Juiz de Fora",
+    "city": "Juiz de Fora",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Andrzej Herdegen",
+    "affiliation": "Jagiellonian University",
+    "city": "Krakow",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Izumi Ojima",
+    "affiliation": "Kyoto University",
+    "city": "Kyoto",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Tiziano Gaudio",
+    "affiliation": "Lancaster University",
+    "city": "Lancaster",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Michael Keyl",
+    "affiliation": "Technical University of Munich",
+    "city": "Munich",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Evert-Jan Hekkelman",
+    "affiliation": "Radboud University Nijmegen",
+    "city": "Nijmegen",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Hugo Ferreira",
+    "affiliation": "University of Nottingham",
+    "city": "Nottingham",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Francesco Bussola",
+    "affiliation": "Università di Pavia",
+    "city": "Pavia",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Gabriele Nosari",
+    "affiliation": "Università di Pavia",
+    "city": "Pavia",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Bartosz Biadasiewicz",
+    "affiliation": "AMU Poznań",
+    "city": "Poznań",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Azam Jahandideh",
+    "affiliation": "AMU Poznań",
+    "city": "Poznań",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Luca Tomassini",
+    "affiliation": "Università di Roma Tor Vergata",
+    "city": "Rome",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Ezio Vasselli",
+    "affiliation": "Università di Roma Tor Vergata",
+    "city": "Rome",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Benedikt Wegener",
+    "affiliation": "Università di Roma Tor Vergata",
+    "city": "Rome",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Laszlo Zsido",
+    "affiliation": "Università di Roma Tor Vergata",
+    "city": "Rome",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Daniel Iagolnitzer",
+    "affiliation": "CEA Saclay",
+    "city": "Saclay",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Níckolas de Aguiar Alves",
+    "affiliation": "Universidade Federal do ABC",
+    "city": "Santo Andre",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Ana Camila Costa Esteves",
+    "affiliation": "University of Sao Paulo (USP)",
+    "city": "Sao Paulo",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Marcos Carvalho Brum de Oliveira",
+    "affiliation": "University of Sao Paulo (USP)",
+    "city": "Sao Paulo",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Ivan Romualdo de Oliveira",
+    "affiliation": "University of Sao Paulo (USP)",
+    "city": "Sao Paulo",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Nikolay M. Nikolov",
+    "affiliation": "INRNE Sofia",
+    "city": "Sofia",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Adam Morgan",
+    "affiliation": "Arizona State University",
+    "city": "Tempe, AZ",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Search results include namesakes or unrelated subjects. No matching current affiliation safely established; original directory entry retained."
+  },
+  {
+    "name": "Shigeaki Nagamachi",
+    "affiliation": "University of Tokushima",
+    "city": "Tokushima",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Ravi Mistry",
+    "affiliation": "The University of Tokyo",
+    "city": "Tokyo",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Alberto Melati",
+    "affiliation": "Università di Trento",
+    "city": "Trento",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Marco Oppio",
+    "affiliation": "Università di Trento",
+    "city": "Trento",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Daniele Volpe",
+    "affiliation": "Università di Trento",
+    "city": "Trento",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Reinhard Honegger",
+    "affiliation": "Eberhard Karls Universität Tübingen",
+    "city": "Tübingen",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Alfred Rieckers",
+    "affiliation": "Eberhard Karls Universität Tübingen",
+    "city": "Tübingen",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Andreas J. Wöhr",
+    "affiliation": "Eberhard Karls Universität Tübingen",
+    "city": "Tübingen",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Andreas Andersson",
+    "affiliation": "Wollongong University",
+    "city": "Wollongong",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Sam Crawford",
+    "affiliation": "University of York",
+    "city": "York",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Matthew Ferguson",
+    "affiliation": "University of York",
+    "city": "York",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Search results include namesakes or unrelated subjects. No matching current affiliation safely established; original directory entry retained."
+  },
+  {
+    "name": "Alexandre Hefren de Vasconcelos Junior",
+    "affiliation": "University of York",
+    "city": "York",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Benjamin Lang",
+    "affiliation": "University of York",
+    "city": "York",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Search results include namesakes or unrelated subjects. No matching current affiliation safely established; original directory entry retained."
+  },
+  {
+    "name": "William Couto Correa de Lima",
+    "affiliation": "University of York",
+    "city": "York",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Maximilian H. Ruep",
+    "affiliation": "University of York",
+    "city": "York",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Francis Wingham",
+    "affiliation": "University of York",
+    "city": "York",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Emanuele Rodo",
+    "affiliation": "none",
+    "city": "none",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Sabina Alazzawi",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Carsten Binnenhei",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Paolo Camassa",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Giovanni Collini",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Simone Dresti",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Leander Fiedler",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Thomas-Paul Hack",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Wolfgang Junker",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Kevin Knauer",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Min Chul Lee",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Falk Lindner",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Thomas Ludwig",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Search results include namesakes or unrelated subjects. No matching current affiliation safely established; original directory entry retained."
+  },
+  {
+    "name": "Eric Morfa-Morales",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Eberhard Müller",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Stephan Ohlmeyer",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Daniel V. Paulino",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Matthias Plaschke",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Diego Pontello",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Steffen Pottel",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Florian Robl",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Reza Safari",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Christoph Solveen",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Gennaro Tedesco",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Andreas Zoupas",
+    "affiliation": "",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Mark G. Klehfoth",
+    "affiliation": "University of Chicago",
+    "city": "Chicago",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Wolfgang Lücke",
+    "affiliation": "TU Clausthal",
+    "city": "Clausthal-Zellerfeld",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Erwin Brüning",
+    "affiliation": "University of Kwazulu-Natal",
+    "city": "Durban",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Martin Porrmann",
+    "affiliation": "National Institute for Theoretical Physics South Africa",
+    "city": "Durban",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Alexander Cooper",
+    "affiliation": "Heriot-Watt University Edinburgh",
+    "city": "Edinburgh",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Michael Gransee",
+    "affiliation": "MPI MIS Leipzig",
+    "city": "Leipzig",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Gerald Hofmann",
+    "affiliation": "Universität Leipzig",
+    "city": "Leipzig",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Karim Shedid",
+    "affiliation": "Universität Leipzig",
+    "city": "Leipzig",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Mojtaba Taslimitehrani",
+    "affiliation": "MPI MIS Leipzig",
+    "city": "Leipzig",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Manfred Wollenberg",
+    "affiliation": "Universität Leipzig",
+    "city": "Leipzig",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Dimitris Ampelogiannis",
+    "affiliation": "King's College London",
+    "city": "London",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Ian Jubb",
+    "affiliation": "Imperial College London",
+    "city": "London",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Ray F. Streater",
+    "affiliation": "King’s College London",
+    "city": "London",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Mikel Fernández-Méndez",
+    "affiliation": "Instituto de Estructura de la Materia Madrid",
+    "city": "",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+  },
+  {
+    "name": "Kyriakos Papadopoulos",
+    "affiliation": "Kuwait University",
+    "city": "Shadadiya, Kuwait",
+    "source": "https://lqp2.org/users",
+    "checkedAt": "2026-12-13",
+    "status": "unconfirmed",
+    "note": "Existing preview record retained; current affiliation not independently verified."
   }
 ]

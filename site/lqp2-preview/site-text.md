@@ -289,7 +289,7 @@ The abstract has not yet been imported for this paper.
 
 ## people-directory-note
 
-A sample directory, grouped by city and alphabetically by surname within each city. Affiliations mainly reflect the [LQP2 directory](https://lqp2.org/users) and may not be current. Selected affiliations have been updated from university and researcher pages; the full directory has not yet been audited.
+Imported from the indexed [LQP2 directory](https://lqp2.org/users), grouped by city and surname. Entries marked “Current affiliation unconfirmed” retain the last-listed information, which may be outdated. The map shows verified institutional locations only. Alumni status follows the original directory; memorial affiliations are historical.
 
 ## nav-home
 
