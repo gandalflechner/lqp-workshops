@@ -1,3 +1,36 @@
+// Editorial copy is loaded from front-page.md, separately from layout and data.
+let frontPageText=null;
+const requiredFrontPageKeys=["welcome", "title", "subtitle", "preview-label", "preview-description", "introduction", "contribute-button", "feed-title", "feed-description", "filter-all", "filter-papers", "filter-events", "filter-jobs", "filter-people", "show-more", "feed-count", "events-kicker", "events-title", "events-link", "notifications-kicker", "notifications-title", "notifications-description", "notifications-button", "people-link", "books-link", "jobs-link", "search-placeholder", "search-button", "search-hint"];
+function parseFrontPageMarkdown(markdown){
+ const result={};let key=null;
+ for(const line of markdown.replace(/\r/g,'').split('\n')){
+  const match=line.match(/^## ([a-z][a-z0-9-]*)\s*$/);
+  if(match){key=match[1];if(Object.hasOwn(result,key))throw new Error(`Duplicate text section: ${key}`);result[key]=''}
+  else if(key)result[key]+=line+'\n';
+ }
+ for(const key of requiredFrontPageKeys){if(!Object.hasOwn(result,key))throw new Error(`Missing text section: ${key}`);result[key]=result[key].trim()}
+ return result;
+}
+const copy=key=>escapeText(frontPageText[key]);
+function inlineCopy(text){
+ const links=/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g;let html='',start=0;
+ for(const match of text.matchAll(links)){html+=escapeText(text.slice(start,match.index))+`<a href="${escapeText(match[2])}">${escapeText(match[1])}</a>`;start=match.index+match[0].length}
+ return html+escapeText(text.slice(start));
+}
+const introCopy=()=>frontPageText.introduction.split(/\n\s*\n/).filter(Boolean).map(p=>`<p>${inlineCopy(p.replace(/\n/g,' '))}</p>`).join('');
+async function loadFrontPageText(){
+ try{
+  const response=await fetch('front-page.md',{cache:'no-cache'});
+  if(!response.ok)throw new Error(`HTTP ${response.status}`);
+  frontPageText=parseFrontPageMarkdown(await response.text());
+  globalSearch.placeholder=frontPageText['search-placeholder'];
+  document.querySelector('#global-search-form button').innerHTML=copy('search-button')+' <span aria-hidden="true">→</span>';
+  document.querySelector('.live-search-hint').textContent=frontPageText['search-hint'];
+  render();
+ }catch(error){
+  document.querySelector('main').innerHTML='<p role="alert">The page text could not be loaded. Please reload, or check front-page.md.</p>';console.error(error);
+ }
+}
 const root=document.documentElement, media=matchMedia('(prefers-color-scheme: dark)');let preference='system';try{preference=localStorage.getItem('lqp-appearance')||'system'}catch{}
 function theme(){const dark=preference==='dark'||(preference==='system'&&media.matches);root.dataset.mode=dark?'dark':'light';const b=document.querySelector('#theme');b.textContent=dark?'☀':'☾';b.setAttribute('aria-label',`Switch to ${dark?'light':'dark'} theme`)}theme();media.addEventListener('change',theme);document.querySelector('#theme').onclick=()=>{preference=root.dataset.mode==='dark'?'light':'dark';try{localStorage.setItem('lqp-appearance',preference)}catch{}theme()};
 const logo=`<svg class="logo" viewBox="0 0 180 180" role="img" aria-label="LQP logo"><path class="outer" d="M90 8 172 90 90 172 8 90Z"/><path class="inner" d="M90 22 158 90 90 158 22 90Z"/><text x="90" y="104" text-anchor="middle">LQP</text></svg>`;
@@ -59,7 +92,7 @@ const papers=[
 ["Local energy bounds and strong locality in chiral CFT", "Sebastiano Carpi · Yoh Tanimoto · Mihaly Weiner", "30 March 2021", [], "https://www.lqp2.org/search?f%5B0%5D=field_author%3A230"],
 ["Scaling limits of lattice quantum fields by wavelets", "Vincenzo Morinelli · Gerardo Morsella · Alexander Stottmeister · Yoh Tanimoto", "21 October 2020", [], "https://www.lqp2.org/search?f%5B0%5D=field_author%3A230"]
 ];
-const heading=(title,desc,kicker='Local Quantum Physics Crossroads')=>`<div class="hero"><div class="hero-kicker"><span class="eyebrow">${kicker}</span>${kicker==='Welcome to LQP2'?'<span class="preview-label" title="Representative content from LQP2 · not a live database">Design preview</span>':''}</div><h1>${title}</h1><p>${desc}</p>${logo}</div><div class="bands" aria-hidden="true"><i></i><i></i><i></i></div>`;
+const heading=(title,desc,kicker='Local Quantum Physics Crossroads',home=false)=>`<div class="hero"><div class="hero-kicker"><span class="eyebrow">${kicker}</span>${home&&frontPageText['preview-label']?`<span class="preview-label" title="${copy('preview-description')}">${copy('preview-label')}</span>`:''}</div><h1>${title}</h1><p>${desc}</p>${logo}</div><div class="bands" aria-hidden="true"><i></i><i></i><i></i></div>`;
 const eventPanel=`<section class="panel green"><span class="eyebrow">Next in the series</span><h2>LQP workshops</h2><div class="event"><span class="number">LQP 54</span><strong>Erlangen</strong><p>Spring 2027 · dates to be announced</p></div><div class="event"><span class="number">LQP 55</span><strong>Budapest</strong><p>Autumn 2027 · dates to be announced</p></div><a href="#events">Explore events <span aria-hidden="true">→</span></a></section>`;
 const communityEvents=[
  {title:'From Randomness to Quantum Theory',subtitle:'A Winter Workshop in Probability and Mathematical Physics',place:'Roma Tre University · Rome, Italy',date:'15–17 February 2027',month:'FEB',days:'15–17',year:'2027',kind:'Workshop',future:true,url:'https://www.iamp.org/page.php?page=page_conferences_c'},
@@ -70,7 +103,7 @@ const communityEvents=[
  {title:'Semi-local Quantum Physics',subtitle:'Quantum Reference Frames, Relational Observables, and Measurements in Quantum Field Theory',place:'York, UK',date:'29 June–3 July 2026',month:'JUN–JUL',days:'29–3',year:'2026',kind:'Meeting',future:false,url:'https://lqp2.org/events/archive'}
 ];
 function eventRows(events){return events.map(e=>`<article class="event-row"><div class="date-tile" aria-label="${e.date}"><span>${e.month}</span><strong>${e.days}</strong><small>${e.year}</small></div><div class="event-body"><span class="eyebrow">${e.kind}</span><h3><a href="${e.url}">${e.title}</a></h3>${e.subtitle?`<p class="event-subtitle">${e.subtitle}</p>`:''}<p class="event-place">${e.place}</p><p class="event-date">${e.date}</p><a class="event-source" href="${e.url}">View announcement ↗</a></div></article>`).join('')}
-const communityPanel=`<section class="panel green"><span class="eyebrow">Around the community</span><h2>Upcoming events</h2>${communityEvents.filter(e=>e.future).map(e=>`<div class="event"><span class="number">${e.date}</span><strong>${e.title}</strong><p>${e.place}</p></div>`).join('')}<a href="#events">All events →</a></section>`;
+const communityPanel=()=>`<section class="panel green"><span class="eyebrow">${copy('events-kicker')}</span><h2>${copy('events-title')}</h2>${communityEvents.filter(e=>e.future).map(e=>`<div class="event"><span class="number">${e.date}</span><strong>${e.title}</strong><p>${e.place}</p></div>`).join('')}<a href="#events">${copy('events-link')} →</a></section>`;
 const escapeText=value=>String(value).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const authorURL=name=>'#papers?author='+encodeURIComponent(name);
 const authorNames=paper=>paper[1].split(' · ');
@@ -101,7 +134,7 @@ function mountNewsFeed(){
  const update=()=>{
   const items=newsFeed.filter(item=>filter==='all'||item.type===filter);
   host.innerHTML=newsRows(items.slice(0,limit));
-  document.querySelector('#feed-count').textContent=`Showing ${Math.min(limit,items.length)} of ${items.length} items`;
+  document.querySelector('#feed-count').textContent=frontPageText['feed-count'].replace('{shown}',Math.min(limit,items.length)).replace('{total}',items.length);
   document.querySelector('#feed-more').hidden=limit>=items.length;
  };
  document.querySelector('#feed-more').onclick=()=>{limit+=feedPageSize;update()};
@@ -238,8 +271,8 @@ function globalResults(query){
  return archiveNotice+`<p class="global-result-count" role="status">${found.length} ${found.length===1?'result':'results'} for <strong>${escapeText(query)}</strong> · LQP2 preview and workshop archive</p>`+([...groups].sort(([a],[b])=>categoryOrder.indexOf(a)-categoryOrder.indexOf(b)).map(([type,rows])=>`<section class="global-result-group"><h2>${type} <span>${rows.length}</span></h2>${rows.map(item=>`<article><h3><a href="${escapeText(item.url)}">${escapeText(item.title)}</a></h3><p>${escapeText(item.detail)}</p></article>`).join('')}</section>`).join('')||'<p class="empty">No matches in this preview. Try fewer words or another name, place or topic.</p>');
 }
 
-function render(){const fragment=location.hash.slice(1)||'home';const route=fragment.split('?')[0];const author=new URLSearchParams(fragment.split('?')[1]||'').get('author');const authorPapers=author?papers.filter(p=>authorNames(p).includes(author)):papers;document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+(route.startsWith('paper-')?'papers':route))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});let html='';
-if(route==='home')html=heading('Local Quantum Physics<br>Crossroads','An international platform for information exchange among scientists working on mathematical, conceptual, and constructive problems in local relativistic quantum physics (LQP).','Welcome to LQP2')+`<div id="home-search-slot"></div><div class="welcome"><div class="welcome-copy"><p>This website gathers information about various LQP (local quantum physics) related items. Feel free to add papers to the article database and books to the bibliography. You are also encouraged to post information about upcoming events and job opportunities.</p><p>In case you spot a bug, have suggestions for improvements or want to help with development, please let the administrators know via the <a href="https://www.lqp2.org/contact">contact form</a> (login required).</p><p>More information about the features of lqp2.org can be found on the <a href="https://www.lqp2.org/documentation">documentation page</a>.</p></div><button class="primary" data-demo>Contribute to LQP2 <span aria-hidden="true">↗</span></button></div><div class="columns"><section><div class="section-title"><h2>Community newsfeed</h2></div><p class="feed-note">Papers, events, opportunities and new members · newest posts first. Sign-ups and non-paper posting dates are illustrative in this preview.</p><div class="filters" aria-label="Filter newsfeed"><button aria-pressed="true" data-feed-filter="all">All items</button><button aria-pressed="false" data-feed-filter="Paper">Papers</button><button aria-pressed="false" data-feed-filter="Event">Events</button><button aria-pressed="false" data-feed-filter="Job">Jobs</button><button aria-pressed="false" data-feed-filter="Person">People</button></div><div id="news-feed"></div><div class="feed-controls"><p id="feed-count" role="status" aria-live="polite"></p><button id="feed-more" class="primary" aria-controls="news-feed">Show more items</button></div></section><aside>${communityPanel}<section class="panel"><span class="eyebrow">Stay connected</span><h2>Follow what matters</h2><p>Papers, events or opportunities—choose the updates you would like to receive.</p><button data-demo>Set notification preferences →</button></section><div class="quick-links"><a href="#people">People &amp; community <span>→</span></a><a href="#bibliography">Books &amp; references <span>→</span></a><a href="#jobs">Academic opportunities <span>→</span></a></div></aside></div>`;
+function render(){if(!frontPageText)return;const fragment=location.hash.slice(1)||'home';const route=fragment.split('?')[0];const author=new URLSearchParams(fragment.split('?')[1]||'').get('author');const authorPapers=author?papers.filter(p=>authorNames(p).includes(author)):papers;document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+(route.startsWith('paper-')?'papers':route))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});let html='';
+if(route==='home')html=heading(copy('title').replace(/\n/g,'<br>'),copy('subtitle'),copy('welcome'),true)+`<div id="home-search-slot"></div><div class="welcome"><div class="welcome-copy">${introCopy()}</div><button class="primary" data-demo>${copy('contribute-button')} <span aria-hidden="true">↗</span></button></div><div class="columns"><section><div class="section-title"><h2>${copy('feed-title')}</h2></div><p class="feed-note">${copy('feed-description')}</p><div class="filters" aria-label="Filter newsfeed"><button aria-pressed="true" data-feed-filter="all">${copy('filter-all')}</button><button aria-pressed="false" data-feed-filter="Paper">${copy('filter-papers')}</button><button aria-pressed="false" data-feed-filter="Event">${copy('filter-events')}</button><button aria-pressed="false" data-feed-filter="Job">${copy('filter-jobs')}</button><button aria-pressed="false" data-feed-filter="Person">${copy('filter-people')}</button></div><div id="news-feed"></div><div class="feed-controls"><p id="feed-count" role="status" aria-live="polite"></p><button id="feed-more" class="primary" aria-controls="news-feed">${copy('show-more')}</button></div></section><aside>${communityPanel()}<section class="panel"><span class="eyebrow">${copy('notifications-kicker')}</span><h2>${copy('notifications-title')}</h2><p>${copy('notifications-description')}</p><button data-demo>${copy('notifications-button')} →</button></section><div class="quick-links"><a href="#people">${copy('people-link')} <span>→</span></a><a href="#bibliography">${copy('books-link')} <span>→</span></a><a href="#jobs">${copy('jobs-link')} <span>→</span></a></div></aside></div>`;
 else if(route==='search')html=heading('Search','Find papers, people, events and LQP workshop talks.')+`<div id="home-search-slot"></div>`;
 else if(route==='papers')html=heading('Papers','Preprints and publications in local quantum physics.')+`<div class="listing"><label class="search-row"><span class="sr-only" hidden>Search papers</span><input id="search" aria-label="Search papers" placeholder="Search title, author, year or keywords…" aria-describedby="paper-search-hint" type="search"></label><p id="paper-search-hint" class="muted">Combine terms in any order, e.g. Buchh 2026.</p><div class="paper-scope">${author?`<p>By <strong>${escapeText(author)}</strong> <span class="muted">· ${authorPapers.length} ${authorPapers.length===1?'paper':'papers'} in this preview</span></p><a href="#papers">Show all papers ×</a>`:`<p class="muted">A selection of ${papers.length} papers · newest first</p>`}</div><div id="results" aria-live="polite">${paperRows(authorPapers)}</div></div>`;
 else if(route.startsWith('paper-')&&papers[Number(route.slice(6))]){const p=papers[Number(route.slice(6))];html=heading('Research paper','A preview of an individual publication.')+`<div class="listing"><a href="#papers">← Back to papers</a><article class="entry"><span class="eyebrow">${p[2]}</span><h2 style="font-size:32px">${escapeText(p[0])}</h2><p class="authors">${authorLinks(p)}</p><div class="tags">${p[3].map(t=>`<span class="tag">${t}</span>`).join('')}</div><details open><summary>About this record</summary><p>This title and its authors are taken from the LQP2 paper listing. Abstracts, publication details and downloadable files have not been migrated into this visual preview. Topic labels here illustrate the proposed design.</p></details><p style="margin-top:24px"><a class="primary" href="${escapeText(p[4]||'https://lqp2.org/search')}">${p[4]?'View source listing on LQP2':'Browse the original paper database'} ↗</a></p></article></div>`}
@@ -286,6 +319,6 @@ searchToggle.onclick=()=>{const open=searchHost.hidden;searchHost.hidden=!open;s
 globalSearch.oninput=updateLiveSearch;
 globalSearch.onkeydown=e=>{if(e.key==='Escape'){if(!searchHost.hidden){searchHost.hidden=true;searchToggle.setAttribute('aria-expanded','false');searchToggle.focus()}else{globalSearch.value='';updateLiveSearch()}}};
 document.querySelector('#global-search-form').onsubmit=e=>{e.preventDefault();const hash='#search?q='+encodeURIComponent(globalSearch.value.trim());if(location.hash===hash)render();else location.hash=hash};
-render();
+loadFrontPageText();
 
 loadWorkshopTalks();

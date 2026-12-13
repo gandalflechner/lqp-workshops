@@ -75,3 +75,11 @@ Edit `tex/cover.tex` for the printed introduction and workshop announcements.
 Run `make -C tex all` to build the complete history, compact history and speaker
 index. Run `make -C tex package` for the source ZIP. Published downloads are in
 `site/downloads/`, and their website links are set in `site/data/downloads.json`.
+
+## Editing the LQP2 preview front page
+
+Edit [`site/lqp2-preview/front-page.md`](site/lqp2-preview/front-page.md) for the front-page title, introduction, section headings, sidebar wording, search labels and buttons. Keep the `## section-name` headings unchanged; edit the text beneath them. Blank lines in `introduction` separate paragraphs, and links use `[label](https://address)`. Separate title lines produce line breaks. Leave `preview-label` empty to hide the preview badge. Keep `{shown}` and `{total}` in the feed-count message. This intentionally supports plain text, paragraphs and links, rather than arbitrary HTML or full Markdown.
+
+Commit changes to `main`; the existing GitHub Pages workflow publishes them. No JavaScript edit or local build is needed for wording changes. Test locally using an HTTP server rather than opening index.html as a file, because the text is fetched at runtime.
+
+Paper, event, job and person records remain in `preview.js`; the About page and shared navigation/footer text have not been moved into this front-page file.
