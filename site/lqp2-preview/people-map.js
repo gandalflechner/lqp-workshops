@@ -1,11 +1,12 @@
 // Approximate city centres, never personal addresses. Counts refer to this sample.
 function mountPeopleMap(root,people,onSelect){
  const coords={"Kongsberg":[9.65,59.67],"Leiden":[4.49,52.16],"Sharjah":[55.4,25.35],"Berlin":[13.405, 52.52],"Bonn":[7.1, 50.74],"Potsdam":[13.06, 52.4],"Prague":[14.42, 50.08],"Pisa":[10.4, 43.72],"London":[-0.13, 51.51],"Trieste":[13.77, 45.65],"Utrecht":[5.12, 52.09],"Vancouver":[-123.12, 49.28],"Sydney":[151.21, -33.87],"Fukuoka":[130.4, 33.59],"Shadadiya, Kuwait":[47.92, 29.28],'Bariloche':[-71.31,-41.13],'Budapest':[19.04,47.50],'Cambridge, MA':[-71.11,42.37],'Canberra':[149.13,-35.28],'Cardiff':[-3.18,51.48],'Chicago':[-87.63,41.88],'Erlangen':[11.01,49.59],'Genoa':[8.95,44.41],'Göttingen':[9.94,51.53],'Hamburg':[9.99,53.55],'Leipzig':[12.37,51.34],'Nijmegen':[5.85,51.84],'Pavia':[9.16,45.18],'Poznań':[16.93,52.41],'Rome':[12.50,41.90],'São Paulo':[-46.63,-23.55],'Tokyo':[139.69,35.68],'Trento':[11.12,46.07],'Vienna':[16.37,48.21],'Warsaw':[21.01,52.23],'York':[-1.08,53.96]};
+ Object.assign(coords,{"Merseburg": [11.99, 51.35], "Cambridge": [0.12, 52.2], "Beijing": [116.4, 39.9], "Waterloo": [-80.52, 43.46], "Milan": [9.19, 45.46], "Southampton": [-1.4, 50.91], "Zurich": [8.54, 47.38], "Paderborn": [8.75, 51.72], "Budapest": [19.04, 47.5], "Copenhagen": [12.57, 55.68], "Espoo": [24.66, 60.21], "Vienna": [16.37, 48.21], "Bologna": [11.34, 44.49], "Rijeka": [14.44, 45.33], "Boulder": [-105.27, 40.02], "Hannover": [9.73, 52.37], "Utrecht": [5.12, 52.09], "Basel": [7.59, 47.56], "Buffalo": [-78.88, 42.89], "Angers": [-0.55, 47.47], "Genoa": [8.95, 44.41], "Stockholm": [18.07, 59.33], "Istanbul": [28.98, 41.01], "Warsaw": [21.01, 52.23], "Princeton": [-74.67, 40.36], "Rome": [12.5, 41.9], "Geneva": [6.14, 46.2], "Trento": [11.12, 46.07], "Trieste": [13.77, 45.65], "Strasbourg": [7.75, 48.58], "London": [-0.13, 51.51], "São Paulo": [-46.63, -23.55]});
  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
  const groups=Object.entries(coords).map(([city,coordinates])=>({city,coordinates,people:people.filter(p=>p[1]===city)})).filter(g=>g.people.length);
  let region='world',query='',selectedCity='',land,europeLand;
- const european=groups.filter(g=>g.coordinates[0]>=-12&&g.coordinates[0]<=32&&g.coordinates[1]>=36&&g.coordinates[1]<=60);
+ const european=groups.filter(g=>g.coordinates[0]>=-12&&g.coordinates[0]<=32&&g.coordinates[1]>=36&&g.coordinates[1]<=62);
  const cluster={city:'Europe',coordinates:[10,50],people:european.flatMap(g=>g.people),isCluster:true};
  root.innerHTML=`<div class="people-map-toolbar"><div class="map-views" role="group" aria-label="Directory map view"><button data-region="world" aria-pressed="true">World</button><button data-region="europe" aria-pressed="false">Europe</button></div><span class="map-summary">${groups.length} cities · ${groups.reduce((n,g)=>n+g.people.length,0)} people mapped</span><button class="map-reset" hidden>Show all people</button></div><div class="people-map-canvas" aria-busy="true"><p>Loading locations…</p></div><div class="people-map-caption"><span>Choose a city to filter the directory. Larger circles indicate more people in this sample.</span><span class="map-selection" role="status">No location selected</span></div><p class="people-map-credit">Approximate city centres · institutional locations. Map: <a href="https://www.naturalearthdata.com/">Natural Earth</a> (public domain). <span class="map-swipe">Swipe sideways to explore the map.</span></p>`;
  const canvas=root.querySelector('.people-map-canvas');
@@ -17,7 +18,7 @@ function mountPeopleMap(root,people,onSelect){
  }
  function draw(){
   if(!root.isConnected||!land)return;
-  const width=1000,height=440,pad=28,b=region==='world'?[-138,-48,164,65]:[-12,36,32,60];
+  const width=1000,height=440,pad=28,b=region==='world'?[-138,-48,164,65]:[-12,36,32,62];
   const latY=lat=>region==='world'?lat:180/Math.PI*Math.log(Math.tan(Math.PI/4+lat*Math.PI/360));
   const top=latY(b[3]),bottom=latY(b[1]);const scale=Math.min((width-2*pad)/(b[2]-b[0]),(height-2*pad)/(top-bottom));
   const x0=(width-scale*(b[2]-b[0]))/2,y0=(height-scale*(top-bottom))/2;
