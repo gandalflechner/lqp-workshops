@@ -113,3 +113,15 @@ Organisers
 ## overview-label
 
 Overview
+
+## apply-talk-label
+
+Apply to give a talk
+
+## apply-talk-message
+
+Applications to give a talk are not available yet. Please check back later for details.
+
+## apply-talk-close
+
+Got it

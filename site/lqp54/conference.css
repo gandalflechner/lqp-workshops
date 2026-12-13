@@ -17,3 +17,6 @@
 .conference-copy .organisers li{position:relative;margin:3px 0;padding-left:5px}
 .conference-copy .organisers li::marker{content:""}
 .conference-copy .organisers li::before{content:"";position:absolute;left:-14px;top:.45em;width:10px;height:10px;background:var(--teal);transform:rotate(45deg);outline:3px solid color-mix(in srgb,var(--paper) 55%,var(--teal));outline-offset:-4px}
+
+.apply-talk{display:inline-flex;align-items:center;justify-content:center;gap:12px;padding:11px 16px;background:var(--orange);color:#202a35;border:1px solid var(--orange);border-radius:2px;font:700 16px/1.5 Plex,Arial,sans-serif;cursor:pointer}.apply-talk:hover{background:color-mix(in srgb,var(--orange) 84%,white);border-color:color-mix(in srgb,var(--orange) 84%,white)}.workshop-navigation .apply-talk{margin-left:auto}.conference-layout .panel .apply-talk{width:100%;margin-top:5px;color:#202a35;font-size:16px;text-decoration:none;padding:11px 16px}
+@media(max-width:700px){.workshop-navigation .apply-talk{margin-left:0;flex-basis:100%}}
