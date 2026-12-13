@@ -31,3 +31,5 @@ Spot checks also confirmed Cadamuro in Leipzig, Murro in Genoa and Giorgetti in 
 Homepage welcome text supplied by the site owner. About text copied from https://www.lqp2.org/about (public search index, 13 December 2026), retaining its original wording including the Göttingen-group description.
 
 Experimental global search is available in the header on every preview page. It searches the local sample of papers, people, events, jobs, books and About content using accent-insensitive partial terms (AND), with grouped results and shareable query URLs. It does not search the full live LQP2 database.
+
+Search placement experiment: homepage search below the title/bands and before welcome copy; other pages expose it through a header search toggle. Grouped results narrow immediately as terms are added. Enter opens a shareable search page; Escape clears homepage search or closes the header expansion.
