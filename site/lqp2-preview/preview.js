@@ -81,19 +81,19 @@ const itemIcons={
  Event:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4M17 3v4M3 10h18M7 14h2M12 14h2M7 17h2"/>',
  Job:'<rect x="3" y="7" width="18" height="14" rx="2"/><path d="M8 7V4h8v3M3 12c5 4 13 4 18 0M10 14h4"/>'
 };
-function itemType(type){return `<span class="type item-type item-type-${type.toLowerCase()}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">${itemIcons[type]||''}</svg><span>${escapeText(type)}</span></span>`}
+function itemType(type){return `<span class="type item-type item-type-${type.toLowerCase()}"><svg viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path class="cone-frame" d="M20 2 38 20 20 38 2 20Z"/><path class="cone-inner" d="M20 6 34 20 20 34 6 20Z"/><g class="type-glyph" transform="translate(10 10) scale(.833333)">${itemIcons[type]||''}</g></svg><span>${escapeText(type)}</span></span>`}
 const feedDate=iso=>new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}).format(new Date(iso+'T12:00:00Z'));
 function paperRows(list,feed=false){return list.map((p)=>`<article class="entry"><div class="meta">${itemType('Paper')}<time class="${feed?'feed-posted':''}" datetime="${new Date(p[2]+' 12:00:00 GMT').toISOString().slice(0,10)}">${feed?'<span class="date-label">Posted</span> ':''}${p[2]}</time></div><h3><a href="#paper-${papers.indexOf(p)}">${escapeText(p[0])}</a></h3><p class="authors">${authorLinks(p)}</p><div class="tags">${p[3].map(t=>`<span class="tag">${t}</span>`).join('')}</div></article>`).join('')||'<p class="empty">No papers match this search.</p>'}
 // Sample posting dates illustrate the feed; original submission timestamps are not migrated.
 const feedPageSize=4;
 const newsFeed=[
- {type:'Person',postedAt:'2026-12-13',title:'Gandalf Lechner joined the community',url:'#people?q=Gandalf%20Lechner',detail:'FAU Erlangen–Nürnberg · Erlangen · Sample sign-up for this design preview'},
+ {type:'Person',postedAt:'2026-12-13',title:'Gandalf Lechner joined LQP2',url:'#people?q=Gandalf%20Lechner',detail:'FAU Erlangen–Nürnberg · Erlangen · Sample sign-up for this design preview'},
  ...papers.map(p=>({type:'Paper',postedAt:new Date(p[2]+' 12:00:00 GMT').toISOString().slice(0,10),paper:p})),
  ...communityEvents.map((e,i)=>({type:'Event',postedAt:['2026-12-10','2026-10-20','2026-09-10','2026-07-20','2026-06-20','2026-06-10'][i],title:e.title,url:e.url,detail:e.place+' · Event dates: '+e.date})),
  {type:'Job',postedAt:'2026-09-01',title:'Junior Professor in Mathematical Physics / Theoretical Mathematics',url:'#jobs',detail:'FAU Erlangen · archived opportunity · deadline 20 September 2026'},
  {type:'Job',postedAt:'2026-06-01',title:'PhD Positions in Physics (including mathematical physics)',url:'#jobs',detail:'Pavia, Italy · archived opportunity · deadline 30 June 2026'}
 ].sort((a,b)=>b.postedAt.localeCompare(a.postedAt));
-function newsRows(items){return items.map(item=>item.paper?paperRows([item.paper],true):`<article class="entry"><div class="meta">${itemType(item.type)}<time class="feed-posted" datetime="${item.postedAt}" title="Illustrative posting date"><span class="date-label">Posted</span> ${feedDate(item.postedAt)}</time></div><h3><a href="${escapeText(item.url)}">${escapeText(item.title)}</a></h3><p class="authors">${escapeText(item.detail)}</p></article>`).join('')}
+function newsRows(items){return items.map(item=>item.paper?paperRows([item.paper],true):`<article class="entry${item.type==='Person'?' person-entry':''}"><div class="meta">${itemType(item.type)}<time class="feed-posted" datetime="${item.postedAt}" title="Illustrative posting date"><span class="date-label">Posted</span> ${feedDate(item.postedAt)}</time></div><h3><a href="${escapeText(item.url)}">${escapeText(item.title)}</a></h3><p class="authors">${escapeText(item.detail)}</p></article>`).join('')}
 function mountNewsFeed(){
  const host=document.querySelector('#news-feed');if(!host)return;
  let limit=feedPageSize,filter='all';
