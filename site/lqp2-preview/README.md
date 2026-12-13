@@ -10,8 +10,19 @@ Navigation, paper search, topic filters and theme switching work locally. The de
 
 Events preview adds two 2027 IAMP announcements and four 2026 LQP2 archived events. Sources: https://www.iamp.org/page.php?page=page_conferences_c and https://lqp2.org/events/archive. Dates were checked on 13 December 2026. Upcoming and past entries are deliberately separate.
 
-The 24-person directory uses affiliations as listed at https://lqp2.org/users (including its affiliation-sorted view), plus Leonardo Sangaletti’s Leipzig location from https://www.lqp2.org/node/1945. These are illustrative directory records, not a verification of current employment. Unconfirmed affiliations are left unlisted.
+The directory contains 74 people, including 30 further records copied from the LQP2 users directory on 13 December 2026. All have a mapped city. This is a sample, not a fully audited current membership directory.
 
-The directory now includes 44 people. The additional 20 records come from the same LQP2 directory snapshot. The experimental map shows approximate city centres, not individual addresses. It uses Natural Earth 1:110m land polygons (public domain), with world/Europe views and search-linked city markers. One person without a confirmed location stays in the list and is not mapped. Source geometry: https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson
+The map shows approximate city centres, not individual addresses. It uses Natural Earth 1:110m land polygons (public domain), with world/Europe views and search-linked city markers. The world view groups European locations into a clickable Europe marker; the detailed Europe view reuses the workshop map’s higher-resolution dissolved land geometry.
+Source geometry: https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_110m_land.geojson
 
-The world view groups the European locations into a clickable Europe marker; the detailed Europe view reuses the workshop map’s higher-resolution, dissolved land geometry.
+Affiliation corrections checked 13 December 2026:
+- Leonardo Sangaletti — Università di Genova, Genoa. The Leipzig listing is outdated. https://rubrica.unige.it/personale/UUBPU1lg
+- Kyriakos Papadopoulos — Kuwait University, Shadadiya. https://pure.ku.edu.kw/en/persons/kyriakos-papadopoulos-2/ and https://journals.aps.org/prd/abstract/10.1103/z7jp-p1xx
+- Koen van den Dungen — Universität Bonn. Current winter 2026–27 teaching and office: https://www.math.uni-bonn.de/people/kdungen/?language=en
+- Leon Loveridge — University of South-Eastern Norway, Kongsberg campus. https://www.usn.no/english/about/contact-us/employees/leon-deryck-loveridge
+- Nicolò Drago — Università di Genova, Genoa. https://dima.unige.it/nicolo.drago%40unige.it
+- Markus B. Fröb — FAU Erlangen–Nürnberg, Erlangen. https://www.math.fau.de/person/markus-froeb/
+- Albert Much — University of Sharjah. https://sharjah24.ae/en/articles/2026/10/08/new-study-links-the-fabric-of-spacetime-to-quantum-information and https://causal-fermion-system.com/community/
+- Francesca Arici — Leiden University. Researcher's current homepage: https://fraarici.github.io/
+
+Spot checks also confirmed Cadamuro in Leipzig, Murro in Genoa and Giorgetti in Rome. Other original directory entries have not all been verified as current.

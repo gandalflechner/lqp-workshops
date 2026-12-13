@@ -28,11 +28,41 @@ const authorLinks=paper=>authorNames(paper).map(name=>`<a href="${authorURL(name
 function paperRows(list){return list.map((p)=>`<article class="entry"><div class="meta"><span class="type">Paper</span><time>${p[2]}</time></div><h3><a href="#paper-${papers.indexOf(p)}">${p[0]}</a></h3><p class="authors">${authorLinks(p)}</p><div class="tags">${p[3].map(t=>`<span class="tag">${t}</span>`).join('')}</div></article>`).join('')||'<p class="empty">No papers match this search.</p>'}
 function demo(){document.querySelector('#demo').showModal()}document.querySelector('#login').onclick=demo;
 const people=[
+ ["Michael Karowski", "Berlin", "FU Berlin", "Karowski"],
+ ["Bert Schroer", "Berlin", "FU Berlin", "Schroer"],
+ ["Sergio Albeverio", "Bonn", "Universität Bonn", "Albeverio"],
+ ["Rainald Flume", "Bonn", "Universität Bonn", "Flume"],
+ ["Christian Bär", "Potsdam", "Universität Potsdam", "Bär"],
+ ["Fabrizio Zanello", "Potsdam", "Universität Potsdam", "Zanello"],
+ ["Igor Khavkine", "Prague", "Czech Academy of Sciences", "Khavkine"],
+ ["Franco Strocchi", "Pisa", "Scuola Normale Superiore", "Strocchi"],
+ ["Miklós Rédei", "London", "London School of Economics", "Rédei"],
+ ["Ray F. Streater", "London", "King’s College London", "Streater"],
+ ["Ian Jubb", "London", "Imperial College London", "Jubb"],
+ ["Koen van den Dungen", "Bonn", "Universität Bonn", "van den Dungen"],
+ ["Gherardo Piacitelli", "Trieste", "SISSA", "Piacitelli"],
+ ["Leon Loveridge", "Kongsberg", "University of South-Eastern Norway", "Loveridge"],
+ ["David Brydges", "Vancouver", "University of British Columbia", "Brydges"],
+ ["Hendrik Grundling", "Sydney", "University of New South Wales", "Grundling"],
+ ["Taku Matsui", "Fukuoka", "Kyushu University", "Matsui"],
+ ["Pierre Martinetti", "Genoa", "Università di Genova", "Martinetti"],
+ ["Simone Murro", "Genoa", "Università di Genova", "Murro"],
+ ["Antoine Géré", "Genoa", "Università di Genova", "Géré"],
+ ["Francesco Fidaleo", "Rome", "Università di Roma Tor Vergata", "Fidaleo"],
+ ["Luca Giorgetti", "Rome", "Università di Roma Tor Vergata", "Giorgetti"],
+ ["Daniele Guido", "Rome", "Università di Roma Tor Vergata", "Guido"],
+ ["Gerardo Morsella", "Rome", "Università di Roma Tor Vergata", "Morsella"],
+ ["Giuseppe Ruzzi", "Rome", "Università di Roma Tor Vergata", "Ruzzi"],
+ ["Yoh Tanimoto", "Rome", "Università di Roma Tor Vergata", "Tanimoto"],
+ ["Daniela Cadamuro", "Leipzig", "Universität Leipzig", "Cadamuro"],
+ ["Jochen Zahn", "Leipzig", "Universität Leipzig", "Zahn"],
+ ["Bernard S. Kay", "York", "University of York", "Kay"],
+ ["Nicolò Drago", "Genoa", "Università di Genova", "Drago"],
  ['Klaus Fredenhagen','Hamburg','Universität Hamburg','Fredenhagen'],
  ['Marco Benini','Hamburg','Universität Hamburg','Benini'],
  ['Nicola Pinamonti','Genoa','Università di Genova','Pinamonti'],
  ['Claudio Dappiaggi','Pavia','Università di Pavia','Dappiaggi'],
- ['Francesca Arici','Nijmegen','Radboud University Nijmegen','Arici'],
+ ['Francesca Arici','Leiden','Leiden University','Arici'],
  ['Nicolaas P. Landsman','Nijmegen','Radboud University Nijmegen','Landsman'],
  ['Michael Müger','Nijmegen','Radboud University Nijmegen','Müger'],
  ['Wojciech Dybalski','Poznań','AMU Poznań','Dybalski'],
@@ -60,10 +90,10 @@ const people=[
  ['Dorothea Bahns','Göttingen','Universität Göttingen','Bahns'],
  ['Detlev Buchholz','Göttingen','Universität Göttingen','Buchholz'],
  ['Karl-Henning Rehren','Göttingen','Universität Göttingen','Rehren'],
- ['Markus B. Fröb','Leipzig','Universität Leipzig','Fröb'],
+ ['Markus B. Fröb','Erlangen','FAU Erlangen–Nürnberg','Fröb'],
  ['Stefan Hollands','Leipzig','Universität Leipzig','Hollands'],
- ['Albert Much','Leipzig','MPI MIS Leipzig','Much'],
- ['Leonardo Sangaletti','Leipzig','Institution not listed in this preview','Sangaletti'],
+ ['Albert Much','Sharjah','University of Sharjah','Much'],
+ ['Leonardo Sangaletti','Genoa','Università di Genova','Sangaletti'],
  ['Rainer Verch','Leipzig','Universität Leipzig','Verch'],
  ['Roberto Longo','Rome','Università di Roma Tor Vergata','Longo'],
  ['Romeo Brunetti','Trento','Università di Trento','Brunetti'],
@@ -71,7 +101,7 @@ const people=[
  ['Heide Narnhofer','Vienna','Universität Wien','Narnhofer'],
  ['Jakob Yngvason','Vienna','Universität Wien','Yngvason'],
  ['Kasia Rejzner','York','University of York','Rejzner'],
- ['Kyriakos Papadopoulos','','Location and institution not listed in this preview','Papadopoulos']
+ ['Kyriakos Papadopoulos','Shadadiya, Kuwait','Kuwait University','Papadopoulos']
 ].sort((a,b)=>(a[1]||'zz').localeCompare(b[1]||'zz','en')||a[3].localeCompare(b[3],'en'));
 const normaliseSearch=value=>value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
 function peopleGroups(query='') {
@@ -88,7 +118,7 @@ else if(route==='papers')html=heading('Papers','Preprints and publications in lo
 else if(route.startsWith('paper-')&&papers[Number(route.slice(6))]){const p=papers[Number(route.slice(6))];html=heading('Research paper','A preview of an individual publication.')+`<div class="listing"><a href="#papers">← Back to papers</a><article class="entry"><span class="eyebrow">${p[2]}</span><h2 style="font-size:32px">${p[0]}</h2><p class="authors">${authorLinks(p)}</p><div class="tags">${p[3].map(t=>`<span class="tag">${t}</span>`).join('')}</div><details open><summary>About this record</summary><p>This title and its authors are taken from the LQP2 paper listing. Abstracts, publication details and downloadable files have not been migrated into this visual preview. Topic labels here illustrate the proposed design.</p></details><p style="margin-top:24px"><a class="primary" href="https://lqp2.org/search">Browse the original paper database ↗</a></p></article></div>`}
 else if(route==='events')html=heading('Events','Workshops, conferences and conversations across the community.')+`<div class="columns events-layout"><section><div class="section-title"><h2>Upcoming events</h2><span class="muted">2027</span></div>${eventRows(communityEvents.filter(e=>e.future))}<div class="section-title past-heading"><h2>Past events</h2><span class="muted">2026</span></div>${eventRows(communityEvents.filter(e=>!e.future))}<p class="event-credit">Selected announcements from <a href="https://www.iamp.org/page.php?page=page_conferences_c">IAMP</a> and the <a href="https://lqp2.org/events/archive">LQP2 event archive</a>. A design sample, not a complete calendar.</p></section><aside>${eventPanel.replace('<a href="#events">Explore events <span aria-hidden="true">→</span></a>','<a href="../">Workshop history →</a>')}<section class="panel"><span class="eyebrow">Share with the community</span><h2>Organising an event?</h2><p>Bring your workshop, conference or school to the attention of the LQP community.</p><button data-demo>Announce an event →</button></section><div class="quick-links"><a href="../#programme/53">LQP 53 · Hannover archive <span>→</span></a></div></aside></div>`;
 else if(route==='jobs')html=heading('Opportunities','Academic positions in mathematical and quantum physics.')+`<div class="listing"><p class="muted">Archived examples from LQP2, included to illustrate the layout. These deadlines have passed.</p><article class="entry"><div class="meta"><span class="type">Archived position</span><span>Deadline: 20 September 2026</span></div><h3>Junior Professor in Mathematical Physics / Theoretical Mathematics</h3><p class="authors">FAU Erlangen</p><a href="https://lqp2.org">Original LQP2 website ↗</a></article><article class="entry"><div class="meta"><span class="type">Archived position</span><span>Deadline: 30 June 2026</span></div><h3>PhD Positions in Physics (including mathematical physics)</h3><p class="authors">Pavia, Italy</p><a href="https://lqp2.org">Original LQP2 website ↗</a></article></div>`;
-else if(route==='people')html=heading('People','The researchers behind the papers and conversations.')+`<div class="people-toolbar"><label class="search-row"><input id="people-search" type="search" aria-label="Search people" placeholder="Search names, cities or institutions…"></label><button id="people-clear" hidden>Clear search</button></div><p id="people-count" class="muted" role="status" aria-live="polite"></p><div id="people-results"></div><p class="directory-note">A sample directory, grouped by city and alphabetically by surname within each city. Affiliations reflect the <a href="https://lqp2.org/users">LQP2 directory</a> and may not be current. Unconfirmed details are left unlisted.</p><section class="directory-map-section" aria-labelledby="directory-map-title"><div class="section-title"><h2 id="directory-map-title">Community locations</h2></div><div id="people-map" class="people-map" aria-label="Directory locations"></div></section>`;
+else if(route==='people')html=heading('People','The researchers behind the papers and conversations.')+`<div class="people-toolbar"><label class="search-row"><input id="people-search" type="search" aria-label="Search people" placeholder="Search names, cities or institutions…"></label><button id="people-clear" hidden>Clear search</button></div><p id="people-count" class="muted" role="status" aria-live="polite"></p><div id="people-results"></div><p class="directory-note">A sample directory, grouped by city and alphabetically by surname within each city. Affiliations mainly reflect the <a href="https://lqp2.org/users">LQP2 directory</a> and may not be current. Selected affiliations have been updated from university and researcher pages; the full directory has not yet been audited.</p><section class="directory-map-section" aria-labelledby="directory-map-title"><div class="section-title"><h2 id="directory-map-title">Community locations</h2></div><div id="people-map" class="people-map" aria-label="Directory locations"></div></section>`;
 else if(route==='bibliography')html=heading('Bibliography','Books and reference works for local quantum physics.')+`<div class="listing"><article class="entry"><span class="eyebrow">Foundations</span><h2>Local Quantum Physics</h2><p>Fields, Particles, Algebras</p><p class="authors">Rudolf Haag · second edition · Springer, 1996</p><p class="muted">A representative book entry. The full bibliography has not yet been imported.</p></article></div>`;
 else {location.hash='home';return}
 document.querySelector('main').innerHTML=html;const peopleSearch=document.querySelector('#people-search');if(peopleSearch){let map;const update=()=>{document.querySelector('#people-results').innerHTML=peopleGroups(peopleSearch.value);map?.setQuery(peopleSearch.value)};peopleSearch.oninput=update;document.querySelector('#people-clear').onclick=()=>{peopleSearch.value='';update();peopleSearch.focus()};update();map=mountPeopleMap(document.querySelector('#people-map'),people,city=>{peopleSearch.value=city;update();document.querySelector('.people-toolbar').scrollIntoView({behavior:'smooth',block:'start'})})}document.querySelectorAll('[data-demo]').forEach(b=>b.onclick=demo);document.querySelectorAll('[data-filter]').forEach(b=>b.onclick=()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));document.querySelector('#results').innerHTML=paperRows(b.dataset.filter==='all'?papers.slice(0,4):papers.filter(p=>p[3].includes(b.dataset.filter)))});const search=document.querySelector('#search');if(search)search.oninput=()=>{const terms=normaliseSearch(search.value).trim().split(/\s+/).filter(Boolean);document.querySelector('#results').innerHTML=paperRows(authorPapers.filter(p=>{const text=normaliseSearch(p.flat().join(' '));return terms.every(term=>text.includes(term))}))};document.title=(route==='home'?'LQP2':route.startsWith('paper-')?'Paper':route[0].toUpperCase()+route.slice(1))+' · Design preview';window.scrollTo(0,0)}window.addEventListener('hashchange',render);render();
