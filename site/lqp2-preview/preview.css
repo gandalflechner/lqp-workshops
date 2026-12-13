@@ -12,3 +12,9 @@
 @media(max-width:850px){.brand-mark{width:48px;height:48px}.brand strong{font-size:18px}}
 @media(max-width:700px){.brand{gap:9px}.brand-mark{width:44px;height:44px}.brand strong{font-size:15px}.navigation{column-gap:8px}.controls{gap:3px}#login{padding-left:8px;font-size:12px}}
 @media(max-width:370px){.brand strong{font-size:13px}.brand{gap:6px}.brand-mark{width:40px;height:40px}.navigation{padding-left:16px;padding-right:16px}}
+
+/* Match the workshop navigation's reading size and active state. */
+.navigation{padding-top:12px;padding-bottom:12px}.navigation nav{gap:4px}nav a{font-size:16px;padding:14px 12px}nav a[aria-current=page]{font-weight:700}nav a[aria-current=page]:after{left:12px;right:12px;height:3px}.brand strong{font-size:21px}.controls button{font-size:15px}
+@media(max-width:1180px){nav a{font-size:14px;padding-left:8px;padding-right:8px}.brand strong{font-size:18px}}
+@media(max-width:700px){nav a{font-size:13px;padding:12px 6px}nav a[aria-current=page]:after{left:6px;right:6px}.navigation nav{gap:0}.brand strong{font-size:15px}.controls button{font-size:13px}}
+@media(max-width:370px){.brand strong{font-size:13px}}
