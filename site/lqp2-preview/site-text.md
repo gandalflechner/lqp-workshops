@@ -394,3 +394,43 @@ To report a bug, suggest an improvement or help with development, please contact
 ## about-contact-note
 
 Login required on LQP2.
+
+## person-homepage-label
+
+Homepage
+
+## person-directory-link
+
+People directory
+
+## person-fallback-description
+
+Researcher
+
+## person-affiliation-missing
+
+Affiliation details are not yet included in this preview.
+
+## person-papers-title
+
+Papers
+
+## person-papers-note
+
+In this preview · newest posts first
+
+## person-no-papers
+
+No papers by this name in the preview sample.
+
+## person-talks-title
+
+LQP workshop talks
+
+## person-talks-loading
+
+Loading workshop talks…
+
+## person-no-talks
+
+No matching talks in the loaded archive.

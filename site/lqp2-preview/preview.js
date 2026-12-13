@@ -1,6 +1,7 @@
 // Editorial copy for all pages is loaded from site-text.md, separately from layout and records.
 let siteText=null;
-const requiredSiteTextKeys=["welcome", "title", "subtitle", "preview-label", "preview-description", "introduction", "contribute-button", "feed-title", "feed-description", "filter-all", "filter-papers", "filter-events", "filter-jobs", "filter-people", "show-more", "feed-count", "events-kicker", "events-title", "events-link", "notifications-kicker", "notifications-title", "notifications-description", "notifications-button", "people-link", "books-link", "jobs-link", "search-placeholder", "search-button", "search-hint", "search-page-title", "search-page-description", "papers-page-title", "papers-page-description", "paper-title", "paper-description", "events-page-title", "events-page-description", "jobs-page-title", "jobs-page-description", "people-page-title", "people-page-description", "bibliography-page-title", "bibliography-page-description", "about-page-title", "about-page-description", "site-name", "about-body", "papers-search-placeholder", "papers-search-hint", "people-search-placeholder", "people-clear-search", "people-map-title", "jobs-archive-note", "events-upcoming-title", "events-past-title", "events-share-kicker", "events-share-title", "events-share-description", "events-share-button", "bibliography-note", "paper-back", "paper-abstract-title", "paper-abstract-missing", "people-directory-note", "nav-home", "nav-papers", "nav-events", "nav-jobs", "nav-people", "nav-bibliography", "nav-about", "footer-contact", "footer-note", "footer-current-site", "demo-kicker", "demo-title", "demo-description", "demo-button", "paper-published-in", "paper-published-link", "paper-arxiv-link", "paper-arxiv-pdf", "paper-publication-unverified", "about-documentation-title", "about-documentation-description", "about-documentation-link", "about-contact-title", "about-contact-description", "about-contact-link", "about-contact-note"];
+let personProfiles={};
+const requiredSiteTextKeys=["welcome", "title", "subtitle", "preview-label", "preview-description", "introduction", "contribute-button", "feed-title", "feed-description", "filter-all", "filter-papers", "filter-events", "filter-jobs", "filter-people", "show-more", "feed-count", "events-kicker", "events-title", "events-link", "notifications-kicker", "notifications-title", "notifications-description", "notifications-button", "people-link", "books-link", "jobs-link", "search-placeholder", "search-button", "search-hint", "search-page-title", "search-page-description", "papers-page-title", "papers-page-description", "paper-title", "paper-description", "events-page-title", "events-page-description", "jobs-page-title", "jobs-page-description", "people-page-title", "people-page-description", "bibliography-page-title", "bibliography-page-description", "about-page-title", "about-page-description", "site-name", "about-body", "papers-search-placeholder", "papers-search-hint", "people-search-placeholder", "people-clear-search", "people-map-title", "jobs-archive-note", "events-upcoming-title", "events-past-title", "events-share-kicker", "events-share-title", "events-share-description", "events-share-button", "bibliography-note", "paper-back", "paper-abstract-title", "paper-abstract-missing", "people-directory-note", "nav-home", "nav-papers", "nav-events", "nav-jobs", "nav-people", "nav-bibliography", "nav-about", "footer-contact", "footer-note", "footer-current-site", "demo-kicker", "demo-title", "demo-description", "demo-button", "paper-published-in", "paper-published-link", "paper-arxiv-link", "paper-arxiv-pdf", "paper-publication-unverified", "about-documentation-title", "about-documentation-description", "about-documentation-link", "about-contact-title", "about-contact-description", "about-contact-link", "about-contact-note", "person-homepage-label", "person-directory-link", "person-fallback-description", "person-affiliation-missing", "person-papers-title", "person-papers-note", "person-no-papers", "person-talks-title", "person-talks-loading", "person-no-talks"];
 function parseSiteTextMarkdown(markdown){
  const result={};let key=null;
  for(const line of markdown.replace(/\r/g,'').split('\n')){
@@ -28,7 +29,7 @@ function richCopy(key){
 const introCopy=()=>richCopy('introduction');
 async function loadSiteText(){
  try{
-  const response=await fetch('site-text.md',{cache:'no-cache'});
+  const [response]=await Promise.all([fetch('site-text.md',{cache:'no-cache'}),loadPersonProfiles()]);
   if(!response.ok)throw new Error(`HTTP ${response.status}`);
   siteText=parseSiteTextMarkdown(await response.text());
   globalSearch.placeholder=siteText['search-placeholder'];
@@ -271,11 +272,30 @@ function resultDetail(item){
  if(item.speakers)return personLinks(item.speakers)+` · <a href="../#programme/${item.workshop}">LQP ${item.workshop} · ${escapeText(item.city)}</a> · ${escapeText(item.date)}`;
  return escapeText(item.detail);
 }
+async function loadPersonProfiles(){
+ try{
+  const response=await fetch('people-profiles.json',{cache:'no-cache'});
+  if(!response.ok)throw new Error(`HTTP ${response.status}`);
+  const records=await response.json();
+  if(!records||typeof records!=='object'||Array.isArray(records))throw new Error('Expected profiles keyed by name');
+  personProfiles=records;
+ }catch(error){personProfiles={};console.warn('Optional profile details unavailable',error)}
+}
+function personHomepage(name){
+ const profile=Object.entries(personProfiles).find(([key])=>normaliseSearch(key)===normaliseSearch(name))?.[1];
+ if(typeof profile?.homepage!=='string'||!profile.homepage.trim())return '';
+ try{const url=new URL(profile.homepage);return ['https:','http:'].includes(url.protocol)?url.href:''}catch{return ''}
+}
+function profilePaperRows(authored){return `<ol class="profile-list" role="list">${authored.map(p=>{
+ const detail=paperDetails[p[0]]||{},pub=detail.publication,year=p[2].match(/\d{4}/)?.[0]||'';
+ return `<li><span class="profile-year" title="${escapeText(p[2])}">${escapeText(year)}</span><div class="profile-item"><h3><a href="#paper-${papers.indexOf(p)}">${escapeText(p[0])}</a></h3><p class="profile-authors">${personLinks(authorNames(p))}</p>${pub||detail.arxivId?`<div class="profile-references">${pub?`<span>${escapeText(pub.citation)}</span><a href="${escapeText(pub.url)}">${copy('paper-published-link')} ↗</a>`:''}${detail.arxivId?`<a href="${escapeText(detail.source)}">arXiv ↗</a>`:''}</div>`:''}</div></li>`;
+ }).join('')}</ol>`}
+function profileTalkRows(spoken){return `<ol class="profile-list" role="list">${spoken.map(t=>`<li><span class="profile-year">${escapeText((t.date||'').slice(0,4))}</span><div class="profile-item"><h3><a href="${escapeText(t.url)}">${escapeText(t.title)}</a></h3><p class="profile-talk-meta"><a href="../#programme/${t.workshop}">LQP ${t.workshop} · ${escapeText(t.city)}</a>${t.date?' · '+escapeText(feedDate(t.date)):''}</p></div></li>`).join('')}</ol>`}
 function personPage(name){
- const person=people.find(p=>normaliseSearch(p[0])===normaliseSearch(name));
+ const person=people.find(p=>normaliseSearch(p[0])===normaliseSearch(name)),homepage=personHomepage(name);
  const authored=papers.filter(p=>authorNames(p).some(a=>normaliseSearch(a)===normaliseSearch(name)));
- const spoken=workshopTalks.filter(t=>t.speakers.some(a=>normaliseSearch(a)===normaliseSearch(name)));
- return heading(escapeText(name),person?escapeText(person[2]+' · '+person[1]):'Researcher')+`<div class="listing"><p><a href="#people">People directory →</a></p>${person?'':'<p class="muted">Affiliation details are not yet included in this preview.</p>'}<h2>Papers in this preview</h2>${authored.length?paperRows(authored):'<p class="muted">No papers by this name in the preview sample.</p>'}<h2 class="person-talks-heading">LQP workshop talks</h2>${spoken.length?spoken.map(t=>`<article class="entry"><h3><a href="${escapeText(t.url)}">${escapeText(t.title)}</a></h3><p>${escapeText(t.detail)}</p></article>`).join(''):workshopTalkState==='loading'?'<p>Loading workshop talks…</p>':'<p class="muted">No matching talks in the loaded archive.</p>'}</div>`;
+ const spoken=workshopTalks.filter(t=>t.speakers.some(a=>normaliseSearch(a)===normaliseSearch(name))).sort((a,b)=>(b.date||'').localeCompare(a.date||''));
+ return heading(escapeText(name),person?escapeText(person[2]+' · '+person[1]):copy('person-fallback-description'))+`<div class="person-profile"><div class="profile-toolbar">${homepage?`<a class="profile-homepage" href="${escapeText(homepage)}">${copy('person-homepage-label')} <span aria-hidden="true">↗</span></a>`:''}<a class="profile-directory" href="#people">${copy('person-directory-link')} →</a></div>${person?'':`<p class="muted">${copy('person-affiliation-missing')}</p>`}<section aria-labelledby="profile-papers-title"><div class="section-title profile-section-title"><h2 id="profile-papers-title">${copy('person-papers-title')} <span class="profile-count">${authored.length}</span></h2><span class="profile-section-note">${copy('person-papers-note')}</span></div>${authored.length?profilePaperRows(authored):`<p class="profile-empty">${copy('person-no-papers')}</p>`}</section><section class="profile-talks" aria-labelledby="profile-talks-title"><div class="section-title profile-section-title"><h2 id="profile-talks-title">${copy('person-talks-title')} <span class="profile-count">${spoken.length}</span></h2></div>${spoken.length?profileTalkRows(spoken):`<p class="profile-empty">${workshopTalkState==='loading'?copy('person-talks-loading'):copy('person-no-talks')}</p>`}</section></div>`;
 }
 function globalResults(query){
  const terms=normaliseSearch(query).trim().split(/\s+/).filter(Boolean);

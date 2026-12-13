@@ -110,3 +110,17 @@ Source URLs and matching titles/authors are recorded in
 `scripts/data/paper-publication-checks.json`. Journal issue years can differ
 from online publication dates; the displayed citations use the issue year,
 with publisher-confirmed corrections where Crossref conflates them.
+
+## Person profile homepages
+
+Edit [`site/lqp2-preview/people-profiles.json`](site/lqp2-preview/people-profiles.json)
+to add an optional homepage to a person's page. Keys are the person's full name,
+matching the directory or paper author name; each value is an object containing
+`"homepage": "https://example.org/"`. Omit the entry or leave `homepage` empty
+to hide the button. Only HTTP(S) links are accepted. Gandalf Lechner's verified
+FAU page is included as an example. This is Git-managed profile metadata; the
+preview does not yet provide account-based profile editing.
+
+Person pages show compact paper lists (with publication and arXiv links), then
+workshop talks, newest first. Their fixed labels live in `site-text.md` under
+`person-*` keys. Paper years refer to the existing preview posting dates.
