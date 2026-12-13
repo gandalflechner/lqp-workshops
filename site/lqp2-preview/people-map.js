@@ -17,7 +17,7 @@ function mountPeopleMap(root,people,onSelect){
  }
  function draw(){
   if(!root.isConnected||!land)return;
-  const width=1000,height=440,pad=28,b=region==='world'?[-180,-58,180,83]:[-12,36,32,60];
+  const width=1000,height=440,pad=28,b=region==='world'?[-138,-48,164,65]:[-12,36,32,60];
   const latY=lat=>region==='world'?lat:180/Math.PI*Math.log(Math.tan(Math.PI/4+lat*Math.PI/360));
   const top=latY(b[3]),bottom=latY(b[1]);const scale=Math.min((width-2*pad)/(b[2]-b[0]),(height-2*pad)/(top-bottom));
   const x0=(width-scale*(b[2]-b[0]))/2,y0=(height-scale*(top-bottom))/2;
