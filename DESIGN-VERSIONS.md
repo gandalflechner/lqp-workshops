@@ -41,3 +41,7 @@ light/dark mode therefore needs no opaque background. The original PNG remains
 available in assets and in the saved design versions. No decorative arcs.
 
 A subtler inner diamond adds a warm palette accent; Oxygen uses muted orange.
+
+## LQP2 feed icon alternative — 13 December 2026
+
+The double-cone icon experiment is preserved in `design-experiments/double-cone-feed-icons/`, with restoration notes and a full snapshot commit. The live preview uses the plain document, calendar, person and briefcase icons again.

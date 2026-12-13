@@ -55,8 +55,6 @@ aside .panel h2{font-family:Plex,Arial,sans-serif;font-size:23px;font-weight:700
 
 #news-feed .feed-posted{margin-left:auto;text-align:right;font-variant-numeric:tabular-nums}.date-label{font-size:12px;margin-right:4px}#news-feed .meta{column-gap:18px;row-gap:6px}
 
-/* Double-cone badges echo the archive logo while preserving recognisable type glyphs. */
-.item-type svg{width:32px;height:32px}.item-type .cone-frame{stroke-width:1.15;opacity:.7}.item-type .type-glyph{stroke-width:1.6}
-#news-feed .person-entry{padding:14px 0 16px}#news-feed .person-entry .meta{margin-bottom:5px}#news-feed .person-entry h3{font-family:Plex,Arial,sans-serif;font-size:18px;font-weight:500;line-height:1.35;margin-bottom:5px}#news-feed .person-entry .authors{font-size:14px;margin-bottom:0}#news-feed .person-entry .item-type svg{width:28px;height:28px}
+#news-feed .person-entry{padding:14px 0 16px}#news-feed .person-entry .meta{margin-bottom:5px}#news-feed .person-entry h3{font-family:Plex,Arial,sans-serif;font-size:18px;font-weight:500;line-height:1.35;margin-bottom:5px}#news-feed .person-entry .authors{font-size:14px;margin-bottom:0}
 
 .hero-kicker{display:flex;align-items:baseline;gap:8px 14px;flex-wrap:wrap;margin-bottom:12px}.hero-kicker .eyebrow{margin-bottom:0}.preview-label{font:12px/1.5 Plex,Arial,sans-serif;color:var(--muted)}.preview-label::before{content:"·";margin-right:14px}.bands{margin-bottom:28px}
