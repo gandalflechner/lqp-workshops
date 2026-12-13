@@ -1027,7 +1027,7 @@
   "Arne Hofmann": {
     "affiliationStatus": "unconfirmed",
     "affiliationCheckedAt": "2026-12-13",
-    "lastListedAffiliation": "\"Georg-August-Universität Göttingen, Mathematisches Institut\"",
+    "lastListedAffiliation": "Georg-August-Universität Göttingen, Mathematisches Institut",
     "lastListedCity": ""
   },
   "V John": {
@@ -1103,10 +1103,8 @@
     "lastListedCity": ""
   },
   "Gaurab Sedhain": {
-    "affiliationStatus": "unconfirmed",
-    "affiliationCheckedAt": "2026-12-13",
-    "lastListedAffiliation": "leipzig univeristy",
-    "lastListedCity": "Leipzig"
+    "affiliationStatus": "verified",
+    "affiliationCheckedAt": "2026-12-13"
   },
   "Michael Karowski": {
     "affiliationStatus": "unconfirmed",
@@ -1130,13 +1128,11 @@
     "affiliationStatus": "unconfirmed",
     "affiliationCheckedAt": "2026-12-13",
     "lastListedAffiliation": "Universität Frankfurt",
-    "lastListedCity": "Cambridge, MA"
+    "lastListedCity": "Frankfurt"
   },
   "Taku Matsui": {
-    "affiliationStatus": "unconfirmed",
-    "affiliationCheckedAt": "2026-12-13",
-    "lastListedAffiliation": "Kyushu University",
-    "lastListedCity": "Fukuoka"
+    "affiliationStatus": "verified",
+    "affiliationCheckedAt": "2026-12-13"
   },
   "Susumu Osawa": {
     "affiliationStatus": "unconfirmed",
@@ -1148,7 +1144,7 @@
     "affiliationStatus": "unconfirmed",
     "affiliationCheckedAt": "2026-12-13",
     "lastListedAffiliation": "Gdansk University",
-    "lastListedCity": "Gdansk"
+    "lastListedCity": "Gdańsk"
   },
   "Federico Faldino": {
     "affiliationStatus": "unconfirmed",
@@ -1163,10 +1159,9 @@
     "lastListedCity": "Genoa"
   },
   "Gabriele N. Tornetta": {
-    "affiliationStatus": "unconfirmed",
+    "affiliationStatus": "verified",
     "affiliationCheckedAt": "2026-12-13",
-    "lastListedAffiliation": "University of Glasgow",
-    "lastListedCity": "Glasgow"
+    "homepage": "https://p403n1x87.github.io/"
   },
   "David Bücher": {
     "affiliationStatus": "unconfirmed",
@@ -1202,7 +1197,7 @@
     "affiliationStatus": "unconfirmed",
     "affiliationCheckedAt": "2026-12-13",
     "lastListedAffiliation": "Jagiellonian University",
-    "lastListedCity": "Krakow"
+    "lastListedCity": "Kraków"
   },
   "Izumi Ojima": {
     "affiliationStatus": "unconfirmed",
@@ -1297,28 +1292,27 @@
     "lastListedCity": "Saclay"
   },
   "Níckolas de Aguiar Alves": {
-    "affiliationStatus": "unconfirmed",
+    "affiliationStatus": "verified",
     "affiliationCheckedAt": "2026-12-13",
-    "lastListedAffiliation": "Universidade Federal do ABC",
-    "lastListedCity": "Santo Andre"
+    "homepage": "https://aguiaralves.com/"
   },
   "Ana Camila Costa Esteves": {
     "affiliationStatus": "unconfirmed",
     "affiliationCheckedAt": "2026-12-13",
     "lastListedAffiliation": "University of Sao Paulo (USP)",
-    "lastListedCity": "Sao Paulo"
+    "lastListedCity": "São Paulo"
   },
   "Marcos Carvalho Brum de Oliveira": {
     "affiliationStatus": "unconfirmed",
     "affiliationCheckedAt": "2026-12-13",
     "lastListedAffiliation": "University of Sao Paulo (USP)",
-    "lastListedCity": "Sao Paulo"
+    "lastListedCity": "São Paulo"
   },
   "Ivan Romualdo de Oliveira": {
     "affiliationStatus": "unconfirmed",
     "affiliationCheckedAt": "2026-12-13",
     "lastListedAffiliation": "University of Sao Paulo (USP)",
-    "lastListedCity": "Sao Paulo"
+    "lastListedCity": "São Paulo"
   },
   "Nikolay M. Nikolov": {
     "affiliationStatus": "unconfirmed",
@@ -1369,10 +1363,8 @@
     "lastListedCity": "Tübingen"
   },
   "Alfred Rieckers": {
-    "affiliationStatus": "unconfirmed",
-    "affiliationCheckedAt": "2026-12-13",
-    "lastListedAffiliation": "Eberhard Karls Universität Tübingen",
-    "lastListedCity": "Tübingen"
+    "affiliationStatus": "verified",
+    "affiliationCheckedAt": "2026-12-13"
   },
   "Andreas J. Wöhr": {
     "affiliationStatus": "unconfirmed",
@@ -1431,8 +1423,8 @@
   "Emanuele Rodo": {
     "affiliationStatus": "unconfirmed",
     "affiliationCheckedAt": "2026-12-13",
-    "lastListedAffiliation": "none",
-    "lastListedCity": "none"
+    "lastListedAffiliation": "",
+    "lastListedCity": ""
   },
   "Sabina Alazzawi": {
     "status": "former-member",
@@ -1687,9 +1679,7 @@
     "lastListedCity": ""
   },
   "Kyriakos Papadopoulos": {
-    "affiliationStatus": "unconfirmed",
-    "affiliationCheckedAt": "2026-12-13",
-    "lastListedAffiliation": "Kuwait University",
-    "lastListedCity": "Shadadiya, Kuwait"
+    "affiliationStatus": "verified",
+    "affiliationCheckedAt": "2026-12-13"
   }
 }

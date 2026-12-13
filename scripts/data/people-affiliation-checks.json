@@ -1588,7 +1588,7 @@
   },
   {
     "name": "Arne Hofmann",
-    "affiliation": "\"Georg-August-Universität Göttingen, Mathematisches Institut\"",
+    "affiliation": "Georg-August-Universität Göttingen, Mathematisches Institut",
     "city": "",
     "source": "https://lqp2.org/users",
     "checkedAt": "2026-12-13",
@@ -1705,12 +1705,13 @@
   },
   {
     "name": "Gaurab Sedhain",
-    "affiliation": "leipzig univeristy",
-    "city": "Leipzig",
-    "source": "https://lqp2.org/users",
+    "affiliation": "University of Kansas",
+    "city": "Lawrence, KS",
+    "source": "https://physics.ku.edu/graduate-students",
     "checkedAt": "2026-12-13",
-    "status": "unconfirmed",
-    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+    "status": "verified",
+    "identitySource": "https://www.linkedin.com/in/gaurab-sedhain-76b379281",
+    "note": "Former Leipzig link corroborated by public professional profile; current Kansas directory confirms affiliation."
   },
   {
     "name": "Michael Karowski",
@@ -1742,20 +1743,19 @@
   {
     "name": "Florin Constantinescu",
     "affiliation": "Universität Frankfurt",
-    "city": "Cambridge, MA",
+    "city": "Frankfurt",
     "source": "https://lqp2.org/users",
     "checkedAt": "2026-12-13",
     "status": "unconfirmed",
-    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+    "note": "Current affiliation unconfirmed. Corrected an indexed directory grouping error: Frankfurt institution was associated with the preceding Cambridge heading."
   },
   {
     "name": "Taku Matsui",
-    "affiliation": "Kyushu University",
+    "affiliation": "Kyushu University (emeritus)",
     "city": "Fukuoka",
-    "source": "https://lqp2.org/users",
+    "source": "https://business.senedd.wales/documents/s159536/Letter%2520to%2520the%2520Chair%2520of%2520the%2520Children%2520Young%2520People%2520and%2520Education%2520Committee%2520from%2520the%2520Campaign%2520for%2520Math.pdf",
     "checkedAt": "2026-12-13",
-    "status": "unconfirmed",
-    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+    "status": "verified"
   },
   {
     "name": "Susumu Osawa",
@@ -1769,7 +1769,7 @@
   {
     "name": "Adam Wladyslaw Majewski",
     "affiliation": "Gdansk University",
-    "city": "Gdansk",
+    "city": "Gdańsk",
     "source": "https://lqp2.org/users",
     "checkedAt": "2026-12-13",
     "status": "unconfirmed",
@@ -1795,12 +1795,12 @@
   },
   {
     "name": "Gabriele N. Tornetta",
-    "affiliation": "University of Glasgow",
-    "city": "Glasgow",
-    "source": "https://lqp2.org/users",
+    "affiliation": "Datadog",
+    "city": "Edinburgh",
+    "source": "https://uk.linkedin.com/in/gabriele-tornetta",
     "checkedAt": "2026-12-13",
-    "status": "unconfirmed",
-    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+    "status": "verified",
+    "identitySource": "https://p403n1x87.github.io/pages/about.html"
   },
   {
     "name": "David Bücher",
@@ -1850,7 +1850,7 @@
   {
     "name": "Andrzej Herdegen",
     "affiliation": "Jagiellonian University",
-    "city": "Krakow",
+    "city": "Kraków",
     "source": "https://lqp2.org/users",
     "checkedAt": "2026-12-13",
     "status": "unconfirmed",
@@ -1984,17 +1984,16 @@
   },
   {
     "name": "Níckolas de Aguiar Alves",
-    "affiliation": "Universidade Federal do ABC",
-    "city": "Santo Andre",
-    "source": "https://lqp2.org/users",
+    "affiliation": "Universidade Federal do ABC (visiting Scuola Normale Superiore, Pisa)",
+    "city": "Santo André",
+    "source": "https://aguiaralves.com/",
     "checkedAt": "2026-12-13",
-    "status": "unconfirmed",
-    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+    "status": "verified"
   },
   {
     "name": "Ana Camila Costa Esteves",
     "affiliation": "University of Sao Paulo (USP)",
-    "city": "Sao Paulo",
+    "city": "São Paulo",
     "source": "https://lqp2.org/users",
     "checkedAt": "2026-12-13",
     "status": "unconfirmed",
@@ -2003,7 +2002,7 @@
   {
     "name": "Marcos Carvalho Brum de Oliveira",
     "affiliation": "University of Sao Paulo (USP)",
-    "city": "Sao Paulo",
+    "city": "São Paulo",
     "source": "https://lqp2.org/users",
     "checkedAt": "2026-12-13",
     "status": "unconfirmed",
@@ -2012,7 +2011,7 @@
   {
     "name": "Ivan Romualdo de Oliveira",
     "affiliation": "University of Sao Paulo (USP)",
-    "city": "Sao Paulo",
+    "city": "São Paulo",
     "source": "https://lqp2.org/users",
     "checkedAt": "2026-12-13",
     "status": "unconfirmed",
@@ -2092,12 +2091,11 @@
   },
   {
     "name": "Alfred Rieckers",
-    "affiliation": "Eberhard Karls Universität Tübingen",
+    "affiliation": "Universität Tübingen (emeritus)",
     "city": "Tübingen",
-    "source": "https://lqp2.org/users",
+    "source": "https://uni-tuebingen.de/fakultaeten/mathematisch-naturwissenschaftliche-fakultaet/fachbereiche/physik/institute/institut-fuer-theoretische-physik/arbeitsgruppen/weitere/emeriti/",
     "checkedAt": "2026-12-13",
-    "status": "unconfirmed",
-    "note": "Public-source search reviewed; no sufficiently reliable current affiliation verified. Retained directory information is last-listed, not asserted current."
+    "status": "verified"
   },
   {
     "name": "Andreas J. Wöhr",
@@ -2182,8 +2180,8 @@
   },
   {
     "name": "Emanuele Rodo",
-    "affiliation": "none",
-    "city": "none",
+    "affiliation": "",
+    "city": "",
     "source": "https://lqp2.org/users",
     "checkedAt": "2026-12-13",
     "status": "unconfirmed",
@@ -2535,9 +2533,8 @@
     "name": "Kyriakos Papadopoulos",
     "affiliation": "Kuwait University",
     "city": "Shadadiya, Kuwait",
-    "source": "https://lqp2.org/users",
+    "source": "https://journals.aps.org/prd/abstract/10.1103/z7jp-p1xx",
     "checkedAt": "2026-12-13",
-    "status": "unconfirmed",
-    "note": "Existing preview record retained; current affiliation not independently verified."
+    "status": "verified"
   }
 ]

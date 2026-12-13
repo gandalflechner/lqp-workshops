@@ -772,7 +772,7 @@ const people=[
  [
   "Taku Matsui",
   "Fukuoka",
-  "Kyushu University",
+  "Kyushu University (emeritus)",
   "Matsui"
  ],
  [
@@ -1864,7 +1864,7 @@ const people=[
  [
   "Arne Hofmann",
   "",
-  "\"Georg-August-Universität Göttingen, Mathematisches Institut\"",
+  "Georg-August-Universität Göttingen, Mathematisches Institut",
   "Hofmann"
  ],
  [
@@ -1941,8 +1941,8 @@ const people=[
  ],
  [
   "Gaurab Sedhain",
-  "Leipzig",
-  "leipzig univeristy",
+  "Lawrence, KS",
+  "University of Kansas",
   "Sedhain"
  ],
  [
@@ -1953,7 +1953,7 @@ const people=[
  ],
  [
   "Florin Constantinescu",
-  "Cambridge, MA",
+  "Frankfurt",
   "Universität Frankfurt",
   "Constantinescu"
  ],
@@ -1965,7 +1965,7 @@ const people=[
  ],
  [
   "Adam Wladyslaw Majewski",
-  "Gdansk",
+  "Gdańsk",
   "Gdansk University",
   "Majewski"
  ],
@@ -1983,8 +1983,8 @@ const people=[
  ],
  [
   "Gabriele N. Tornetta",
-  "Glasgow",
-  "University of Glasgow",
+  "Edinburgh",
+  "Datadog",
   "Tornetta"
  ],
  [
@@ -2019,7 +2019,7 @@ const people=[
  ],
  [
   "Andrzej Herdegen",
-  "Krakow",
+  "Kraków",
   "Jagiellonian University",
   "Herdegen"
  ],
@@ -2109,25 +2109,25 @@ const people=[
  ],
  [
   "Níckolas de Aguiar Alves",
-  "Santo Andre",
-  "Universidade Federal do ABC",
+  "Santo André",
+  "Universidade Federal do ABC (visiting Scuola Normale Superiore, Pisa)",
   "Alves"
  ],
  [
   "Ana Camila Costa Esteves",
-  "Sao Paulo",
+  "São Paulo",
   "University of Sao Paulo (USP)",
   "Esteves"
  ],
  [
   "Marcos Carvalho Brum de Oliveira",
-  "Sao Paulo",
+  "São Paulo",
   "University of Sao Paulo (USP)",
   "Oliveira"
  ],
  [
   "Ivan Romualdo de Oliveira",
-  "Sao Paulo",
+  "São Paulo",
   "University of Sao Paulo (USP)",
   "Oliveira"
  ],
@@ -2182,7 +2182,7 @@ const people=[
  [
   "Alfred Rieckers",
   "Tübingen",
-  "Eberhard Karls Universität Tübingen",
+  "Universität Tübingen (emeritus)",
   "Rieckers"
  ],
  [
@@ -2241,8 +2241,8 @@ const people=[
  ],
  [
   "Emanuele Rodo",
-  "none",
-  "none",
+  "",
+  "",
   "Rodo"
  ],
  [
@@ -2570,7 +2570,7 @@ else if(route==='people')html=heading(copy('people-page-title'),copy('people-pag
 else if(route==='bibliography')html=heading(copy('bibliography-page-title'),copy('bibliography-page-description'))+`<div class="listing"><article class="entry"><span class="eyebrow">Foundations</span><h2>Local Quantum Physics</h2><p>Fields, Particles, Algebras</p><p class="authors">Rudolf Haag · second edition · Springer, 1996</p><p class="muted">${copy('bibliography-note')}</p></article></div>`;
 else if(route==='about')html=heading(copy('about-page-title'),copy('about-page-description'))+`<div class="columns about-layout"><article class="about-copy">${richCopy('about-body')}</article><aside aria-label="Website help"><section class="panel"><h2>${copy('about-documentation-title')}</h2><p>${copy('about-documentation-description')}</p>${inlineCopy(siteText['about-documentation-link'])}</section><section class="panel green"><h2>${copy('about-contact-title')}</h2><p>${copy('about-contact-description')}</p>${inlineCopy(siteText['about-contact-link'])}<p class="about-contact-note">${copy('about-contact-note')}</p></section></aside></div>`;
 else {location.hash='home';return}
-document.querySelector('#header-search-host').append(document.querySelector('#global-search-widget'));window.MathJax?.typesetClear?.();document.querySelector('main').innerHTML=html;window.renderAbstractMath?.();placeGlobalSearch(route,fragment);const peopleSearch=document.querySelector('#people-search');if(peopleSearch){document.querySelector('#people-map-jump').onclick=()=>{const title=document.querySelector('#directory-map-title');title.tabIndex=-1;title.focus({preventScroll:true});title.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'})};peopleSearch.value=new URLSearchParams(fragment.split('?')[1]||'').get('q')||'';let map,selectedCity='';const update=()=>{document.querySelector('#people-results').innerHTML=peopleGroups(peopleSearch.value,selectedCity);map?.setQuery(peopleSearch.value,selectedCity)};peopleSearch.oninput=()=>{selectedCity='';update()};document.querySelector('#people-clear').onclick=()=>{selectedCity='';peopleSearch.value='';update();peopleSearch.focus()};update();map=mountPeopleMap(document.querySelector('#people-map'),people.filter(p=>!isAlumnus(p[0])&&personMetadata(p[0]).affiliationStatus==='verified'),city=>{const mapElement=document.querySelector('#people-map'),mapTop=mapElement.getBoundingClientRect().top;selectedCity=city;peopleSearch.value=city;update();if(city){document.querySelector('.people-toolbar').scrollIntoView({behavior:'smooth',block:'start'})}else{window.scrollBy({top:mapElement.getBoundingClientRect().top-mapTop,behavior:'instant'});mapElement.querySelector('.interactive-map')?.focus({preventScroll:true})}});map.setQuery(peopleSearch.value)}document.querySelectorAll('[data-demo]').forEach(b=>b.onclick=demo);mountNewsFeed();const search=document.querySelector('#search');if(search)search.oninput=()=>{const terms=normaliseSearch(search.value).trim().split(/\s+/).filter(Boolean);document.querySelector('#results').innerHTML=paperRows(authorPapers.filter(p=>{const text=normaliseSearch(paperSearchText(p));return terms.every(term=>text.includes(term))}))};document.title=(route==='home'?'LQP2':route.startsWith('paper-')?'Paper':route[0].toUpperCase()+route.slice(1))+' · Design preview';window.scrollTo(0,0)}window.addEventListener('hashchange',render);
+document.querySelector('#header-search-host').append(document.querySelector('#global-search-widget'));window.MathJax?.typesetClear?.();document.querySelector('main').innerHTML=html;window.renderAbstractMath?.();placeGlobalSearch(route,fragment);const peopleSearch=document.querySelector('#people-search');if(peopleSearch){document.querySelector('#people-map-jump').onclick=()=>{const title=document.querySelector('#directory-map-title');title.tabIndex=-1;title.focus({preventScroll:true});title.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'})};peopleSearch.value=new URLSearchParams(fragment.split('?')[1]||'').get('q')||'';let map,selectedCity='';const update=()=>{document.querySelector('#people-results').innerHTML=peopleGroups(peopleSearch.value,selectedCity);map?.setQuery(peopleSearch.value,selectedCity)};peopleSearch.oninput=()=>{selectedCity='';update()};document.querySelector('#people-clear').onclick=()=>{selectedCity='';peopleSearch.value='';update();peopleSearch.focus()};update();map=mountPeopleMap(document.querySelector('#people-map'),people.filter(p=>!isAlumnus(p[0])&&personMetadata(p[0]).affiliationStatus==='verified'),city=>{const mapElement=document.querySelector('#people-map'),mapTop=mapElement.getBoundingClientRect().top,doc=document.documentElement,anchor=doc.style.overflowAnchor;if(!city)doc.style.overflowAnchor='none';selectedCity=city;peopleSearch.value=city;update();if(city){document.querySelector('.people-toolbar').scrollIntoView({behavior:'smooth',block:'start'})}else{const keepMapPosition=()=>window.scrollBy({top:mapElement.getBoundingClientRect().top-mapTop,behavior:'instant'});keepMapPosition();mapElement.querySelector('.interactive-map')?.focus({preventScroll:true});requestAnimationFrame(()=>{keepMapPosition();requestAnimationFrame(()=>{doc.style.overflowAnchor=anchor})})}});map.setQuery(peopleSearch.value)}document.querySelectorAll('[data-demo]').forEach(b=>b.onclick=demo);mountNewsFeed();const search=document.querySelector('#search');if(search)search.oninput=()=>{const terms=normaliseSearch(search.value).trim().split(/\s+/).filter(Boolean);document.querySelector('#results').innerHTML=paperRows(authorPapers.filter(p=>{const text=normaliseSearch(paperSearchText(p));return terms.every(term=>text.includes(term))}))};document.title=(route==='home'?'LQP2':route.startsWith('paper-')?'Paper':route[0].toUpperCase()+route.slice(1))+' · Design preview';window.scrollTo(0,0)}window.addEventListener('hashchange',render);
 const globalSearch=document.querySelector('#global-search'), searchWidget=document.querySelector('#global-search-widget'), searchToggle=document.querySelector('#search-toggle'), searchHost=document.querySelector('#header-search-host');
 function updateLiveSearch(){
  const query=globalSearch.value.trim(), results=document.querySelector('#live-search-results');

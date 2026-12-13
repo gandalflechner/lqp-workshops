@@ -2,7 +2,7 @@
 
 298 indexed source records reconcile to 296 distinct names; the preview has 298 people including previously added entries.
 
-Affiliations: 175 verified, 14 historical memorial records, 109 unresolved.
+Affiliations: 181 verified, 14 historical memorial records, 103 unresolved.
 
 The import covers all recovered source records. Direct Germany-based access was unavailable, so completeness against the live LQP2 directory is not certified. Searches were reviewed for each recovered name; unresolved records are not presented as current affiliations. Namesakes and incomplete names were not guessed.
 
@@ -13,18 +13,17 @@ Alumni classification follows LQP2 and is separate from retirement, employment, 
 | Name | Last listed affiliation | Last listed city |
 | --- | --- | --- |
 | Adam Morgan | Arizona State University | Tempe, AZ |
-| Adam Wladyslaw Majewski | Gdansk University | Gdansk |
+| Adam Wladyslaw Majewski | Gdansk University | Gdańsk |
 | Alberto Melati | Università di Trento | Trento |
 | Alexander Cooper | Heriot-Watt University Edinburgh | Edinburgh |
 | Alexandre Hefren de Vasconcelos Junior | University of York | York |
-| Alfred Rieckers | Eberhard Karls Universität Tübingen | Tübingen |
-| Ana Camila Costa Esteves | University of Sao Paulo (USP) | Sao Paulo |
+| Ana Camila Costa Esteves | University of Sao Paulo (USP) | São Paulo |
 | Andreas Andersson | Wollongong University | Wollongong |
 | Andreas J. Wöhr | Eberhard Karls Universität Tübingen | Tübingen |
 | Andreas Zoupas | Not listed | Not listed |
-| Andrzej Herdegen | Jagiellonian University | Krakow |
+| Andrzej Herdegen | Jagiellonian University | Kraków |
 | Anwesha Chakraborty | S N Bose National Centre for Basic Sciences | Not listed |
-| Arne Hofmann | "Georg-August-Universität Göttingen, Mathematisches Institut" | Not listed |
+| Arne Hofmann | Georg-August-Universität Göttingen, Mathematisches Institut | Not listed |
 | Azam Jahandideh | AMU Poznań | Poznań |
 | Bartosz Biadasiewicz | AMU Poznań | Poznań |
 | Benedikt Wegener | Università di Roma Tor Vergata | Rome |
@@ -43,7 +42,7 @@ Alumni classification follows LQP2 and is separate from retirement, employment, 
 | Dimitris Ampelogiannis | King's College London | London |
 | Doug McLellan | Now working in private sector | Not listed |
 | Eberhard Müller | Not listed | Not listed |
-| Emanuele Rodo | none | none |
+| Emanuele Rodo | Not listed | Not listed |
 | Eric Morfa-Morales | Not listed | Not listed |
 | Erwin Brüning | University of Kwazulu-Natal | Durban |
 | Evert-Jan Hekkelman | Radboud University Nijmegen | Nijmegen |
@@ -52,20 +51,18 @@ Alumni classification follows LQP2 and is separate from retirement, employment, 
 | Falk Lindner | Not listed | Not listed |
 | Federico Faldino | Università di Genova | Genoa |
 | Florian Robl | Not listed | Not listed |
-| Florin Constantinescu | Universität Frankfurt | Cambridge, MA |
+| Florin Constantinescu | Universität Frankfurt | Frankfurt |
 | Francesco Bussola | Università di Pavia | Pavia |
 | Francis Wingham | University of York | York |
 | Francisco Figueiredo | Universidade Federal de Juiz de Fora | Juiz de Fora |
-| Gabriele N. Tornetta | University of Glasgow | Glasgow |
 | Gabriele Nosari | Università di Pavia | Pavia |
-| Gaurab Sedhain | leipzig univeristy | Leipzig |
 | Gennaro Tedesco | Not listed | Not listed |
 | Gerald Hofmann | Universität Leipzig | Leipzig |
 | Giovanni Collini | Not listed | Not listed |
 | Hironobu Fujishima | Canon Inc. | Not listed |
 | Hugo Ferreira | University of Nottingham | Nottingham |
 | Ian Jubb | Imperial College London | London |
-| Ivan Romualdo de Oliveira | University of Sao Paulo (USP) | Sao Paulo |
+| Ivan Romualdo de Oliveira | University of Sao Paulo (USP) | São Paulo |
 | Izumi Ojima | Kyoto University | Kyoto |
 | Jan Novák | Czech Technical University | Not listed |
 | Joseph C Várilly | Universidad de Costa Rica | Not listed |
@@ -73,7 +70,6 @@ Alumni classification follows LQP2 and is separate from retirement, employment, 
 | Juan Leon | Instituto de Fisica Fundamental (CSIC) | Not listed |
 | Karim Shedid | Universität Leipzig | Leipzig |
 | Kevin Knauer | Not listed | Not listed |
-| Kyriakos Papadopoulos | Kuwait University | Shadadiya, Kuwait |
 | Laszlo Zsido | Università di Roma Tor Vergata | Rome |
 | Leander Fiedler | Not listed | Not listed |
 | Leon Rückert | Universität Göttingen | Göttingen |
@@ -81,7 +77,7 @@ Alumni classification follows LQP2 and is separate from retirement, employment, 
 | Manfred Requardt | Universität Göttingen | Göttingen |
 | Manfred Wollenberg | Universität Leipzig | Leipzig |
 | Marco Oppio | Università di Trento | Trento |
-| Marcos Carvalho Brum de Oliveira | University of Sao Paulo (USP) | Sao Paulo |
+| Marcos Carvalho Brum de Oliveira | University of Sao Paulo (USP) | São Paulo |
 | Mark G. Klehfoth | University of Chicago | Chicago |
 | Martin Porrmann | National Institute for Theoretical Physics South Africa | Durban |
 | Matthew Ferguson | University of York | York |
@@ -96,7 +92,6 @@ Alumni classification follows LQP2 and is separate from retirement, employment, 
 | Mojtaba Taslimitehrani | MPI MIS Leipzig | Leipzig |
 | Nicolai Rothe | Technische Universität Berlin | Not listed |
 | Nikolay M. Nikolov | INRNE Sofia | Sofia |
-| Níckolas de Aguiar Alves | Universidade Federal do ABC | Santo Andre |
 | Paolo Camassa | Not listed | Not listed |
 | Ravi Mistry | The University of Tokyo | Tokyo |
 | Ray F. Streater | King’s College London | London |
@@ -109,7 +104,6 @@ Alumni classification follows LQP2 and is separate from retirement, employment, 
 | Steffen Pottel | Not listed | Not listed |
 | Stephan Ohlmeyer | Not listed | Not listed |
 | Susumu Osawa | Kyushu University | Fukuoka |
-| Taku Matsui | Kyushu University | Fukuoka |
 | Thomas Ludwig | Not listed | Not listed |
 | Thomas-Paul Hack | Not listed | Not listed |
 | Tiziano Gaudio | Lancaster University | Lancaster |
