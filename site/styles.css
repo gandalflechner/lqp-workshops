@@ -194,3 +194,6 @@ select option{background:var(--paper);color:var(--ink)}
 .venue-map-marker.is-upcoming .venue-map-dot{fill:var(--paper);fill-opacity:1;stroke:var(--gold);stroke-width:2.5}.venue-map-legend i.upcoming{background:var(--paper);border:2px solid var(--gold)}.venue-map-detail.is-empty{display:block;min-height:0;padding:17px 22px}.venue-map-marker.is-upcoming.is-selected .venue-map-dot{fill:var(--gold)}
 
 @media(min-width:851px){.venue-bars{grid-auto-flow:column;grid-template-rows:repeat(var(--venue-rows),auto)}}
+
+/* Connect selected map venues to their years in the timeline. */
+.year-bar.is-venue-year .year-stick{background:var(--gold);opacity:1}.year-bar.is-venue-year .year-count,.year-bar.is-venue-year .year-number{color:var(--ink);font-weight:700}.venue-bar[aria-pressed="true"] .bar-fill{background:var(--gold)}.venue-bar[aria-pressed="true"] .bar-label{font-weight:700}

@@ -202,14 +202,6 @@ Local Quantum Physics Crossroads
 
 "LQP Crossroads" is an international forum for information exchange among scientists working on mathematical, conceptual, and constructive problems in local relativistic quantum physics (LQP).
 
-### Using LQP2
-
-For information about the website and its features, see the [LQP2 documentation](https://www.lqp2.org/documentation).
-
-### Contact
-
-To report a bug, suggest an improvement or help with development, please contact the administrators through the [contact form](https://www.lqp2.org/contact) (login required on LQP2).
-
 ### Aims of LQP
 
 LQP is an approach to quantum field theory which complements other modern developments in relativistic quantum field theory. It is particularly powerful for structural analysis but has also proven to be useful in the rigorous treatment of models.
@@ -293,7 +285,7 @@ Abstract
 
 ## paper-abstract-missing
 
-The abstract and direct arXiv record have not yet been imported for this paper.
+The abstract has not yet been imported for this paper.
 
 ## people-directory-note
 
@@ -354,3 +346,51 @@ Member accounts, submissions and notification preferences will be connected when
 ## demo-button
 
 Continue exploring
+
+## paper-published-in
+
+Published in
+
+## paper-published-link
+
+Published version
+
+## paper-arxiv-link
+
+Read on arXiv
+
+## paper-arxiv-pdf
+
+arXiv PDF
+
+## paper-publication-unverified
+
+No published version verified as of 13 December 2026.
+
+## about-documentation-title
+
+Documentation
+
+## about-documentation-description
+
+Information about the website and its features.
+
+## about-documentation-link
+
+[Read documentation →](https://www.lqp2.org/documentation)
+
+## about-contact-title
+
+Contact
+
+## about-contact-description
+
+To report a bug, suggest an improvement or help with development, please contact the administrators.
+
+## about-contact-link
+
+[Contact form →](https://www.lqp2.org/contact)
+
+## about-contact-note
+
+Login required on LQP2.

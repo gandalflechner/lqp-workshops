@@ -98,3 +98,15 @@ placeholders with unconfirmed dates, speakers or venue details. This directory
 is currently part of the workshop repository. Folder-only GitHub write access
 has not been set up; a separate repository/deployment is needed before giving
 conference organisers independent write access.
+
+## Paper publication metadata
+
+`site/lqp2-preview/paper-details.js` holds verified arXiv IDs and publication
+citations/DOIs, separately from the newsfeed posting dates. The December 13,
+2026 check covers all 56 preview records: 45 published versions verified,
+including five encyclopedia chapters, and 54 direct arXiv records. An absent
+publication means no published version was verified, not proof of non-publication.
+Source URLs and matching titles/authors are recorded in
+`scripts/data/paper-publication-checks.json`. Journal issue years can differ
+from online publication dates; the displayed citations use the issue year,
+with publisher-confirmed corrections where Crossref conflates them.

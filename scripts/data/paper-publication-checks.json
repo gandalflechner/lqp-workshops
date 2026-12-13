@@ -1,0 +1,2693 @@
+[
+  {
+    "title": "Standard Subspaces and Modular Theory — General Theory and Applications to QFT",
+    "authors": "Ricardo Correa da Silva · Gandalf Lechner · Roberto Longo",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 0,
+      "url": "https://arxiv.org/abs/2611.08668",
+      "metadata": {
+        "citation_title": [
+          "Standard Subspaces and Modular Theory -- General Theory and Applications to QFT"
+        ],
+        "citation_author": [
+          "da Silva, Ricardo Correa",
+          "Lechner, Gandalf",
+          "Longo, Roberto"
+        ],
+        "citation_date": [
+          "2026/11/05"
+        ],
+        "citation_online_date": [
+          "2026/11/05"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2611.08668"
+        ],
+        "citation_arxiv_id": [
+          "2611.08668"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "no-publication-verified",
+    "note": "No matching publication found in Crossref title search or the arXiv record; this does not establish that the work is unpublished."
+  },
+  {
+    "title": "A generalization of the Powers–Størmer–Ogata inequality",
+    "authors": "Markus B. Fröb",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 1,
+      "url": "https://arxiv.org/abs/2609.16184",
+      "metadata": {
+        "citation_title": [
+          "The Powers-St{\\o}rmer-Ogata inequality for operator monotone functions"
+        ],
+        "citation_author": [
+          "Fröb, Markus B."
+        ],
+        "citation_date": [
+          "2026/09/14"
+        ],
+        "citation_online_date": [
+          "2026/11/15"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2609.16184"
+        ],
+        "citation_arxiv_id": [
+          "2609.16184"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "no-publication-verified",
+    "note": "No matching publication found in Crossref title search or the arXiv record; this does not establish that the work is unpublished."
+  },
+  {
+    "title": "Proper condensates and the Onsager–Penrose condition: A friendly debate on Bose–Einstein condensation",
+    "authors": "Detlev Buchholz",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 2,
+      "url": "https://arxiv.org/abs/2608.13402",
+      "metadata": {
+        "citation_title": [
+          "Proper condensates versus the Onsager-Penrose criterion: A friendly debate on Bose-Einstein condensation"
+        ],
+        "citation_author": [
+          "Buchholz, Detlev"
+        ],
+        "citation_date": [
+          "2026/08/13"
+        ],
+        "citation_online_date": [
+          "2026/08/16"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2608.13402"
+        ],
+        "citation_arxiv_id": [
+          "2608.13402"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "no-publication-verified",
+    "note": "No matching publication found in Crossref title search or the arXiv record; this does not establish that the work is unpublished."
+  },
+  {
+    "title": "Resolvent algebras and limit states of interacting canonical ensembles",
+    "authors": "Detlev Buchholz",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 3,
+      "url": "https://arxiv.org/abs/2607.10283",
+      "metadata": {
+        "citation_title": [
+          "Resolvent algebras and limit states of interacting canonical ensembles"
+        ],
+        "citation_author": [
+          "Buchholz, Detlev"
+        ],
+        "citation_date": [
+          "2026/07/11"
+        ],
+        "citation_online_date": [
+          "2026/07/24"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2607.10283"
+        ],
+        "citation_arxiv_id": [
+          "2607.10283"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "no-publication-verified",
+    "note": "No matching publication found in Crossref title search or the arXiv record; this does not establish that the work is unpublished."
+  },
+  {
+    "title": "Relative entropy for λφ⁴ in the Rindler wedge",
+    "authors": "Markus B. Fröb · Albert Much · Kyriakos Papadopoulos",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 4,
+      "url": "https://arxiv.org/abs/2607.07810",
+      "metadata": {
+        "citation_title": [
+          "Relative entropy for $\\lambda \\phi^4$ in the Rindler wedge"
+        ],
+        "citation_author": [
+          "Fröb, Markus B.",
+          "Much, Albert",
+          "Papadopoulos, Kyriakos"
+        ],
+        "citation_doi": [
+          "10.1103/z7jp-p1xx"
+        ],
+        "citation_date": [
+          "2026/07/08"
+        ],
+        "citation_online_date": [
+          "2026/10/10"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2607.07810"
+        ],
+        "citation_arxiv_id": [
+          "2607.07810"
+        ]
+      },
+      "journalReference": "Phys. Rev. D 114 (2026) 085001"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Physical Review D 114, 085001 (2026)",
+      "journal": "Physical Review D",
+      "year": 2026,
+      "doi": "10.1103/z7jp-p1xx",
+      "url": "https://doi.org/10.1103/z7jp-p1xx",
+      "type": "journal-article",
+      "publishedTitle": "Relative entropy for λ ϕ 4 in the Rindler wedge",
+      "metadataSource": "https://api.crossref.org/works/10.1103%2Fz7jp-p1xx",
+      "volume": "114",
+      "issue": "8",
+      "articleNumber": "085001",
+      "publishedOnline": "2026-10-01"
+    },
+    "publisherAuthors": [
+      "Markus B. Fröb",
+      "Albert Much",
+      "Kyriakos Papadopoulos"
+    ]
+  },
+  {
+    "title": "Integral representations of f-divergences for general von Neumann algebras",
+    "authors": "Ricardo Correa da Silva · Markus B. Fröb · Gandalf Lechner · Leonardo Sangaletti",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 5,
+      "url": "https://arxiv.org/abs/2607.05195",
+      "metadata": {
+        "citation_title": [
+          "Integral representations of $f$-divergences for general von Neumann algebras"
+        ],
+        "citation_author": [
+          "da Silva, Ricardo Correa",
+          "Fröb, Markus B.",
+          "Lechner, Gandalf",
+          "Sangaletti, Leonardo"
+        ],
+        "citation_date": [
+          "2026/07/06"
+        ],
+        "citation_online_date": [
+          "2026/07/06"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2607.05195"
+        ],
+        "citation_arxiv_id": [
+          "2607.05195"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "no-publication-verified",
+    "note": "No matching publication found in Crossref title search or the arXiv record; this does not establish that the work is unpublished."
+  },
+  {
+    "title": "Vertex operator algebras, partition functions and Teichmüller modular forms",
+    "authors": "Sebastiano Carpi · Giulio Codogni",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 6,
+      "url": "https://arxiv.org/abs/2605.26972",
+      "metadata": {
+        "citation_title": [
+          "Vertex operator algebras, partition functions and Teichm\\\"{u}ller modular forms"
+        ],
+        "citation_author": [
+          "Carpi, Sebastiano",
+          "Codogni, Giulio"
+        ],
+        "citation_date": [
+          "2026/05/26"
+        ],
+        "citation_online_date": [
+          "2026/05/26"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2605.26972"
+        ],
+        "citation_arxiv_id": [
+          "2605.26972"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "no-publication-verified",
+    "note": "No matching publication found in Crossref title search or the arXiv record; this does not establish that the work is unpublished."
+  },
+  {
+    "title": "Hidden gauge invariance",
+    "authors": "Karl-Henning Rehren",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 7,
+      "url": "https://arxiv.org/abs/2605.01453",
+      "metadata": {
+        "citation_title": [
+          "Hidden gauge invariance"
+        ],
+        "citation_author": [
+          "Rehren, Karl-Henning"
+        ],
+        "citation_date": [
+          "2026/05/02"
+        ],
+        "citation_online_date": [
+          "2026/11/30"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2605.01453"
+        ],
+        "citation_arxiv_id": [
+          "2605.01453"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "no-publication-verified",
+    "note": "No matching publication found in Crossref title search or the arXiv record; this does not establish that the work is unpublished."
+  },
+  {
+    "title": "On the structure of higher-dimensional integrable field theories",
+    "authors": "Marco Benini · Ryan A. Cullinan · Alexander Schenkel · Benoit Vicedo",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 8,
+      "url": "https://arxiv.org/abs/2604.24864",
+      "metadata": {
+        "citation_title": [
+          "On the structure of higher-dimensional integrable field theories"
+        ],
+        "citation_author": [
+          "Benini, Marco",
+          "Cullinan, Ryan A.",
+          "Schenkel, Alexander",
+          "Vicedo, Benoit"
+        ],
+        "citation_date": [
+          "2026/04/27"
+        ],
+        "citation_online_date": [
+          "2026/04/27"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2604.24864"
+        ],
+        "citation_arxiv_id": [
+          "2604.24864"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "no-publication-verified",
+    "note": "No matching publication found in Crossref title search or the arXiv record; this does not establish that the work is unpublished."
+  },
+  {
+    "title": "Prefactorization algebras of superselection sectors",
+    "authors": "Marco Benini · Victor Carmona · Alexander Schenkel",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 9,
+      "url": "https://arxiv.org/abs/2604.24865",
+      "metadata": {
+        "citation_title": [
+          "Prefactorization algebras of superselection sectors"
+        ],
+        "citation_author": [
+          "Benini, Marco",
+          "Carmona, Victor",
+          "Schenkel, Alexander"
+        ],
+        "citation_date": [
+          "2026/04/27"
+        ],
+        "citation_online_date": [
+          "2026/04/27"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2604.24865"
+        ],
+        "citation_arxiv_id": [
+          "2604.24865"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "no-publication-verified",
+    "note": "No matching publication found in Crossref title search or the arXiv record; this does not establish that the work is unpublished."
+  },
+  {
+    "title": "Bounding relative entropy for non-unitary excitations in quantum field theory",
+    "authors": "Markus B. Fröb · Leonardo Sangaletti",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 10,
+      "url": "https://arxiv.org/abs/2604.18383",
+      "metadata": {
+        "citation_title": [
+          "Bounding relative entropy for non-unitary excitations in quantum field theory"
+        ],
+        "citation_author": [
+          "Fröb, Markus B.",
+          "Sangaletti, Leonardo"
+        ],
+        "citation_date": [
+          "2026/04/20"
+        ],
+        "citation_online_date": [
+          "2026/04/20"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2604.18383"
+        ],
+        "citation_arxiv_id": [
+          "2604.18383"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "no-publication-verified",
+    "note": "No matching publication found in Crossref title search or the arXiv record; this does not establish that the work is unpublished."
+  },
+  {
+    "title": "Spatial Localization of Relativistic Quantum Systems: The Commutativity Requirement and the Locality Principle. Part II: A Model from Local QFT",
+    "authors": "Valter Moretti",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 11,
+      "url": "https://arxiv.org/abs/2604.04173",
+      "metadata": {
+        "citation_title": [
+          "Spatial Localization of Relativistic Quantum Systems: The Commutativity Requirement and the Locality Principle. Part II: A Model from Local QFT"
+        ],
+        "citation_author": [
+          "Moretti, Valter"
+        ],
+        "citation_doi": [
+          "10.1007/s11005-026-02120-5"
+        ],
+        "citation_date": [
+          "2026/04/05"
+        ],
+        "citation_online_date": [
+          "2026/07/07"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2604.04173"
+        ],
+        "citation_arxiv_id": [
+          "2604.04173"
+        ]
+      },
+      "journalReference": "Lett Math Phys 116, 89 (2026)"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Letters in Mathematical Physics 116, 89 (2026)",
+      "journal": "Letters in Mathematical Physics",
+      "year": 2026,
+      "doi": "10.1007/s11005-026-02120-5",
+      "url": "https://doi.org/10.1007/s11005-026-02120-5",
+      "type": "journal-article",
+      "publishedTitle": "Spatial localization of relativistic quantum systems: the commutativity requirement and the locality principle—part II: a model from local QFT",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs11005-026-02120-5",
+      "volume": "116",
+      "issue": "4",
+      "articleNumber": "89",
+      "publishedOnline": "2026-07-25"
+    },
+    "publisherAuthors": [
+      "Valter Moretti"
+    ]
+  },
+  {
+    "title": "Spatial Localization of Relativistic Quantum Systems: The Commutativity Requirement and the Locality Principle. Part I: A General Analysis",
+    "authors": "Valter Moretti",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 12,
+      "url": "https://arxiv.org/abs/2604.03729",
+      "metadata": {
+        "citation_title": [
+          "Spatial Localization of Relativistic Quantum Systems: The Commutativity Requirement and the Locality Principle. Part I: A General Analysis"
+        ],
+        "citation_author": [
+          "Moretti, Valter"
+        ],
+        "citation_doi": [
+          "10.1007/s11005-026-02159-4"
+        ],
+        "citation_date": [
+          "2026/04/04"
+        ],
+        "citation_online_date": [
+          "2026/09/10"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2604.03729"
+        ],
+        "citation_arxiv_id": [
+          "2604.03729"
+        ]
+      },
+      "journalReference": "Lett Math Phys 116, 122 (2026)"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Letters in Mathematical Physics 116, 122 (2026)",
+      "journal": "Letters in Mathematical Physics",
+      "year": 2026,
+      "doi": "10.1007/s11005-026-02159-4",
+      "url": "https://doi.org/10.1007/s11005-026-02159-4",
+      "type": "journal-article",
+      "publishedTitle": "Spatial localization of relativistic quantum systems: the commutativity requirement and the locality principle: part I—a general analysis",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs11005-026-02159-4",
+      "volume": "116",
+      "issue": "5",
+      "articleNumber": "122",
+      "publishedOnline": "2026-09-25"
+    },
+    "publisherAuthors": [
+      "Valter Moretti"
+    ]
+  },
+  {
+    "title": "The homological algebra of 2d integrable field theories",
+    "authors": "Marco Benini · Alexander Schenkel · Benoit Vicedo",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 13,
+      "url": "https://arxiv.org/abs/2601.19993",
+      "metadata": {
+        "citation_title": [
+          "The homological algebra of 2d integrable field theories"
+        ],
+        "citation_author": [
+          "Benini, Marco",
+          "Schenkel, Alexander",
+          "Vicedo, Benoit"
+        ],
+        "citation_date": [
+          "2026/01/27"
+        ],
+        "citation_online_date": [
+          "2026/01/27"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2601.19993"
+        ],
+        "citation_arxiv_id": [
+          "2601.19993"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "no-publication-verified",
+    "note": "No matching publication found in Crossref title search or the arXiv record; this does not establish that the work is unpublished."
+  },
+  {
+    "title": "Perturbative algebraic quantum field theory and beyond",
+    "authors": "Romeo Brunetti · Klaus Fredenhagen · Kasia Rejzner",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 14,
+      "url": "https://arxiv.org/abs/2512.14227",
+      "metadata": {
+        "citation_title": [
+          "Perturbative algebraic quantum field theory and beyond"
+        ],
+        "citation_author": [
+          "Brunetti, Romeo",
+          "Fredenhagen, Klaus",
+          "Rejzner, Kasia"
+        ],
+        "citation_date": [
+          "2025/12/16"
+        ],
+        "citation_online_date": [
+          "2025/12/16"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2512.14227"
+        ],
+        "citation_arxiv_id": [
+          "2512.14227"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Encyclopedia of Mathematical Physics, 464–476 (2025)",
+      "journal": "Encyclopedia of Mathematical Physics",
+      "year": 2025,
+      "doi": "10.1016/b978-0-323-95703-8.00100-2",
+      "url": "https://doi.org/10.1016/b978-0-323-95703-8.00100-2",
+      "type": "book-chapter",
+      "publishedTitle": "Perturbative Algebraic Quantum Field Theory and Beyond",
+      "metadataSource": "https://api.crossref.org/works/10.1016%2Fb978-0-323-95703-8.00100-2",
+      "pages": "464–476"
+    },
+    "publisherAuthors": [
+      "Romeo Brunetti",
+      "Klaus Fredenhagen",
+      "Kasia Rejzner"
+    ]
+  },
+  {
+    "title": "Quantum Field Measurements in the Fewster-Verch Framework",
+    "authors": "Jan Mandrysch · Miguel Navascués",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 15,
+      "url": "https://arxiv.org/abs/2411.13605",
+      "metadata": {
+        "citation_title": [
+          "Quantum Field Measurements in the Fewster-Verch Framework"
+        ],
+        "citation_author": [
+          "Mandrysch, Jan",
+          "Navascués, Miguel"
+        ],
+        "citation_doi": [
+          "10.1007/s11005-025-02001-3"
+        ],
+        "citation_date": [
+          "2024/11/19"
+        ],
+        "citation_online_date": [
+          "2025/10/28"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2411.13605"
+        ],
+        "citation_arxiv_id": [
+          "2411.13605"
+        ]
+      },
+      "journalReference": "Lett. Math. Phys. 115(115), 2025"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Letters in Mathematical Physics 115, 115 (2025)",
+      "journal": "Letters in Mathematical Physics",
+      "year": 2025,
+      "doi": "10.1007/s11005-025-02001-3",
+      "url": "https://doi.org/10.1007/s11005-025-02001-3",
+      "type": "journal-article",
+      "publishedTitle": "Quantum field measurements in the Fewster–Verch framework",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs11005-025-02001-3",
+      "volume": "115",
+      "issue": "6",
+      "articleNumber": "115",
+      "publishedOnline": "2025-10-24"
+    },
+    "publisherAuthors": [
+      "Jan Mandrysch",
+      "Miguel Navascués"
+    ]
+  },
+  {
+    "title": "Conformal nets from minimal W-algebras",
+    "authors": "Sebastiano Carpi · Tiziano Gaudio",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 16,
+      "url": "https://arxiv.org/abs/2506.04270",
+      "metadata": {
+        "citation_title": [
+          "Conformal nets from minimal W-algebras"
+        ],
+        "citation_author": [
+          "Carpi, Sebastiano",
+          "Gaudio, Tiziano"
+        ],
+        "citation_doi": [
+          "10.1007/s00220-025-05468-2"
+        ],
+        "citation_date": [
+          "2025/06/03"
+        ],
+        "citation_online_date": [
+          "2025/10/31"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2506.04270"
+        ],
+        "citation_arxiv_id": [
+          "2506.04270"
+        ]
+      },
+      "journalReference": "Communications in Mathematical Physics, volume 406, issue 12, (2025), article number 300"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Communications in Mathematical Physics 406, 300 (2025)",
+      "journal": "Communications in Mathematical Physics",
+      "year": 2025,
+      "doi": "10.1007/s00220-025-05468-2",
+      "url": "https://doi.org/10.1007/s00220-025-05468-2",
+      "type": "journal-article",
+      "publishedTitle": "Conformal Nets from Minimal W-Algebras",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00220-025-05468-2",
+      "volume": "406",
+      "issue": "12",
+      "articleNumber": "300",
+      "publishedOnline": "2025-10-30"
+    },
+    "publisherAuthors": [
+      "Sebastiano Carpi",
+      "Tiziano Gaudio"
+    ]
+  },
+  {
+    "title": "Thermodynamical aspects of fermions in external electromagnetic fields",
+    "authors": "Romeo Brunetti · Klaus Fredenhagen · Nicola Pinamonti",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 17,
+      "url": "https://arxiv.org/abs/2505.22413",
+      "metadata": {
+        "citation_title": [
+          "Thermodynamical aspects of fermions in external electromagnetic fields"
+        ],
+        "citation_author": [
+          "Brunetti, Romeo",
+          "Fredenhagen, Klaus",
+          "Pinamonti, Nicola"
+        ],
+        "citation_date": [
+          "2025/05/28"
+        ],
+        "citation_online_date": [
+          "2025/09/18"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2505.22413"
+        ],
+        "citation_arxiv_id": [
+          "2505.22413"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Communications in Mathematical Physics 406, 292 (2025)",
+      "journal": "Communications in Mathematical Physics",
+      "year": 2025,
+      "doi": "10.1007/s00220-025-05466-4",
+      "url": "https://doi.org/10.1007/s00220-025-05466-4",
+      "type": "journal-article",
+      "publishedTitle": "Thermodynamical Aspects of Fermions in External Electromagnetic Fields",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00220-025-05466-4",
+      "volume": "406",
+      "issue": "12",
+      "articleNumber": "292",
+      "publishedOnline": "2025-10-30"
+    },
+    "publisherAuthors": [
+      "Romeo Brunetti",
+      "Klaus Fredenhagen",
+      "Nicola Pinamonti"
+    ]
+  },
+  {
+    "title": "The modular Hamiltonian in asymptotically flat spacetime conformal to Minkowski",
+    "authors": "Claudio Dappiaggi · Vincenzo Morinelli · Gerardo Morsella · Alessio Ranallo",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 18,
+      "url": "https://arxiv.org/abs/2505.20191",
+      "metadata": {
+        "citation_title": [
+          "The modular Hamiltonian in asymptotically flat spacetime conformal to Minkowski"
+        ],
+        "citation_author": [
+          "Dappiaggi, Claudio",
+          "Morinelli, Vincenzo",
+          "Morsella, Gerardo",
+          "Ranallo, Alessio"
+        ],
+        "citation_date": [
+          "2025/05/26"
+        ],
+        "citation_online_date": [
+          "2025/05/26"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2505.20191"
+        ],
+        "citation_arxiv_id": [
+          "2505.20191"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Communications in Mathematical Physics 406, 268 (2025)",
+      "journal": "Communications in Mathematical Physics",
+      "year": 2025,
+      "doi": "10.1007/s00220-025-05446-8",
+      "url": "https://doi.org/10.1007/s00220-025-05446-8",
+      "type": "journal-article",
+      "publishedTitle": "The Modular Hamiltonian in Asymptotically Flat Spacetime Conformal to Minkowski",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00220-025-05446-8",
+      "volume": "406",
+      "issue": "11",
+      "articleNumber": "268",
+      "publishedOnline": "2025-10-03"
+    },
+    "publisherAuthors": [
+      "Claudio Dappiaggi",
+      "Vincenzo Morinelli",
+      "Gerardo Morsella",
+      "Alessio Ranallo"
+    ]
+  },
+  {
+    "title": "C*-categorical prefactorization algebras for superselection sectors and topological order",
+    "authors": "Marco Benini · Victor Carmona · Pieter Naaijkens · Alexander Schenkel",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 19,
+      "url": "https://arxiv.org/abs/2505.07960",
+      "metadata": {
+        "citation_title": [
+          "$C^\\ast$-categorical prefactorization algebras for superselection sectors and topological order"
+        ],
+        "citation_author": [
+          "Benini, Marco",
+          "Carmona, Victor",
+          "Naaijkens, Pieter",
+          "Schenkel, Alexander"
+        ],
+        "citation_doi": [
+          "10.1007/s00220-025-05525-w"
+        ],
+        "citation_date": [
+          "2025/05/12"
+        ],
+        "citation_online_date": [
+          "2025/11/20"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2505.07960"
+        ],
+        "citation_arxiv_id": [
+          "2505.07960"
+        ]
+      },
+      "journalReference": "Commun. Math. Phys. 407, 20 (2026)"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Communications in Mathematical Physics 407, 20 (2026)",
+      "journal": "Communications in Mathematical Physics",
+      "year": 2026,
+      "doi": "10.1007/s00220-025-05525-w",
+      "url": "https://doi.org/10.1007/s00220-025-05525-w",
+      "type": "journal-article",
+      "publishedTitle": "$$C^*$$-Categorical Prefactorization Algebras for Superselection Sectors and Topological Order",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00220-025-05525-w",
+      "volume": "407",
+      "issue": "1",
+      "articleNumber": "20",
+      "publishedOnline": "2025-12-08"
+    },
+    "publisherAuthors": [
+      "Marco Benini",
+      "Victor Carmona",
+      "Pieter Naaijkens",
+      "Alexander Schenkel"
+    ]
+  },
+  {
+    "title": "Dressed fields for Quantum Chromodynamics",
+    "authors": "Iustus C. Hemprich · Karl-Henning Rehren",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 20,
+      "url": "https://arxiv.org/abs/2504.20641",
+      "metadata": {
+        "citation_title": [
+          "Dressed fields for Quantum Chromodynamics"
+        ],
+        "citation_author": [
+          "Hemprich, Iustus C.",
+          "Rehren, Karl-Henning"
+        ],
+        "citation_doi": [
+          "10.1007/s11005-025-02002-2"
+        ],
+        "citation_date": [
+          "2025/04/29"
+        ],
+        "citation_online_date": [
+          "2025/10/19"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2504.20641"
+        ],
+        "citation_arxiv_id": [
+          "2504.20641"
+        ]
+      },
+      "journalReference": "Lett. Math. Phys. (2025) 115:112"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Letters in Mathematical Physics 115, 112 (2025)",
+      "journal": "Letters in Mathematical Physics",
+      "year": 2025,
+      "doi": "10.1007/s11005-025-02002-2",
+      "url": "https://doi.org/10.1007/s11005-025-02002-2",
+      "type": "journal-article",
+      "publishedTitle": "Dressed fields for quantum chromodynamics",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs11005-025-02002-2",
+      "volume": "115",
+      "issue": "5",
+      "articleNumber": "112",
+      "publishedOnline": "2025-10-18"
+    },
+    "publisherAuthors": [
+      "Iustus C. Hemprich",
+      "Karl-Henning Rehren"
+    ]
+  },
+  {
+    "title": "The Weyl anomaly in interacting quantum field theory on curved spacetimes",
+    "authors": "Markus B. Fröb · Jochen Zahn",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 21,
+      "url": "https://arxiv.org/abs/2504.17854",
+      "metadata": {
+        "citation_title": [
+          "The Weyl anomaly in interacting quantum field theory on curved spacetimes"
+        ],
+        "citation_author": [
+          "Fröb, Markus B.",
+          "Zahn, Jochen"
+        ],
+        "citation_doi": [
+          "10.1007/s00023-025-01635-2"
+        ],
+        "citation_date": [
+          "2025/04/24"
+        ],
+        "citation_online_date": [
+          "2025/10/23"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2504.17854"
+        ],
+        "citation_arxiv_id": [
+          "2504.17854"
+        ]
+      },
+      "journalReference": "Annales Henri Poincaré 27 (2026) 4541-4588"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Annales Henri Poincaré 27, 4541–4588 (2026)",
+      "journal": "Annales Henri Poincaré",
+      "year": 2026,
+      "doi": "10.1007/s00023-025-01635-2",
+      "url": "https://doi.org/10.1007/s00023-025-01635-2",
+      "type": "journal-article",
+      "publishedTitle": "The Weyl Anomaly in Interacting Quantum Field Theory on Curved Spacetimes",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00023-025-01635-2",
+      "volume": "27",
+      "issue": "12",
+      "pages": "4541–4588",
+      "publishedOnline": "2025-11-12"
+    },
+    "publisherAuthors": [
+      "Markus B. Fröb",
+      "Jochen Zahn"
+    ]
+  },
+  {
+    "title": "An equivalence theorem for algebraic and functorial QFT",
+    "authors": "Severin Bunk · James MacManus · Alexander Schenkel",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 22,
+      "url": "https://arxiv.org/abs/2504.15759",
+      "metadata": {
+        "citation_title": [
+          "An equivalence theorem for algebraic and functorial QFT"
+        ],
+        "citation_author": [
+          "Bunk, Severin",
+          "MacManus, James",
+          "Schenkel, Alexander"
+        ],
+        "citation_doi": [
+          "10.1007/s00023-026-01730-y"
+        ],
+        "citation_date": [
+          "2025/04/22"
+        ],
+        "citation_online_date": [
+          "2026/07/14"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2504.15759"
+        ],
+        "citation_arxiv_id": [
+          "2504.15759"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Annales Henri Poincaré (2026)",
+      "journal": "Annales Henri Poincaré",
+      "year": 2026,
+      "doi": "10.1007/s00023-026-01730-y",
+      "url": "https://doi.org/10.1007/s00023-026-01730-y",
+      "type": "journal-article",
+      "publishedTitle": "An Equivalence Theorem for Algebraic and Functorial QFT",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00023-026-01730-y",
+      "publishedOnline": "2026-07-31"
+    },
+    "publisherAuthors": [
+      "Severin Bunk",
+      "James MacManus",
+      "Alexander Schenkel"
+    ]
+  },
+  {
+    "title": "Quantum phase transition of infrared radiation",
+    "authors": "Bartosz Biadasiewicz · Wojciech Dybalski",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 23,
+      "url": "https://arxiv.org/abs/2406.00203",
+      "metadata": {
+        "citation_title": [
+          "Quantum phase transition of infrared radiation"
+        ],
+        "citation_author": [
+          "Biadasiewicz, Bartosz",
+          "Dybalski, Wojciech"
+        ],
+        "citation_date": [
+          "2024/05/31"
+        ],
+        "citation_online_date": [
+          "2024/05/31"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2406.00203"
+        ],
+        "citation_arxiv_id": [
+          "2406.00203"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Journal of High Energy Physics 2025(4), 140 (2025)",
+      "journal": "Journal of High Energy Physics",
+      "year": 2025,
+      "doi": "10.1007/jhep04(2025)140",
+      "url": "https://doi.org/10.1007/jhep04(2025)140",
+      "type": "journal-article",
+      "publishedTitle": "Quantum phase transition of infrared radiation",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fjhep04%282025%29140",
+      "volume": "2025",
+      "issue": "4",
+      "articleNumber": "140",
+      "publishedOnline": "2025-04-17"
+    },
+    "publisherAuthors": [
+      "Bartosz Biadasiewicz",
+      "Wojciech Dybalski"
+    ]
+  },
+  {
+    "title": "Spectral asymmetry via pseudodifferential projections: the massless Dirac operator",
+    "authors": "Matteo Capoferri · Beatrice Costeri · Claudio Dappiaggi",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 24,
+      "url": "https://arxiv.org/abs/2504.02336",
+      "metadata": {
+        "citation_title": [
+          "Spectral asymmetry via pseudodifferential projections: the massless Dirac operator"
+        ],
+        "citation_author": [
+          "Capoferri, Matteo",
+          "Costeri, Beatrice",
+          "Dappiaggi, Claudio"
+        ],
+        "citation_doi": [
+          "10.1007/s13324-026-01210-w"
+        ],
+        "citation_date": [
+          "2025/04/03"
+        ],
+        "citation_online_date": [
+          "2026/06/20"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2504.02336"
+        ],
+        "citation_arxiv_id": [
+          "2504.02336"
+        ]
+      },
+      "journalReference": "Analysis and Mathematical Physics, 16:74 (2026)"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Analysis and Mathematical Physics 16, 74 (2026)",
+      "journal": "Analysis and Mathematical Physics",
+      "year": 2026,
+      "doi": "10.1007/s13324-026-01210-w",
+      "url": "https://doi.org/10.1007/s13324-026-01210-w",
+      "type": "journal-article",
+      "publishedTitle": "Spectral asymmetry via pseudodifferential projections: the massless Dirac operator",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs13324-026-01210-w",
+      "volume": "16",
+      "issue": "4",
+      "articleNumber": "74",
+      "publishedOnline": "2026-06-08"
+    },
+    "publisherAuthors": [
+      "Matteo Capoferri",
+      "Beatrice Costeri",
+      "Claudio Dappiaggi"
+    ]
+  },
+  {
+    "title": "Scattering in relativistic quantum field theory: basic concepts, tools, and results",
+    "authors": "Detlev Buchholz · Wojciech Dybalski",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 25,
+      "url": "https://arxiv.org/abs/math-ph/0509047",
+      "metadata": {
+        "citation_title": [
+          "Scattering in relativistic quantum field theory: basic concepts, tools, and results"
+        ],
+        "citation_author": [
+          "Buchholz, Detlev",
+          "Dybalski, Wojciech"
+        ],
+        "citation_date": [
+          "2005/09/21"
+        ],
+        "citation_online_date": [
+          "2024/11/03"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/math-ph/0509047"
+        ],
+        "citation_arxiv_id": [
+          "math-ph/0509047"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Encyclopedia of Mathematical Physics, 489–498 (2025)",
+      "journal": "Encyclopedia of Mathematical Physics",
+      "year": 2025,
+      "doi": "10.1016/b978-0-323-95703-8.00092-6",
+      "url": "https://doi.org/10.1016/b978-0-323-95703-8.00092-6",
+      "type": "book-chapter",
+      "publishedTitle": "Scattering in Relativistic Quantum Field Theory: Basic Concepts, Tools, and Results",
+      "metadataSource": "https://api.crossref.org/works/10.1016%2Fb978-0-323-95703-8.00092-6",
+      "pages": "489–498"
+    },
+    "publisherAuthors": [
+      "Detlev Buchholz",
+      "Wojciech Dybalski"
+    ]
+  },
+  {
+    "title": "Charges in light cones and quenched infrared radiation",
+    "authors": "Detlev Buchholz · Fabio Ciolli · Giuseppe Ruzzi · Ezio Vasselli",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 26,
+      "url": "https://arxiv.org/abs/2503.02342",
+      "metadata": {
+        "citation_title": [
+          "Charges in light cones and quenched infrared radiation"
+        ],
+        "citation_author": [
+          "Buchholz, Detlev",
+          "Ciolli, Fabio",
+          "Ruzzi, Giuseppe",
+          "Vasselli, Ezio"
+        ],
+        "citation_date": [
+          "2025/03/04"
+        ],
+        "citation_online_date": [
+          "2025/03/04"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2503.02342"
+        ],
+        "citation_arxiv_id": [
+          "2503.02342"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Letters in Mathematical Physics 115, 55 (2025)",
+      "journal": "Letters in Mathematical Physics",
+      "year": 2025,
+      "doi": "10.1007/s11005-025-01942-z",
+      "url": "https://doi.org/10.1007/s11005-025-01942-z",
+      "type": "journal-article",
+      "publishedTitle": "Charges in light cones and quenched infrared radiation",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs11005-025-01942-z",
+      "volume": "115",
+      "issue": "3",
+      "articleNumber": "55",
+      "publishedOnline": "2025-05-21"
+    },
+    "publisherAuthors": [
+      "Detlev Buchholz",
+      "Fabio Ciolli",
+      "Giuseppe Ruzzi",
+      "Ezio Vasselli"
+    ]
+  },
+  {
+    "title": "Existence theorem on the UV limit of Wilsonian RG flows of Feynman measures",
+    "authors": "Andras Laszlo · Zsigmond Tarcsay · Jobst Ziebell",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 27,
+      "url": "https://arxiv.org/abs/2502.16319",
+      "metadata": {
+        "citation_title": [
+          "Existence theorem on the UV limit of Wilsonian RG flows of Feynman measures"
+        ],
+        "citation_author": [
+          "Laszlo, Andras",
+          "Tarcsay, Zsigmond",
+          "Ziebell, Jobst"
+        ],
+        "citation_doi": [
+          "10.1088/1751-8121/ae36d6"
+        ],
+        "citation_date": [
+          "2025/02/22"
+        ],
+        "citation_online_date": [
+          "2026/01/23"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2502.16319"
+        ],
+        "citation_arxiv_id": [
+          "2502.16319"
+        ]
+      },
+      "journalReference": "Journal of Physics A59 (2026) 035401"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Journal of Physics A: Mathematical and Theoretical 59, 035401 (2026)",
+      "journal": "Journal of Physics A: Mathematical and Theoretical",
+      "year": 2026,
+      "doi": "10.1088/1751-8121/ae36d6",
+      "url": "https://doi.org/10.1088/1751-8121/ae36d6",
+      "type": "journal-article",
+      "publishedTitle": "Existence theorem on the UV limit of Wilsonian RG flows of Feynman measures",
+      "metadataSource": "https://api.crossref.org/works/10.1088%2F1751-8121%2Fae36d6",
+      "volume": "59",
+      "issue": "3",
+      "pages": "035401",
+      "publishedOnline": "2026-01-23"
+    },
+    "publisherAuthors": [
+      "András László",
+      "Zsigmond Tarcsay",
+      "Jobst Ziebell"
+    ]
+  },
+  {
+    "title": "Exact Schwinger functions for a class of bounded interactions in d ≥ 2",
+    "authors": "Wojciech Dybalski",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 28,
+      "url": "https://arxiv.org/abs/2502.07546",
+      "metadata": {
+        "citation_title": [
+          "Exact Schwinger functions for a class of bounded interactions in $d\\geq 2$"
+        ],
+        "citation_author": [
+          "Dybalski, Wojciech"
+        ],
+        "citation_date": [
+          "2025/02/11"
+        ],
+        "citation_online_date": [
+          "2025/07/29"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2502.07546"
+        ],
+        "citation_arxiv_id": [
+          "2502.07546"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Communications in Mathematical Physics 406, 211 (2025)",
+      "journal": "Communications in Mathematical Physics",
+      "year": 2025,
+      "doi": "10.1007/s00220-025-05391-6",
+      "url": "https://doi.org/10.1007/s00220-025-05391-6",
+      "type": "journal-article",
+      "publishedTitle": "Exact Schwinger Functions for a Class of Bounded Interactions in $$d\\ge 2$$",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00220-025-05391-6",
+      "volume": "406",
+      "issue": "9",
+      "articleNumber": "211",
+      "publishedOnline": "2025-08-01"
+    },
+    "publisherAuthors": [
+      "Wojciech Dybalski"
+    ]
+  },
+  {
+    "title": "Achronal localization and representation of the causal logic from conserved current, application to massive scalar boson",
+    "authors": "Domenico P. L. Castrigiano · Carmine De Rosa · Valter Moretti",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 29,
+      "url": "https://arxiv.org/abs/2501.12699",
+      "metadata": {
+        "citation_title": [
+          "Achronal localization and representation of the causal logic from a conserved current, application to the massive scalar boson"
+        ],
+        "citation_author": [
+          "Castrigiano, Domenico P. L.",
+          "De Rosa, Carmine",
+          "Moretti, Valter"
+        ],
+        "citation_doi": [
+          "10.1007/s00023-026-01668-1"
+        ],
+        "citation_date": [
+          "2025/01/22"
+        ],
+        "citation_online_date": [
+          "2026/01/26"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2501.12699"
+        ],
+        "citation_arxiv_id": [
+          "2501.12699"
+        ]
+      },
+      "journalReference": "Ann. Henri Poincaré 2026"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Annales Henri Poincaré (2026)",
+      "journal": "Annales Henri Poincaré",
+      "year": 2026,
+      "doi": "10.1007/s00023-026-01668-1",
+      "url": "https://doi.org/10.1007/s00023-026-01668-1",
+      "type": "journal-article",
+      "publishedTitle": "Achronal Localization and Representation of the Causal Logic from a Conserved Current with an Application to the Massive Scalar Boson",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00023-026-01668-1",
+      "publishedOnline": "2026-03-02"
+    },
+    "publisherAuthors": [
+      "Domenico P. L. Castrigiano",
+      "Carmine De Rosa",
+      "Valter Moretti"
+    ]
+  },
+  {
+    "title": "On the equivalence of AQFTs and prefactorization algebras",
+    "authors": "Marco Benini · Victor Carmona · Alastair Grant-Stuart · Alexander Schenkel",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 30,
+      "url": "https://arxiv.org/abs/2412.07318",
+      "metadata": {
+        "citation_title": [
+          "On the equivalence of AQFTs and prefactorization algebras"
+        ],
+        "citation_author": [
+          "Benini, Marco",
+          "Carmona, Victor",
+          "Grant-Stuart, Alastair",
+          "Schenkel, Alexander"
+        ],
+        "citation_doi": [
+          "10.1007/s11005-025-02035-7"
+        ],
+        "citation_date": [
+          "2024/12/10"
+        ],
+        "citation_online_date": [
+          "2026/01/26"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2412.07318"
+        ],
+        "citation_arxiv_id": [
+          "2412.07318"
+        ]
+      },
+      "journalReference": "Lett. Math. Phys. 116, 13 (2026)"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Letters in Mathematical Physics 116, 13 (2026)",
+      "journal": "Letters in Mathematical Physics",
+      "year": 2026,
+      "doi": "10.1007/s11005-025-02035-7",
+      "url": "https://doi.org/10.1007/s11005-025-02035-7",
+      "type": "journal-article",
+      "publishedTitle": "On the equivalence of AQFTs and prefactorization algebras",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs11005-025-02035-7",
+      "volume": "116",
+      "issue": "1",
+      "articleNumber": "13",
+      "publishedOnline": "2026-01-22"
+    },
+    "publisherAuthors": [
+      "Marco Benini",
+      "Victor Carmona",
+      "Alastair Grant-Stuart",
+      "Alexander Schenkel"
+    ]
+  },
+  {
+    "title": "Conservation Law and Trace Anomaly for the Stress Energy Tensor of a Self-Interacting Scalar Field",
+    "authors": "Beatrice Costeri · Claudio Dappiaggi · Michele Goi",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 31,
+      "url": "https://arxiv.org/abs/2411.07109",
+      "metadata": {
+        "citation_title": [
+          "Conservation Law and Trace Anomaly for the Stress Energy Tensor of a Self-Interacting Scalar Field"
+        ],
+        "citation_author": [
+          "Costeri, Beatrice",
+          "Dappiaggi, Claudio",
+          "Goi, Michele"
+        ],
+        "citation_date": [
+          "2024/11/11"
+        ],
+        "citation_online_date": [
+          "2025/04/08"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2411.07109"
+        ],
+        "citation_arxiv_id": [
+          "2411.07109"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Annales Henri Poincaré 27, 1843–1884 (2026)",
+      "journal": "Annales Henri Poincaré",
+      "year": 2026,
+      "doi": "10.1007/s00023-025-01580-0",
+      "url": "https://doi.org/10.1007/s00023-025-01580-0",
+      "type": "journal-article",
+      "publishedTitle": "Conservation Law and Trace Anomaly for the Stress-Energy Tensor of a Self-interacting Scalar Field",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00023-025-01580-0",
+      "volume": "27",
+      "issue": "5",
+      "pages": "1843–1884",
+      "publishedOnline": "2025-05-08"
+    },
+    "publisherAuthors": [
+      "Beatrice Costeri",
+      "Claudio Dappiaggi",
+      "Michele Goi"
+    ]
+  },
+  {
+    "title": "Many-body physics and resolvent algebras",
+    "authors": "Detlev Buchholz · Jakob Yngvason",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 32,
+      "url": "https://arxiv.org/abs/2411.04737",
+      "metadata": {
+        "citation_title": [
+          "Many-body physics and resolvent algebras"
+        ],
+        "citation_author": [
+          "Buchholz, Detlev",
+          "Yngvason, Jakob"
+        ],
+        "citation_date": [
+          "2024/11/07"
+        ],
+        "citation_online_date": [
+          "2024/11/30"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2411.04737"
+        ],
+        "citation_arxiv_id": [
+          "2411.04737"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Journal of Mathematical Physics 66, 051902 (2025)",
+      "journal": "Journal of Mathematical Physics",
+      "year": 2025,
+      "doi": "10.1063/5.0251362",
+      "url": "https://doi.org/10.1063/5.0251362",
+      "type": "journal-article",
+      "publishedTitle": "Many-body physics and resolvent algebras",
+      "metadataSource": "https://api.crossref.org/works/10.1063%2F5.0251362",
+      "volume": "66",
+      "issue": "5",
+      "articleNumber": "051902",
+      "publishedOnline": "2025-05-23"
+    },
+    "publisherAuthors": [
+      "Detlev Buchholz",
+      "Jakob Yngvason"
+    ]
+  },
+  {
+    "title": "Unitarity and strong graded locality of holomorphic vertex operator superalgebras with central charge at most 24",
+    "authors": "Tiziano Gaudio",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 33,
+      "url": "https://arxiv.org/abs/2410.07099",
+      "metadata": {
+        "citation_title": [
+          "Unitarity and strong graded locality of holomorphic vertex operator superalgebras with central charge at most 24"
+        ],
+        "citation_author": [
+          "Gaudio, Tiziano"
+        ],
+        "citation_doi": [
+          "10.1007/s00023-025-01542-6"
+        ],
+        "citation_date": [
+          "2024/10/09"
+        ],
+        "citation_online_date": [
+          "2024/10/17"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2410.07099"
+        ],
+        "citation_arxiv_id": [
+          "2410.07099"
+        ]
+      },
+      "journalReference": "Ann. Henri Poincaré 26, 4575--4616 (2025)"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Annales Henri Poincaré 26, 4575–4616 (2025)",
+      "journal": "Annales Henri Poincaré",
+      "year": 2025,
+      "doi": "10.1007/s00023-025-01542-6",
+      "url": "https://doi.org/10.1007/s00023-025-01542-6",
+      "type": "journal-article",
+      "publishedTitle": "Unitarity and Strong Graded Locality of Holomorphic Vertex Operator Superalgebras with Central Charge at Most 24",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00023-025-01542-6",
+      "volume": "26",
+      "issue": "12",
+      "pages": "4575–4616",
+      "publishedOnline": "2025-01-30"
+    },
+    "publisherAuthors": [
+      "Tiziano Gaudio"
+    ]
+  },
+  {
+    "title": "The full electroweak interaction: an autonomous account",
+    "authors": "José M. Gracia-Bondía · Karl-Henning Rehren · Joseph C. Várilly",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 34,
+      "url": "https://arxiv.org/abs/2409.10668",
+      "metadata": {
+        "citation_title": [
+          "The full electroweak interaction: an autonomous account"
+        ],
+        "citation_author": [
+          "Gracia-Bondía, José M.",
+          "Rehren, Karl-Henning",
+          "Várilly, Joseph C."
+        ],
+        "citation_doi": [
+          "10.1007/s00023-025-01540-8"
+        ],
+        "citation_date": [
+          "2024/09/16"
+        ],
+        "citation_online_date": [
+          "2025/02/18"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2409.10668"
+        ],
+        "citation_arxiv_id": [
+          "2409.10668"
+        ]
+      },
+      "journalReference": "Ann. H. Poincare 26 (2025) 4529-4574"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Annales Henri Poincaré 26, 4529–4574 (2025)",
+      "journal": "Annales Henri Poincaré",
+      "year": 2025,
+      "doi": "10.1007/s00023-025-01540-8",
+      "url": "https://doi.org/10.1007/s00023-025-01540-8",
+      "type": "journal-article",
+      "publishedTitle": "The Full Electroweak Interaction: An Autonomous Account",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00023-025-01540-8",
+      "volume": "26",
+      "issue": "12",
+      "pages": "4529–4574",
+      "publishedOnline": "2025-02-18"
+    },
+    "publisherAuthors": [
+      "José M. Gracia-Bondía",
+      "Karl-Henning Rehren",
+      "Joseph C. Várilly"
+    ]
+  },
+  {
+    "title": "Non-unitary Wightman CFTs and non-unitary vertex algebras",
+    "authors": "Sebastiano Carpi · Christopher Raymond · Yoh Tanimoto · James E. Tener",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 35,
+      "url": "https://arxiv.org/abs/2409.08454",
+      "metadata": {
+        "citation_title": [
+          "Non-unitary Wightman CFTs and non-unitary vertex algebras"
+        ],
+        "citation_author": [
+          "Carpi, Sebastiano",
+          "Raymond, Christopher",
+          "Tanimoto, Yoh",
+          "Tener, James E."
+        ],
+        "citation_doi": [
+          "10.1007/s00029-025-01063-4"
+        ],
+        "citation_date": [
+          "2024/09/13"
+        ],
+        "citation_online_date": [
+          "2025/07/28"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2409.08454"
+        ],
+        "citation_arxiv_id": [
+          "2409.08454"
+        ]
+      },
+      "journalReference": "Selecta Math. (N.S.) 31 (2025), no. 4, article no. 66"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Selecta Mathematica 31, 66 (2025)",
+      "journal": "Selecta Mathematica",
+      "year": 2025,
+      "doi": "10.1007/s00029-025-01063-4",
+      "url": "https://doi.org/10.1007/s00029-025-01063-4",
+      "type": "journal-article",
+      "publishedTitle": "Non-unitary Wightman CFTs and non-unitary vertex algebras",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00029-025-01063-4",
+      "volume": "31",
+      "issue": "4",
+      "articleNumber": "66",
+      "publishedOnline": "2025-07-14"
+    },
+    "publisherAuthors": [
+      "Sebastiano Carpi",
+      "Christopher Raymond",
+      "Yoh Tanimoto",
+      "James E. Tener"
+    ]
+  },
+  {
+    "title": "Derived algebraic geometry of 2d lattice Yang-Mills theory",
+    "authors": "Marco Benini · Tomás Fernández · Alexander Schenkel",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 36,
+      "url": "https://arxiv.org/abs/2409.06873",
+      "metadata": {
+        "citation_title": [
+          "Derived algebraic geometry of 2d lattice Yang-Mills theory"
+        ],
+        "citation_author": [
+          "Benini, Marco",
+          "Fernández, Tomás",
+          "Schenkel, Alexander"
+        ],
+        "citation_doi": [
+          "10.1007/s00029-026-01165-7"
+        ],
+        "citation_date": [
+          "2024/09/10"
+        ],
+        "citation_online_date": [
+          "2026/06/16"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2409.06873"
+        ],
+        "citation_arxiv_id": [
+          "2409.06873"
+        ]
+      },
+      "journalReference": "Sel. Math. New Ser. 32, 64 (2026)"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Selecta Mathematica 32, 64 (2026)",
+      "journal": "Selecta Mathematica",
+      "year": 2026,
+      "doi": "10.1007/s00029-026-01165-7",
+      "url": "https://doi.org/10.1007/s00029-026-01165-7",
+      "type": "journal-article",
+      "publishedTitle": "Derived algebraic geometry of 2d lattice Yang-Mills theory",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00029-026-01165-7",
+      "volume": "32",
+      "issue": "3",
+      "articleNumber": "64",
+      "publishedOnline": "2026-06-29"
+    },
+    "publisherAuthors": [
+      "Marco Benini",
+      "Tomás Fernández",
+      "Alexander Schenkel"
+    ]
+  },
+  {
+    "title": "On the effect of derivative interactions in quantum field theory",
+    "authors": "Karl-Henning Rehren",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 37,
+      "url": "https://arxiv.org/abs/2405.09168",
+      "metadata": {
+        "citation_title": [
+          "On the effect of derivative interactions in quantum field theory"
+        ],
+        "citation_author": [
+          "Rehren, K. -H."
+        ],
+        "citation_date": [
+          "2024/05/15"
+        ],
+        "citation_online_date": [
+          "2024/12/20"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2405.09168"
+        ],
+        "citation_arxiv_id": [
+          "2405.09168"
+        ]
+      },
+      "journalReference": "Lett. Math. Phys. (2025) 115:3"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Letters in Mathematical Physics 115, 3 (2025)",
+      "journal": "Letters in Mathematical Physics",
+      "year": 2025,
+      "doi": "10.1007/s11005-024-01889-7",
+      "url": "https://doi.org/10.1007/s11005-024-01889-7",
+      "type": "journal-article",
+      "publishedTitle": "On the effect of derivative interactions in quantum field theory",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs11005-024-01889-7",
+      "volume": "115",
+      "issue": "1",
+      "articleNumber": "3",
+      "publishedOnline": "2024-12-19",
+      "citationSource": "https://link.springer.com/article/10.1007/s11005-024-01889-7"
+    },
+    "publisherAuthors": [
+      "Karl-Henning Rehren"
+    ]
+  },
+  {
+    "title": "Crossing symmetry and the crossing map",
+    "authors": "Ricardo Correa da Silva · Luca Giorgetti · Gandalf Lechner",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 38,
+      "url": "https://arxiv.org/abs/2402.15763",
+      "metadata": {
+        "citation_title": [
+          "Crossing symmetry and the crossing map"
+        ],
+        "citation_author": [
+          "da Silva, Ricardo Correa",
+          "Giorgetti, Luca",
+          "Lechner, Gandalf"
+        ],
+        "citation_doi": [
+          "10.1142/S0129055X24610051"
+        ],
+        "citation_date": [
+          "2024/02/24"
+        ],
+        "citation_online_date": [
+          "2024/08/02"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2402.15763"
+        ],
+        "citation_arxiv_id": [
+          "2402.15763"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Reviews in Mathematical Physics 38, 2461005 (2026)",
+      "journal": "Reviews in Mathematical Physics",
+      "year": 2026,
+      "doi": "10.1142/s0129055x24610051",
+      "url": "https://doi.org/10.1142/s0129055x24610051",
+      "type": "journal-article",
+      "publishedTitle": "Crossing symmetry and the crossing map",
+      "metadataSource": "https://api.crossref.org/works/10.1142%2Fs0129055x24610051",
+      "volume": "38",
+      "issue": "08",
+      "articleNumber": "2461005",
+      "publishedOnline": "2024-11-09"
+    },
+    "publisherAuthors": [
+      "Ricardo Correa da Silva",
+      "Luca Giorgetti",
+      "Gandalf Lechner"
+    ]
+  },
+  {
+    "title": "KMS states on ℤ₂-crossed products and twisted KMS functionals",
+    "authors": "Ricardo Correa da Silva · Johannes Große · Gandalf Lechner",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 39,
+      "url": "https://arxiv.org/abs/2402.15574",
+      "metadata": {
+        "citation_title": [
+          "KMS states on $\\mathbb{Z}_2$-crossed products and twisted KMS functionals"
+        ],
+        "citation_author": [
+          "da Silva, Ricardo Correa",
+          "Grosse, Johannes",
+          "Lechner, Gandalf"
+        ],
+        "citation_date": [
+          "2024/02/23"
+        ],
+        "citation_online_date": [
+          "2024/03/14"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2402.15574"
+        ],
+        "citation_arxiv_id": [
+          "2402.15574"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Annales Henri Poincaré 26, 4109–4139 (2025)",
+      "journal": "Annales Henri Poincaré",
+      "year": 2025,
+      "doi": "10.1007/s00023-024-01516-0",
+      "url": "https://doi.org/10.1007/s00023-024-01516-0",
+      "type": "journal-article",
+      "publishedTitle": "KMS States on $${\\mathbb {Z}}_2$$-Crossed Products and Twisted KMS Functionals",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00023-024-01516-0",
+      "volume": "26",
+      "issue": "11",
+      "pages": "4109–4139",
+      "publishedOnline": "2024-12-15"
+    },
+    "publisherAuthors": [
+      "Ricardo Correa da Silva",
+      "Johannes Große",
+      "Gandalf Lechner"
+    ]
+  },
+  {
+    "title": "Entropy-area law and temperature of de Sitter horizons from modular theory",
+    "authors": "Edoardo D'Angelo · Markus B. Fröb · Stefano Galanda · Paolo Meda · Albert Much · Kyriakos Papadopoulos",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 40,
+      "url": "https://arxiv.org/abs/2311.13990",
+      "metadata": {
+        "citation_title": [
+          "Entropy-area law and temperature of de Sitter horizons from modular theory"
+        ],
+        "citation_author": [
+          "D'Angelo, Edoardo",
+          "Fröb, Markus B.",
+          "Galanda, Stefano",
+          "Meda, Paolo",
+          "Much, Albert",
+          "Papadopoulos, Kyriakos"
+        ],
+        "citation_doi": [
+          "10.1093/ptep/ptae003"
+        ],
+        "citation_date": [
+          "2023/11/23"
+        ],
+        "citation_online_date": [
+          "2024/01/06"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2311.13990"
+        ],
+        "citation_arxiv_id": [
+          "2311.13990"
+        ]
+      },
+      "journalReference": "Prog. Theor. Exp. Phys. 2 (2024) 021A01"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Progress of Theoretical and Experimental Physics 2024, 021A01 (2024)",
+      "journal": "Progress of Theoretical and Experimental Physics",
+      "year": 2024,
+      "doi": "10.1093/ptep/ptae003",
+      "url": "https://doi.org/10.1093/ptep/ptae003",
+      "type": "journal-article",
+      "publishedTitle": "Entropy-Area Law and Temperature of de Sitter Horizons from Modular Theory",
+      "metadataSource": "https://api.crossref.org/works/10.1093%2Fptep%2Fptae003",
+      "volume": "2024",
+      "issue": "2",
+      "articleNumber": "021A01",
+      "publishedOnline": "2024-01-16"
+    },
+    "publisherAuthors": [
+      "Edoardo D’Angelo",
+      "Markus B Fröb",
+      "Stefano Galanda",
+      "Paolo Meda",
+      "Albert Much",
+      "Kyriakos Papadopoulos"
+    ]
+  },
+  {
+    "title": "String-localized quantum field theory",
+    "authors": "Karl-Henning Rehren · Bert Schroer",
+    "checkedAt": "2026-12-13",
+    "arxiv": null,
+    "status": "published",
+    "publication": {
+      "citation": "Encyclopedia of Mathematical Physics, 346–356 (2025)",
+      "journal": "Encyclopedia of Mathematical Physics",
+      "year": 2025,
+      "doi": "10.1016/b978-0-323-95703-8.00084-7",
+      "url": "https://doi.org/10.1016/b978-0-323-95703-8.00084-7",
+      "type": "book-chapter",
+      "publishedTitle": "String-Localized Quantum Field Theory",
+      "metadataSource": "https://api.crossref.org/works/10.1016%2Fb978-0-323-95703-8.00084-7",
+      "pages": "346–356"
+    },
+    "publisherAuthors": [
+      "Karl-Henning Rehren",
+      "Bert Schroer"
+    ]
+  },
+  {
+    "title": "Symmetries in Quantum Field Theory and the structure of superselection sectors",
+    "authors": "Karl-Henning Rehren",
+    "checkedAt": "2026-12-13",
+    "arxiv": null,
+    "status": "published",
+    "publication": {
+      "citation": "Encyclopedia of Mathematical Physics, 508–515 (2025)",
+      "journal": "Encyclopedia of Mathematical Physics",
+      "year": 2025,
+      "doi": "10.1016/b978-0-323-95703-8.00094-x",
+      "url": "https://doi.org/10.1016/b978-0-323-95703-8.00094-x",
+      "type": "book-chapter",
+      "publishedTitle": "Symmetries in Quantum Field Theory and the Structure of Superselection Sectors",
+      "metadataSource": "https://api.crossref.org/works/10.1016%2Fb978-0-323-95703-8.00094-x",
+      "pages": "508–515"
+    },
+    "publisherAuthors": [
+      "Karl-Henning Rehren"
+    ]
+  },
+  {
+    "title": "Universal first-order Massey product of a prefactorization algebra",
+    "authors": "Simen Bruinsma · Alexander Schenkel · Benoit Vicedo",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 43,
+      "url": "https://arxiv.org/abs/2307.04856",
+      "metadata": {
+        "citation_title": [
+          "Universal first-order Massey product of a prefactorization algebra"
+        ],
+        "citation_author": [
+          "Bruinsma, Simen",
+          "Schenkel, Alexander",
+          "Vicedo, Benoit"
+        ],
+        "citation_date": [
+          "2023/07/10"
+        ],
+        "citation_online_date": [
+          "2024/07/17"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2307.04856"
+        ],
+        "citation_arxiv_id": [
+          "2307.04856"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Communications in Mathematical Physics 405, 206 (2024)",
+      "journal": "Communications in Mathematical Physics",
+      "year": 2024,
+      "doi": "10.1007/s00220-024-05084-6",
+      "url": "https://doi.org/10.1007/s00220-024-05084-6",
+      "type": "journal-article",
+      "publishedTitle": "Universal First-Order Massey Product of a Prefactorization Algebra",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00220-024-05084-6",
+      "volume": "405",
+      "issue": "9",
+      "articleNumber": "206",
+      "publishedOnline": "2024-08-20"
+    },
+    "publisherAuthors": [
+      "Simen Bruinsma",
+      "Alexander Schenkel",
+      "Benoît Vicedo"
+    ]
+  },
+  {
+    "title": "Feynman path integrals on compact Lie groups with bi-invariant Riemannian metrics and Schrödinger equations",
+    "authors": "Nicolò Drago · Sonia Mazzucchi · Valter Moretti",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 44,
+      "url": "https://arxiv.org/abs/2307.03282",
+      "metadata": {
+        "citation_title": [
+          "Feynman path integrals on compact Lie groups with bi-invariant Riemannian metrics"
+        ],
+        "citation_author": [
+          "Drago, Nicoló",
+          "Mazzucchi, Sonia",
+          "Moretti, Valter"
+        ],
+        "citation_date": [
+          "2023/07/06"
+        ],
+        "citation_online_date": [
+          "2025/08/28"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2307.03282"
+        ],
+        "citation_arxiv_id": [
+          "2307.03282"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Annales Henri Poincaré 27, 3351–3402 (2026)",
+      "journal": "Annales Henri Poincaré",
+      "year": 2026,
+      "doi": "10.1007/s00023-025-01625-4",
+      "url": "https://doi.org/10.1007/s00023-025-01625-4",
+      "type": "journal-article",
+      "publishedTitle": "Feynman Path Integrals on Compact Lie Groups with Bi-invariant Riemannian Metrics",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00023-025-01625-4",
+      "volume": "27",
+      "issue": "9",
+      "pages": "3351–3402",
+      "publishedOnline": "2025-10-01"
+    },
+    "publisherAuthors": [
+      "N. Drago",
+      "S. Mazzucchi",
+      "V. Moretti"
+    ]
+  },
+  {
+    "title": "On the Cauchy problem for the Faraday tensor on globally hyperbolic manifolds with timelike boundary",
+    "authors": "Nicolò Drago · Nicolas Ginoux · Simone Murro",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 45,
+      "url": "https://arxiv.org/abs/2306.06896",
+      "metadata": {
+        "citation_title": [
+          "On the Cauchy problem for the Fadaray tensor on globally hyperbolic manifolds with timelike boundary"
+        ],
+        "citation_author": [
+          "Drago, Nicoló",
+          "Ginoux, Nicolas",
+          "Murro, Simone"
+        ],
+        "citation_doi": [
+          "10.4171/RLM/1029"
+        ],
+        "citation_date": [
+          "2023/06/12"
+        ],
+        "citation_online_date": [
+          "2023/09/22"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2306.06896"
+        ],
+        "citation_arxiv_id": [
+          "2306.06896"
+        ]
+      },
+      "journalReference": "Atti Accad. Naz. Lincei Cl. Sci. Fis. Mat. Natur. 34 (2023), no. 4, pp. 809-829"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Rendiconti Lincei, Matematica e Applicazioni 34, 809–829 (2023)",
+      "journal": "Rendiconti Lincei, Matematica e Applicazioni",
+      "year": 2023,
+      "doi": "10.4171/rlm/1029",
+      "url": "https://doi.org/10.4171/rlm/1029",
+      "type": "journal-article",
+      "publishedTitle": "On the Cauchy problem for the Faraday tensor on globally hyperbolic manifolds with timelike boundary",
+      "metadataSource": "https://api.crossref.org/works/10.4171%2Frlm%2F1029",
+      "volume": "34",
+      "issue": "4",
+      "pages": "809–829",
+      "citationSource": "https://ems.press/journals/rlm/articles/14046093"
+    },
+    "publisherAuthors": [
+      "Nicoló Drago",
+      "Nicolas Ginoux",
+      "Simone Murro"
+    ]
+  },
+  {
+    "title": "Algebraic quantum field theory: objectives, methods, and results",
+    "authors": "Detlev Buchholz · Klaus Fredenhagen",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 46,
+      "url": "https://arxiv.org/abs/2305.12923",
+      "metadata": {
+        "citation_title": [
+          "Algebraic quantum field theory: objectives, methods, and results"
+        ],
+        "citation_author": [
+          "Buchholz, Detlev",
+          "Fredenhagen, Klaus"
+        ],
+        "citation_date": [
+          "2023/05/22"
+        ],
+        "citation_online_date": [
+          "2024/07/22"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2305.12923"
+        ],
+        "citation_arxiv_id": [
+          "2305.12923"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Encyclopedia of Mathematical Physics, 278–290 (2025)",
+      "journal": "Encyclopedia of Mathematical Physics",
+      "year": 2025,
+      "doi": "10.1016/b978-0-323-95703-8.00081-1",
+      "url": "https://doi.org/10.1016/b978-0-323-95703-8.00081-1",
+      "type": "book-chapter",
+      "publishedTitle": "Algebraic Quantum Field Theory: Objectives, Methods, and Results",
+      "metadataSource": "https://api.crossref.org/works/10.1016%2Fb978-0-323-95703-8.00081-1",
+      "pages": "278–290"
+    },
+    "publisherAuthors": [
+      "Detlev Buchholz",
+      "Klaus Fredenhagen"
+    ]
+  },
+  {
+    "title": "Arrow of time and quantum physics",
+    "authors": "Detlev Buchholz · Klaus Fredenhagen",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 47,
+      "url": "https://arxiv.org/abs/2305.11709",
+      "metadata": {
+        "citation_title": [
+          "Arrow of time and quantum physics"
+        ],
+        "citation_author": [
+          "Buchholz, Detlev",
+          "Fredenhagen, Klaus"
+        ],
+        "citation_date": [
+          "2023/05/19"
+        ],
+        "citation_online_date": [
+          "2023/05/19"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2305.11709"
+        ],
+        "citation_arxiv_id": [
+          "2305.11709"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Foundations of Physics 53, 85 (2023)",
+      "journal": "Foundations of Physics",
+      "year": 2023,
+      "doi": "10.1007/s10701-023-00728-4",
+      "url": "https://doi.org/10.1007/s10701-023-00728-4",
+      "type": "journal-article",
+      "publishedTitle": "Arrow of Time and Quantum Physics",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs10701-023-00728-4",
+      "volume": "53",
+      "issue": "5",
+      "articleNumber": "85",
+      "publishedOnline": "2023-09-21"
+    },
+    "publisherAuthors": [
+      "Detlev Buchholz",
+      "Klaus Fredenhagen"
+    ]
+  },
+  {
+    "title": "From vertex operator superalgebras to graded-local conformal nets and back",
+    "authors": "Sebastiano Carpi · Tiziano Gaudio · Robin Hillier",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 48,
+      "url": "https://arxiv.org/abs/2304.14263",
+      "metadata": {
+        "citation_title": [
+          "From vertex operator superalgebras to graded-local conformal nets and back"
+        ],
+        "citation_author": [
+          "Carpi, Sebastiano",
+          "Gaudio, Tiziano",
+          "Hillier, Robin"
+        ],
+        "citation_doi": [
+          "10.1142/S0129055X25500266"
+        ],
+        "citation_date": [
+          "2023/04/27"
+        ],
+        "citation_online_date": [
+          "2026/10/18"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2304.14263"
+        ],
+        "citation_arxiv_id": [
+          "2304.14263"
+        ]
+      },
+      "journalReference": "Reviews in Mathematical Physics Vol. 38, No. 08, 2550026 (2026)"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Reviews in Mathematical Physics 38, 2550026 (2026)",
+      "journal": "Reviews in Mathematical Physics",
+      "year": 2026,
+      "doi": "10.1142/s0129055x25500266",
+      "url": "https://doi.org/10.1142/s0129055x25500266",
+      "type": "journal-article",
+      "publishedTitle": "From vertex operator superalgebras to graded-local conformal nets and back",
+      "metadataSource": "https://api.crossref.org/works/10.1142%2Fs0129055x25500266",
+      "volume": "38",
+      "issue": "08",
+      "articleNumber": "2550026",
+      "publishedOnline": "2025-10-14"
+    },
+    "publisherAuthors": [
+      "Sebastiano Carpi",
+      "Tiziano Gaudio",
+      "Robin Hillier"
+    ]
+  },
+  {
+    "title": "Energy bounds for vertex operator algebra extensions",
+    "authors": "Sebastiano Carpi · Luca Tomassini",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 49,
+      "url": "https://arxiv.org/abs/2303.14097",
+      "metadata": {
+        "citation_title": [
+          "Energy bounds for vertex operator algebra extensions"
+        ],
+        "citation_author": [
+          "Carpi, Sebastiano",
+          "Tomassini, Luca"
+        ],
+        "citation_doi": [
+          "10.1007/s11005-023-01682-y"
+        ],
+        "citation_date": [
+          "2023/03/24"
+        ],
+        "citation_online_date": [
+          "2023/05/28"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2303.14097"
+        ],
+        "citation_arxiv_id": [
+          "2303.14097"
+        ]
+      },
+      "journalReference": "Letters in Mathematical Physics 113 (2023), no. 3, article n. 59"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Letters in Mathematical Physics 113, 59 (2023)",
+      "journal": "Letters in Mathematical Physics",
+      "year": 2023,
+      "doi": "10.1007/s11005-023-01682-y",
+      "url": "https://doi.org/10.1007/s11005-023-01682-y",
+      "type": "journal-article",
+      "publishedTitle": "Energy bounds for vertex operator algebra extensions",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs11005-023-01682-y",
+      "volume": "113",
+      "issue": "3",
+      "articleNumber": "59",
+      "publishedOnline": "2023-05-28"
+    },
+    "publisherAuthors": [
+      "Sebastiano Carpi",
+      "Luca Tomassini"
+    ]
+  },
+  {
+    "title": "Wightman fields for two-dimensional conformal field theories with pointed representation category",
+    "authors": "Maria Stella Adamo · Luca Giorgetti · Yoh Tanimoto",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 50,
+      "url": "https://arxiv.org/abs/2301.12310",
+      "metadata": {
+        "citation_title": [
+          "Wightman fields for two-dimensional conformal field theories with pointed representation category"
+        ],
+        "citation_author": [
+          "Adamo, Maria Stella",
+          "Giorgetti, Luca",
+          "Tanimoto, Yoh"
+        ],
+        "citation_doi": [
+          "10.1007/s00220-023-04835-1"
+        ],
+        "citation_date": [
+          "2023/01/28"
+        ],
+        "citation_online_date": [
+          "2023/12/02"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2301.12310"
+        ],
+        "citation_arxiv_id": [
+          "2301.12310"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Communications in Mathematical Physics 404, 1231–1273 (2023)",
+      "journal": "Communications in Mathematical Physics",
+      "year": 2023,
+      "doi": "10.1007/s00220-023-04835-1",
+      "url": "https://doi.org/10.1007/s00220-023-04835-1",
+      "type": "journal-article",
+      "publishedTitle": "Wightman Fields for Two-Dimensional Conformal Field Theories with Pointed Representation Category",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00220-023-04835-1",
+      "volume": "404",
+      "issue": "3",
+      "pages": "1231–1273",
+      "publishedOnline": "2023-12-02"
+    },
+    "publisherAuthors": [
+      "Maria Stella Adamo",
+      "Luca Giorgetti",
+      "Yoh Tanimoto"
+    ]
+  },
+  {
+    "title": "Modular Structure and Inclusions of Twisted Araki-Woods Algebras",
+    "authors": "Ricardo Correa da Silva · Gandalf Lechner",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 51,
+      "url": "https://arxiv.org/abs/2212.02298",
+      "metadata": {
+        "citation_title": [
+          "Modular Structure and Inclusions of Twisted Araki-Woods Algebras"
+        ],
+        "citation_author": [
+          "da Silva, Ricardo Correa",
+          "Lechner, Gandalf"
+        ],
+        "citation_doi": [
+          "10.1007/s00220-023-04773-y"
+        ],
+        "citation_date": [
+          "2022/12/05"
+        ],
+        "citation_online_date": [
+          "2023/06/28"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2212.02298"
+        ],
+        "citation_arxiv_id": [
+          "2212.02298"
+        ]
+      },
+      "journalReference": "Commun. Math. Phys. (2023)"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Communications in Mathematical Physics 402, 2339–2386 (2023)",
+      "journal": "Communications in Mathematical Physics",
+      "year": 2023,
+      "doi": "10.1007/s00220-023-04773-y",
+      "url": "https://doi.org/10.1007/s00220-023-04773-y",
+      "type": "journal-article",
+      "publishedTitle": "Modular Structure and Inclusions of Twisted Araki-Woods Algebras",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00220-023-04773-y",
+      "volume": "402",
+      "issue": "3",
+      "pages": "2339–2386",
+      "publishedOnline": "2023-06-22"
+    },
+    "publisherAuthors": [
+      "Ricardo Correa da Silva",
+      "Gandalf Lechner"
+    ]
+  },
+  {
+    "title": "Haploid algebras in C*-tensor categories and the Schellekens list",
+    "authors": "Sebastiano Carpi · Tiziano Gaudio · Luca Giorgetti · Robin Hillier",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 52,
+      "url": "https://arxiv.org/abs/2211.12790",
+      "metadata": {
+        "citation_title": [
+          "Haploid algebras in $C^*$-tensor categories and the Schellekens list"
+        ],
+        "citation_author": [
+          "Carpi, Sebastiano",
+          "Gaudio, Tiziano",
+          "Giorgetti, Luca",
+          "Hillier, Robin"
+        ],
+        "citation_doi": [
+          "10.1007/s00220-023-04722-9"
+        ],
+        "citation_date": [
+          "2022/11/23"
+        ],
+        "citation_online_date": [
+          "2023/05/13"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2211.12790"
+        ],
+        "citation_arxiv_id": [
+          "2211.12790"
+        ]
+      },
+      "journalReference": "Commun. Math. Phys. 402 (2023) 169-212"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Communications in Mathematical Physics 402, 169–212 (2023)",
+      "journal": "Communications in Mathematical Physics",
+      "year": 2023,
+      "doi": "10.1007/s00220-023-04722-9",
+      "url": "https://doi.org/10.1007/s00220-023-04722-9",
+      "type": "journal-article",
+      "publishedTitle": "Haploid Algebras in $$C^*$$-Tensor Categories and the Schellekens List",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00220-023-04722-9",
+      "volume": "402",
+      "issue": "1",
+      "pages": "169–212",
+      "publishedOnline": "2023-05-12"
+    },
+    "publisherAuthors": [
+      "Sebastiano Carpi",
+      "Tiziano Gaudio",
+      "Luca Giorgetti",
+      "Robin Hillier"
+    ]
+  },
+  {
+    "title": "Deformations of half-sided modular inclusions and non-local chiral field theories",
+    "authors": "Gandalf Lechner · Charley Scotford",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 53,
+      "url": "https://arxiv.org/abs/2111.03172",
+      "metadata": {
+        "citation_title": [
+          "Deformations of half-sided modular inclusions and non-local chiral field theories"
+        ],
+        "citation_author": [
+          "Lechner, Gandalf",
+          "Scotford, Charley"
+        ],
+        "citation_doi": [
+          "10.1007/s00220-022-04324-x"
+        ],
+        "citation_date": [
+          "2021/11/04"
+        ],
+        "citation_online_date": [
+          "2021/11/04"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2111.03172"
+        ],
+        "citation_arxiv_id": [
+          "2111.03172"
+        ]
+      },
+      "journalReference": null
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Communications in Mathematical Physics 391, 269–291 (2022)",
+      "journal": "Communications in Mathematical Physics",
+      "year": 2022,
+      "doi": "10.1007/s00220-022-04324-x",
+      "url": "https://doi.org/10.1007/s00220-022-04324-x",
+      "type": "journal-article",
+      "publishedTitle": "Deformations of Half-Sided Modular Inclusions and Non-local Chiral Field Theories",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00220-022-04324-x",
+      "volume": "391",
+      "issue": "1",
+      "pages": "269–291",
+      "publishedOnline": "2022-02-18"
+    },
+    "publisherAuthors": [
+      "Gandalf Lechner",
+      "Charley Scotford"
+    ]
+  },
+  {
+    "title": "Local energy bounds and strong locality in chiral CFT",
+    "authors": "Sebastiano Carpi · Yoh Tanimoto · Mihaly Weiner",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 54,
+      "url": "https://arxiv.org/abs/2103.16475",
+      "metadata": {
+        "citation_title": [
+          "Local energy bounds and strong locality in chiral CFT"
+        ],
+        "citation_author": [
+          "Carpi, Sebastiano",
+          "Tanimoto, Yoh",
+          "Weiner, Mihály"
+        ],
+        "citation_doi": [
+          "10.1007/s00220-021-04291-9"
+        ],
+        "citation_date": [
+          "2021/03/30"
+        ],
+        "citation_online_date": [
+          "2023/04/28"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2103.16475"
+        ],
+        "citation_arxiv_id": [
+          "2103.16475"
+        ]
+      },
+      "journalReference": "Commun. Math. Phys. 390, 169-192 (2022)"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Communications in Mathematical Physics 390, 169–192 (2022)",
+      "journal": "Communications in Mathematical Physics",
+      "year": 2022,
+      "doi": "10.1007/s00220-021-04291-9",
+      "url": "https://doi.org/10.1007/s00220-021-04291-9",
+      "type": "journal-article",
+      "publishedTitle": "Local Energy Bounds and Strong Locality in Chiral CFT",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00220-021-04291-9",
+      "volume": "390",
+      "issue": "1",
+      "pages": "169–192",
+      "publishedOnline": "2022-01-18"
+    },
+    "publisherAuthors": [
+      "Sebastiano Carpi",
+      "Yoh Tanimoto",
+      "Mihály Weiner"
+    ]
+  },
+  {
+    "title": "Scaling limits of lattice quantum fields by wavelets",
+    "authors": "Vincenzo Morinelli · Gerardo Morsella · Alexander Stottmeister · Yoh Tanimoto",
+    "checkedAt": "2026-12-13",
+    "arxiv": {
+      "index": 55,
+      "url": "https://arxiv.org/abs/2010.11121",
+      "metadata": {
+        "citation_title": [
+          "Scaling limits of lattice quantum fields by wavelets"
+        ],
+        "citation_author": [
+          "Morinelli, Vincenzo",
+          "Morsella, Gerardo",
+          "Stottmeister, Alexander",
+          "Tanimoto, Yoh"
+        ],
+        "citation_doi": [
+          "10.1007/s00220-021-04152-5"
+        ],
+        "citation_date": [
+          "2020/10/21"
+        ],
+        "citation_online_date": [
+          "2021/10/26"
+        ],
+        "citation_pdf_url": [
+          "https://arxiv.org/pdf/2010.11121"
+        ],
+        "citation_arxiv_id": [
+          "2010.11121"
+        ]
+      },
+      "journalReference": "Commun. Math. Phys. 387, 299-360 (2021)"
+    },
+    "status": "published",
+    "publication": {
+      "citation": "Communications in Mathematical Physics 387, 299–360 (2021)",
+      "journal": "Communications in Mathematical Physics",
+      "year": 2021,
+      "doi": "10.1007/s00220-021-04152-5",
+      "url": "https://doi.org/10.1007/s00220-021-04152-5",
+      "type": "journal-article",
+      "publishedTitle": "Scaling Limits of Lattice Quantum Fields by Wavelets",
+      "metadataSource": "https://api.crossref.org/works/10.1007%2Fs00220-021-04152-5",
+      "volume": "387",
+      "issue": "1",
+      "pages": "299–360",
+      "publishedOnline": "2021-08-14"
+    },
+    "publisherAuthors": [
+      "Vincenzo Morinelli",
+      "Gerardo Morsella",
+      "Alexander Stottmeister",
+      "Yoh Tanimoto"
+    ]
+  }
+]

@@ -29,7 +29,7 @@ const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g,
 const mercator = lat => Math.log(Math.tan(Math.PI / 4 + lat * Math.PI / 360));
 let geography;
 
-export async function mountVenueMap(root, workshops) {
+export async function mountVenueMap(root, workshops, onSelectionChange = () => {}) {
   const groups = Object.entries(locations).map(([city, coordinates]) => ({
     city, coordinates, workshops: workshops.filter(w => w.city === city)
   })).filter(group => group.workshops.length);
@@ -61,6 +61,7 @@ export async function mountVenueMap(root, workshops) {
   function showDetails() {
     const group = groups.find(g => g.city === selected);
     select.value = selected;
+    onSelectionChange(selected, group?.workshops || []);
     root.querySelectorAll('[data-map-city]').forEach(marker => {
       const active = marker.dataset.mapCity === selected;
       marker.classList.toggle('is-selected', active);
