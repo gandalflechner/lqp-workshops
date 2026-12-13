@@ -122,13 +122,13 @@ function paperRows(list,feed=false){return list.map((p)=>`<article class="entry"
 // Sample posting dates illustrate the feed; original submission timestamps are not migrated.
 const feedPageSize=4;
 const newsFeed=[
- {type:'Person',postedAt:'2026-12-13',title:'Gandalf Lechner joined LQP2',url:'#people?q=Gandalf%20Lechner',detail:'FAU Erlangen–Nürnberg · Erlangen · Sample sign-up for this design preview'},
+ {type:'Person',postedAt:'2026-12-13',title:'Gandalf Lechner (FAU Erlangen–Nürnberg) joined LQP2',url:'#person?name=Gandalf%20Lechner',detail:''},
  ...papers.map(p=>({type:'Paper',postedAt:new Date(p[2]+' 12:00:00 GMT').toISOString().slice(0,10),paper:p})),
  ...communityEvents.map((e,i)=>({type:'Event',postedAt:['2026-12-10','2026-10-20','2026-09-10','2026-07-20','2026-06-20','2026-06-10'][i],title:e.title,url:e.url,detail:e.place+' · Event dates: '+e.date})),
  {type:'Job',postedAt:'2026-09-01',title:'Junior Professor in Mathematical Physics / Theoretical Mathematics',url:'#jobs',detail:'FAU Erlangen · archived opportunity · deadline 20 September 2026'},
  {type:'Job',postedAt:'2026-06-01',title:'PhD Positions in Physics (including mathematical physics)',url:'#jobs',detail:'Pavia, Italy · archived opportunity · deadline 30 June 2026'}
 ].sort((a,b)=>b.postedAt.localeCompare(a.postedAt));
-function newsRows(items){return items.map(item=>item.paper?paperRows([item.paper],true):`<article class="entry${item.type==='Person'?' person-entry':''}"><div class="meta">${itemType(item.type)}<time class="feed-posted" datetime="${item.postedAt}" title="Illustrative posting date"><span class="date-label">Posted</span> ${feedDate(item.postedAt)}</time></div><h3><a href="${escapeText(item.url)}">${escapeText(item.title)}</a></h3><p class="authors">${escapeText(item.detail)}</p></article>`).join('')}
+function newsRows(items){return items.map(item=>item.paper?paperRows([item.paper],true):`<article class="entry${item.type==='Person'?' person-entry':''}"><div class="meta">${itemType(item.type)}<time class="feed-posted" datetime="${item.postedAt}" title="Illustrative posting date"><span class="date-label">Posted</span> ${feedDate(item.postedAt)}</time></div><h3><a href="${escapeText(item.url)}">${escapeText(item.title)}</a></h3>${item.type==='Person'?'':`<p class="authors">${escapeText(item.detail)}</p>`}</article>`).join('')}
 function mountNewsFeed(){
  const host=document.querySelector('#news-feed');if(!host)return;
  let limit=feedPageSize,filter='all';
