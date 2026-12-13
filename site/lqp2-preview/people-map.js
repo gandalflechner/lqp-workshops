@@ -1,0 +1,48 @@
+// Approximate city centres, never personal addresses. Counts refer to this sample.
+function mountPeopleMap(root,people,onSelect){
+ const coords={'Bariloche':[-71.31,-41.13],'Budapest':[19.04,47.50],'Cambridge, MA':[-71.11,42.37],'Canberra':[149.13,-35.28],'Cardiff':[-3.18,51.48],'Chicago':[-87.63,41.88],'Erlangen':[11.01,49.59],'Genoa':[8.95,44.41],'Göttingen':[9.94,51.53],'Hamburg':[9.99,53.55],'Leipzig':[12.37,51.34],'Nijmegen':[5.85,51.84],'Pavia':[9.16,45.18],'Poznań':[16.93,52.41],'Rome':[12.50,41.90],'São Paulo':[-46.63,-23.55],'Tokyo':[139.69,35.68],'Trento':[11.12,46.07],'Vienna':[16.37,48.21],'Warsaw':[21.01,52.23],'York':[-1.08,53.96]};
+ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+ const norm=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase();
+ const groups=Object.entries(coords).map(([city,coordinates])=>({city,coordinates,people:people.filter(p=>p[1]===city)})).filter(g=>g.people.length);
+ let region='world',query='',land,europeLand;
+ const european=groups.filter(g=>g.coordinates[0]>=-12&&g.coordinates[0]<=32&&g.coordinates[1]>=36&&g.coordinates[1]<=60);
+ const cluster={city:'Europe',coordinates:[10,50],people:european.flatMap(g=>g.people),isCluster:true};
+ root.innerHTML=`<div class="people-map-toolbar"><div class="map-views" role="group" aria-label="Directory map view"><button data-region="world" aria-pressed="true">World</button><button data-region="europe" aria-pressed="false">Europe</button></div><span class="map-summary">${groups.length} cities · ${groups.reduce((n,g)=>n+g.people.length,0)} people mapped</span><button class="map-reset" hidden>Show all people</button></div><div class="people-map-canvas" aria-busy="true"><p>Loading locations…</p></div><div class="people-map-caption"><span>Choose a city to filter the directory. Larger circles indicate more people in this sample.</span><span class="map-selection" role="status">No location selected</span></div><p class="people-map-credit">Approximate city centres · one person has no listed location. Map: <a href="https://www.naturalearthdata.com/">Natural Earth</a> (public domain). <span class="map-swipe">Swipe sideways to explore the map.</span></p>`;
+ const canvas=root.querySelector('.people-map-canvas');
+ const matches=p=>norm(query).trim().split(/\s+/).filter(Boolean).every(t=>norm(p.slice(0,3).join(' ')).includes(t));
+ function sync(){
+  root.querySelectorAll('[data-city]').forEach(m=>{const g=m.dataset.city==='Europe'?cluster:groups.find(g=>g.city===m.dataset.city),count=g.people.filter(matches).length,active=norm(query).trim()===norm(g.city);m.classList.toggle('is-dimmed',count===0);m.classList.toggle('is-selected',active);m.setAttribute('aria-pressed',String(active));});
+  root.querySelector('.map-reset').hidden=!query;
+  root.querySelector('.map-selection').textContent=query?`Directory filter: ${query}`:'No location selected';
+ }
+ function draw(){
+  if(!root.isConnected||!land)return;
+  const width=1000,height=440,pad=28,b=region==='world'?[-180,-58,180,83]:[-12,36,32,60];
+  const latY=lat=>region==='world'?lat:180/Math.PI*Math.log(Math.tan(Math.PI/4+lat*Math.PI/360));
+  const top=latY(b[3]),bottom=latY(b[1]);const scale=Math.min((width-2*pad)/(b[2]-b[0]),(height-2*pad)/(top-bottom));
+  const x0=(width-scale*(b[2]-b[0]))/2,y0=(height-scale*(top-bottom))/2;
+  const project=([lon,lat])=>[x0+(lon-b[0])*scale,y0+(top-latY(Math.max(-85,Math.min(85,lat))))*scale];
+  const path=rings=>rings.map(r=>r.map((point,i)=>{const [x,y]=project(point);return `${i?'L':'M'}${x.toFixed(1)},${y.toFixed(1)}`}).join('')+'Z').join('');
+  const landPaths=(region==='europe'?europeLand:land).features.map(f=>{const polygons=f.geometry.type==='Polygon'?[f.geometry.coordinates]:f.geometry.coordinates;return `<path d="${polygons.map(path).join('')}"/>`}).join('');
+  const placed=[];
+  const shown=region==='world'?[...groups.filter(g=>!european.includes(g)),cluster]:groups;
+  shown.filter(g=>{const [x,y]=project(g.coordinates);return x>pad&&x<width-pad&&y>pad&&y<height-pad}).sort((a,b)=>b.people.length-a.people.length).forEach(g=>{
+   const [ax,ay]=project(g.coordinates),radius=4+1.7*Math.sqrt(g.people.length),hit=Math.max(12,radius+4);let x=ax,y=ay;
+   search:for(let d=0;d<120;d+=10)for(let angle=0;angle<Math.PI*2;angle+=Math.PI/4){const a=ax+d*Math.cos(angle),b=ay+d*Math.sin(angle);if(a>hit&&a<width-hit&&b>hit&&b<height-hit&&placed.every(p=>Math.hypot(a-p.x,b-p.y)>hit+p.hit+2)){x=a;y=b;break search}}
+   placed.push({...g,ax,ay,x,y,radius,hit});
+  });
+  const boxes=placed.map(p=>[p.x-p.hit,p.y-p.hit,p.x+p.hit,p.y+p.hit]);const overlap=(a,b)=>a[0]<b[2]&&a[2]>b[0]&&a[1]<b[3]&&a[3]>b[1];
+  const markers=placed.map(g=>{let label='';const name=g.isCluster?`Europe (${g.people.length})`:g.city;const tw=name.length*6.6,gap=g.hit+5;
+   for(const [dx,dy] of [[gap,-6],[-gap,-6],[gap,19],[-gap,19],[0,-gap-4],[0,gap+14]]){const anchor=dx<0?'end':dx===0?'middle':'start';const left=g.x+dx-(dx<0?tw:dx===0?tw/2:0),box=[left,g.y+dy-11,left+tw,g.y+dy+3];if(box[0]>4&&box[2]<width-4&&box[1]>4&&box[3]<height-4&&!boxes.some(b=>overlap(box,b))){label=`<text x="${dx}" y="${dy}" text-anchor="${anchor}">${esc(name)}</text>`;boxes.push(box);break}}
+   return `<g class="people-map-marker ${g.isCluster?'is-cluster':''}" data-city="${esc(g.city)}" transform="translate(${g.x},${g.y})" role="button" tabindex="0" aria-pressed="false" aria-label="${esc(g.city)}: ${g.people.length} people. ${g.isCluster?'Open Europe map':'Filter directory'}."><title>${esc(g.city)} · ${g.people.length} people</title><circle class="map-hit" r="${g.hit}"/><circle class="map-dot" r="${g.radius}"/>${label}</g>`;
+  }).join('');
+  canvas.innerHTML=`<svg viewBox="0 0 ${width} ${height}" role="group" aria-label="People by city: ${region==='world'?'world':'Europe'} view"><defs><clipPath id="people-map-clip"><rect width="1000" height="440"/></clipPath></defs><g clip-path="url(#people-map-clip)"><g class="people-map-land" aria-hidden="true">${landPaths}</g><g class="people-map-leaders" aria-hidden="true">${placed.filter(g=>Math.hypot(g.x-g.ax,g.y-g.ay)>1).map(g=>`<path d="M${g.ax},${g.ay}L${g.x},${g.y}"/><circle cx="${g.ax}" cy="${g.ay}" r="1.7"/>`).join('')}</g>${markers}</g></svg>`;
+  canvas.setAttribute('aria-busy','false');
+  root.querySelectorAll('[data-city]').forEach(m=>{const activate=()=>{if(m.dataset.city==='Europe'){region='europe';draw()}else onSelect(m.dataset.city)};m.onclick=activate;m.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();activate()}}});
+  root.querySelectorAll('[data-region]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.region===region)));sync();
+  if(canvas.clientWidth<680)canvas.scrollLeft=region==='world'?135:95;
+ }
+ root.querySelectorAll('[data-region]').forEach(b=>b.onclick=()=>{region=b.dataset.region;draw()});root.querySelector('.map-reset').onclick=()=>onSelect('');
+ Promise.all(['people-land.json','../data/venue-land.json'].map(url=>fetch(url).then(r=>{if(!r.ok)throw Error('map');return r.json()}))).then(([world,europe])=>{land=world;europeLand=europe;draw()}).catch(()=>{if(root.isConnected){canvas.innerHTML='<p>The map is unavailable. You can still search the directory below.</p>';canvas.setAttribute('aria-busy','false')}});
+ return {setQuery(value){query=value;sync()}};
+}
