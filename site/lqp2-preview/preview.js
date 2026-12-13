@@ -236,6 +236,7 @@ let workshopTalks=[], workshopTalkState='loading';
 function indexWorkshopTalks(workshops){
  return workshops.slice().sort((a,b)=>b.number-a.number).flatMap(w=>(w.days||[]).flatMap(day=>(day.entries||[]).filter(e=>e.kind==='talk').map(e=>({
   type:'LQP workshop talks', title:e.title||'Untitled talk',
+  speakers:(e.speaker||'').split(/\s+and\s+|\s+&\s+/).filter(Boolean),workshop:w.number,city:w.city,date:day.date,
   detail:[e.speaker,`LQP ${w.number}`,w.city,day.date].filter(Boolean).join(' · '),
   abstract:e.abstract||'',
   text:[e.title,e.speaker,`LQP ${w.number}`,`LQP${w.number}`,'workshop talks',w.city,day.date].filter(Boolean).join(' '),
@@ -249,15 +250,29 @@ async function loadWorkshopTalks(){
   workshopTalks=indexWorkshopTalks(await response.json());workshopTalkState='ready';
  }catch{workshopTalkState='error'}
  updateLiveSearch();
+ if(location.hash.startsWith('#person?'))render();
+}
+const personURL=name=>'#person?name='+encodeURIComponent(name);
+function personLinks(names){return names.map(name=>`<a href="${personURL(name)}">${escapeText(name)}</a>`).join(' · ')}
+function resultDetail(item){
+ if(item.authors)return personLinks(item.authors)+' · '+escapeText(item.date);
+ if(item.speakers)return personLinks(item.speakers)+` · <a href="../#programme/${item.workshop}">LQP ${item.workshop} · ${escapeText(item.city)}</a> · ${escapeText(item.date)}`;
+ return escapeText(item.detail);
+}
+function personPage(name){
+ const person=people.find(p=>normaliseSearch(p[0])===normaliseSearch(name));
+ const authored=papers.filter(p=>authorNames(p).some(a=>normaliseSearch(a)===normaliseSearch(name)));
+ const spoken=workshopTalks.filter(t=>t.speakers.some(a=>normaliseSearch(a)===normaliseSearch(name)));
+ return heading(escapeText(name),person?escapeText(person[2]+' · '+person[1]):'Researcher')+`<div class="listing"><p><a href="#people">People directory →</a></p>${person?'':'<p class="muted">Affiliation details are not yet included in this preview.</p>'}<h2>Papers in this preview</h2>${authored.length?paperRows(authored):'<p class="muted">No papers by this name in the preview sample.</p>'}<h2 class="person-talks-heading">LQP workshop talks</h2>${spoken.length?spoken.map(t=>`<article class="entry"><h3><a href="${escapeText(t.url)}">${escapeText(t.title)}</a></h3><p>${escapeText(t.detail)}</p></article>`).join(''):workshopTalkState==='loading'?'<p>Loading workshop talks…</p>':'<p class="muted">No matching talks in the loaded archive.</p>'}</div>`;
 }
 function globalResults(query){
  const terms=normaliseSearch(query).trim().split(/\s+/).filter(Boolean);
  if(!terms.length)return '<p class="empty">Search by name, topic, place or year. Combine terms, for example <strong>Buchh 2026</strong>.</p>';
  const items=[
  ...workshopTalks,
- ...papers.map((p,i)=>({type:'Papers',title:p[0],detail:p[1]+' · '+p[2],text:p.slice(0,4).flat().join(' '),url:'#paper-'+i})),
- ...people.map(p=>({type:'People',title:p[0],detail:p[1]+' · '+p[2],text:p.slice(0,3).join(' '),url:'#people?q='+encodeURIComponent(p[0])})),
- ...communityEvents.map(e=>({type:'Events',title:e.title,detail:e.place+' · Event dates: '+e.date,text:[e.title,e.subtitle||'',e.place,e.date,e.kind].join(' '),url:e.url})),
+ ...papers.map((p,i)=>({type:'Papers',title:p[0],authors:authorNames(p),date:p[2],detail:p[1]+' · '+p[2],text:p.slice(0,4).flat().join(' '),url:'#paper-'+i})),
+ ...people.map(p=>({type:'People',title:p[0],detail:p[1]+' · '+p[2],text:p.slice(0,3).join(' '),url:personURL(p[0])})),
+ ...communityEvents.map((e,i)=>({type:'Events',title:e.title,detail:e.place+' · Event dates: '+e.date,text:[e.title,e.subtitle||'',e.place,e.date,e.kind].join(' '),url:'#event-'+i})),
  {type:'Events',title:'LQP 54 · Erlangen',detail:'Spring 2027 · dates to be announced',text:'LQP 54 workshop Erlangen spring 2027',url:'#events'},
  {type:'Events',title:'LQP 55 · Budapest',detail:'Autumn 2027 · dates to be announced',text:'LQP 55 workshop Budapest autumn 2027',url:'#events'},
  {type:'Jobs',title:'Junior Professor in Mathematical Physics / Theoretical Mathematics',detail:'FAU Erlangen · archived · deadline 20 September 2026',text:'Junior Professor Mathematical Physics Theoretical Mathematics FAU Erlangen archived 20 September 2026',url:'#jobs'},
@@ -270,11 +285,13 @@ function globalResults(query){
  const found=items.filter(item=>terms.every(t=>normaliseSearch(item.text+(document.querySelector('#exclude-abstracts').checked?'':' '+(item.abstract||''))).includes(t)));
  const categoryOrder=['People','Papers','Events','Jobs','Books','Pages','LQP workshop talks'];
  const groups=new Map();found.forEach(item=>{if(!groups.has(item.type))groups.set(item.type,[]);groups.get(item.type).push(item)});
- return archiveNotice+`<p class="global-result-count" role="status">${found.length} ${found.length===1?'result':'results'} for <strong>${escapeText(query)}</strong> · LQP2 preview and workshop archive</p>`+([...groups].sort(([a],[b])=>categoryOrder.indexOf(a)-categoryOrder.indexOf(b)).map(([type,rows])=>`<section class="global-result-group"><h2>${type} <span>${rows.length}</span></h2>${rows.map(item=>`<article><h3><a href="${escapeText(item.url)}">${escapeText(item.title)}</a></h3><p>${escapeText(item.detail)}</p></article>`).join('')}</section>`).join('')||'<p class="empty">No matches in this preview. Try fewer words or another name, place or topic.</p>');
+ return archiveNotice+`<p class="global-result-count" role="status">${found.length} ${found.length===1?'result':'results'} for <strong>${escapeText(query)}</strong> · LQP2 preview and workshop archive</p>`+([...groups].sort(([a],[b])=>categoryOrder.indexOf(a)-categoryOrder.indexOf(b)).map(([type,rows])=>`<section class="global-result-group"><h2>${type} <span>${rows.length}</span></h2>${rows.map(item=>`<article><h3><a href="${escapeText(item.url)}">${escapeText(item.title)}</a></h3><p>${resultDetail(item)}</p></article>`).join('')}</section>`).join('')||'<p class="empty">No matches in this preview. Try fewer words or another name, place or topic.</p>');
 }
 
-function render(){if(!frontPageText)return;const fragment=location.hash.slice(1)||'home';const route=fragment.split('?')[0];const author=new URLSearchParams(fragment.split('?')[1]||'').get('author');const authorPapers=author?papers.filter(p=>authorNames(p).includes(author)):papers;document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+(route.startsWith('paper-')?'papers':route))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});let html='';
+function render(){if(!frontPageText)return;const fragment=location.hash.slice(1)||'home';const route=fragment.split('?')[0];const author=new URLSearchParams(fragment.split('?')[1]||'').get('author');const authorPapers=author?papers.filter(p=>authorNames(p).includes(author)):papers;document.querySelectorAll('nav a').forEach(a=>{if(a.hash==='#'+(route.startsWith('paper-')?'papers':route==='person'?'people':route.startsWith('event-')?'events':route))a.setAttribute('aria-current','page');else a.removeAttribute('aria-current')});let html='';
 if(route==='home')html=heading(copy('title').replace(/\n/g,'<br>'),copy('subtitle'),copy('welcome'),true)+`<div id="home-search-slot"></div><div class="welcome"><div class="welcome-copy">${introCopy()}</div><button class="primary" data-demo>${copy('contribute-button')} <span aria-hidden="true">↗</span></button></div><div class="columns"><section><div class="section-title"><h2>${copy('feed-title')}</h2></div><p class="feed-note">${copy('feed-description')}</p><div class="filters" aria-label="Filter newsfeed"><button aria-pressed="true" data-feed-filter="all">${copy('filter-all')}</button><button aria-pressed="false" data-feed-filter="Paper">${copy('filter-papers')}</button><button aria-pressed="false" data-feed-filter="Event">${copy('filter-events')}</button><button aria-pressed="false" data-feed-filter="Job">${copy('filter-jobs')}</button><button aria-pressed="false" data-feed-filter="Person">${copy('filter-people')}</button></div><div id="news-feed"></div><div class="feed-controls"><p id="feed-count" role="status" aria-live="polite"></p><button id="feed-more" class="primary" aria-controls="news-feed">${copy('show-more')}</button></div></section><aside>${communityPanel()}<section class="panel"><span class="eyebrow">${copy('notifications-kicker')}</span><h2>${copy('notifications-title')}</h2><p>${copy('notifications-description')}</p><button data-demo>${copy('notifications-button')} →</button></section><div class="quick-links"><a href="#people">${copy('people-link')} <span>→</span></a><a href="#bibliography">${copy('books-link')} <span>→</span></a><a href="#jobs">${copy('jobs-link')} <span>→</span></a></div></aside></div>`;
+else if(route==='person'){const name=new URLSearchParams(fragment.split('?')[1]||'').get('name');if(!name){location.hash='people';return}html=personPage(name)}
+else if(route.startsWith('event-')&&communityEvents[Number(route.slice(6))]){const e=communityEvents[Number(route.slice(6))];html=heading(escapeText(e.title),escapeText(e.subtitle||e.kind))+`<div class="listing"><p><a href="#events">All events →</a></p><article class="entry"><h2>${escapeText(e.date)}</h2><p>${escapeText(e.place)}</p><p><a class="primary" href="${escapeText(e.url)}">View source announcement ↗</a></p></article></div>`}
 else if(route==='search')html=heading('Search','Find papers, people, events and LQP workshop talks.')+`<div id="home-search-slot"></div>`;
 else if(route==='papers')html=heading('Papers','Preprints and publications in local quantum physics.')+`<div class="listing"><label class="search-row"><span class="sr-only" hidden>Search papers</span><input id="search" aria-label="Search papers" placeholder="Search title, author, year or keywords…" aria-describedby="paper-search-hint" type="search"></label><p id="paper-search-hint" class="muted">Combine terms in any order, e.g. Buchh 2026.</p><div class="paper-scope">${author?`<p>By <strong>${escapeText(author)}</strong> <span class="muted">· ${authorPapers.length} ${authorPapers.length===1?'paper':'papers'} in this preview</span></p><a href="#papers">Show all papers ×</a>`:`<p class="muted">A selection of ${papers.length} papers · newest first</p>`}</div><div id="results" aria-live="polite">${paperRows(authorPapers)}</div></div>`;
 else if(route.startsWith('paper-')&&papers[Number(route.slice(6))]){const p=papers[Number(route.slice(6))];html=heading('Research paper','A preview of an individual publication.')+`<div class="listing"><a href="#papers">← Back to papers</a><article class="entry"><span class="eyebrow">${p[2]}</span><h2 style="font-size:32px">${escapeText(p[0])}</h2><p class="authors">${authorLinks(p)}</p><div class="tags">${p[3].map(t=>`<span class="tag">${t}</span>`).join('')}</div><details open><summary>About this record</summary><p>This title and its authors are taken from the LQP2 paper listing. Abstracts, publication details and downloadable files have not been migrated into this visual preview. Topic labels here illustrate the proposed design.</p></details><p style="margin-top:24px"><a class="primary" href="${escapeText(p[4]||'https://lqp2.org/search')}">${p[4]?'View source listing on LQP2':'Browse the original paper database'} ↗</a></p></article></div>`}
