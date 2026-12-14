@@ -147,3 +147,28 @@
   .preview-controls select + label { margin-left: 4px; }
   .board-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
+
+.hero-photo { display: none; }
+[data-graphic]:not([data-graphic="cells"]) .hero-photo {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+[data-graphic]:not([data-graphic="cells"]) .hero-art :is(svg, .art-label, .art-caption) {
+  display: none;
+}
+[data-graphic="histology"] .hero-art { background: #e8d8df; }
+[data-graphic="micrograph"] .hero-art { background: #192b3a; }
+
+@media (max-width: 760px) {
+  .preview-controls {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, auto));
+    grid-template-rows: auto auto;
+    grid-auto-flow: column;
+    gap: 3px 8px;
+  }
+  .preview-controls select { width: 100%; padding-right: 3px; }
+  .preview-controls select + label { margin-left: 0; }
+}

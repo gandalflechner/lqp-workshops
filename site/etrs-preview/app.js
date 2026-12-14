@@ -18,7 +18,24 @@ document.addEventListener('keydown', event => {
   }
 });
 
-for (const preference of ['design', 'logo']) {
+const illustrations = {
+  micrograph: 'Fluorescence microscopy-inspired illustration of cells and fibres',
+  histology: 'Histology-inspired illustration of layered skin tissue and collagen',
+  scaffold: 'Macro illustration of a porous tissue-engineering scaffold',
+};
+const heroArt = document.querySelector('.hero-art');
+const heroPhoto = heroArt.querySelector('.hero-photo');
+const cellDescription = heroArt.getAttribute('aria-label');
+
+function applyPreference(preference, value) {
+  document.documentElement.dataset[preference] = value;
+  if (preference === 'graphic') {
+    heroArt.setAttribute('aria-label', illustrations[value] ?? cellDescription);
+    if (value !== 'cells') heroPhoto.src = 'images/hero-' + value + '.webp';
+  }
+}
+
+for (const preference of ['design', 'logo', 'graphic']) {
   const select = document.querySelector('#' + preference + '-choice');
   const storageKey = 'etrs-preview-' + preference;
   try {
@@ -27,9 +44,9 @@ for (const preference of ['design', 'logo']) {
   } catch {
     // The switches still work when browser storage is disabled.
   }
-  document.documentElement.dataset[preference] = select.value;
+  applyPreference(preference, select.value);
   select.addEventListener('change', () => {
-    document.documentElement.dataset[preference] = select.value;
+    applyPreference(preference, select.value);
     try {
       localStorage.setItem(storageKey, select.value);
     } catch {
